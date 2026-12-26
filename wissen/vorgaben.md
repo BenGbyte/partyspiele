@@ -46,7 +46,7 @@ Die Gruppe bekommt eine Frage, der Imposter die andere. Welche Seite an wen geht
 ## Umfang
 
 - Viele Überthemen, auch für Jugendliche und Boomer, mit großem Vorrat, damit sich selten etwas wiederholt.
-- Jede Kategorie hat gleich viele Fragenpaare und gleich viele Wörter. Seit 1.4 sind es 30 Paare und 40 Wörter (Zahl von Claude gewählt). `texte.py pruefen` achtet darauf.
+- Jede Kategorie hat gleich viele Fragenpaare und gleich viele Wörter. Seit 1.5 sind es 60 Paare und 80 Wörter mit Hinweis, weil der Auftraggeber doppelt so viele wie in 1.4 wollte. `texte.py pruefen` achtet darauf.
 
 ## Selbst gesetzte Grenzen
 
