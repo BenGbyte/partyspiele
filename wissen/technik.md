@@ -1,0 +1,83 @@
+# Technik und Ausliefern
+
+## Adressen
+
+- Repository: `BenGbyte/partyspiele`, öffentlich, Branch `main`. Der frühere Name `partygames` leitet nur noch um.
+- Website: https://bengbyte.github.io/partyspiele/
+- Android-App: https://github.com/BenGbyte/partyspiele/releases/download/latest/Partyspiele.apk
+
+## Dateien
+
+| Datei | Inhalt |
+|---|---|
+| `quellen/app.js` | Spiel: Daten, Speicher, Ansichten, Fenster, Ablauf, Eingaben |
+| `quellen/geraet.js` | Version, Updates, Installieren, Teilen, Android, Start |
+| `quellen/app.css` | Aussehen, hell und dunkel, Querformat |
+| `quellen/fragen.txt`, `quellen/woerter.txt` | alle Inhalte |
+| `quellen/texte.py` | Inhalte prüfen, exportieren, importieren |
+| `quellen/build.py` | setzt `index.html` und `sw.js` zusammen |
+| `quellen/icons.json`, `sw.js`, `figtree-…woff2` | Symbole (Lucide), Service Worker, Schrift |
+| `android-teil/`, `build-android.sh` | Java-Teil und Bauskript der Android-App |
+| `symbole/` | App-Icon, `python3 symbole/build.py` erzeugt alle Größen (braucht Pillow) |
+| `tests/spiel.js` | Durchlauf beider Spiele im Browser |
+| `.github/workflows/build.yml` | prüft Pull Requests, baut und veröffentlicht die Android-App |
+
+Alles Nötige muss in der `index.html` stecken, weil nur diese Datei in die Android-App und in das Selbst-Update kommt.
+
+## Format der Inhalte
+
+```
+# kennung | Name | bereich
+Frage A? | Frage B?          (fragen.txt)
+Wort|Hinweis                 (woerter.txt)
+```
+
+- Bereiche: klassiker, party, liebe, ab18, jung, boomer, popkultur, unterwegs, kopfkino, feste.
+- Kennungen nicht ändern, sonst geht die gespeicherte Auswahl der Nutzer verloren.
+- Fragen enden mit `?` oder `“`, höchstens etwa 88 Zeichen, keine doppelt.
+- „Wer in dieser Gruppe“ steht am Anfang beider Seiten oder keiner. Dann wählt man einen Spieler, statt zu tippen.
+
+`python3 quellen/texte.py`:
+- `pruefen` meldet Fehler und zählt je Kategorie.
+- `export datei.txt` schreibt alles in eine Datei, mit `[F]` vor Fragen- und `[W]` vor Wortkategorien.
+- `import datei.txt` liest sie zurück. Enthaltene Kategorien ersetzen die alten ganz, fehlende bleiben. Danach das Ergebnis mit `git diff` ansehen.
+
+## Aufbau der App
+
+- `S` sind die gespeicherten Daten, `R` die laufende Runde, `G` das Spiel (`q` Fragenspiel, `w` Imposter), `V` die Ansicht, `U` flüchtige Oberfläche.
+- `VIEW.*` und `SH.*` liefern HTML für Ansichten und Fenster, `A.*` sind die Aktionen zu `data-act`. `go()` wechselt die Ansicht, `refresh()` gleicht nur Unterschiede ab, damit Übergänge weich bleiben.
+- Ablauf: `home`, `setup`, `pass` (weitergeben), `hold` (halten), `card`, `talk`, `vote`, `voted`, `reveal`.
+- `pickItem()` wählt zuerst zufällig eine Kategorie, dann einen Eintrag. Gespieltes (`S.seen`) kommt erst wieder, wenn die Auswahl leer ist. Aussortiertes (`S.ban`) nie. Beide merken sich den Text der ersten Seite als Prüfwert, eine geänderte Frage gilt also als neu.
+- Der Hinweis im Imposter ist normalerweise aus.
+- Die laufende Runde liegt getrennt unter `partyspiele1r` und wird bis zu 3 Stunden später angeboten.
+- Browser, Web-App und Android-App haben getrennte Speicher. Dafür gibt es die Sicherung.
+
+## Version und Updates
+
+| Kennung | Bedeutung | Erhöhen |
+|---|---|---|
+| `APPV` | interne Nummer, entscheidet über „neuer“ | bei jeder Auslieferung + 1 |
+| `VN` | sichtbare Version | passend zur Auslieferung |
+| `NATV` und `NAT` in `android-teil/LiveUpdatePlugin.java` | Stand des Android-Teils, beide gleich | nur bei Änderungen an `android-teil/`, `build-android.sh` oder Plugins |
+
+- Die App sucht 2,5 Sekunden nach dem Start, nach über 30 Minuten Pause und auf Knopfdruck. Nie lädt sie mitten in einer Runde neu.
+- Ist nur die Seite neu, übernimmt die Android-App die neue `index.html` ohne Neuinstallation. Ist `NATV` höher, lädt sie die neue APK.
+- `LiveUpdate.ok()` steht absichtlich ganz am Ende von `geraet.js`. Startet eine neue Fassung nicht durch, nimmt die App beim nächsten Mal wieder die eingebaute.
+- `versionCode` ist die Laufnummer des Workflows mal 10 und muss immer steigen. Workflow deshalb nicht löschen oder umbenennen.
+- Der Fingerabdruck des Schlüssels (`ZERT` im Workflow) ist öffentlich und bleibt gleich. Passt die Signatur nicht, wird nichts veröffentlicht.
+- Der Cache-Name im Service Worker enthält App und Ordner, weil unter derselben Adresse weitere Apps liegen.
+
+## Prüfen
+
+`node tests/spiel.js` braucht Node, Playwright und Chromium. Der Test spielt beide Spiele durch, setzt unterbrochene Runden fort, sortiert Fragen aus und sucht bei 320×568, 359×802, 802×359 nach abgeschnittenem Inhalt.
+
+Bei Änderungen am Aussehen zusätzlich selbst Bilder ansehen: 359×802, 390×844, 320×568, 802×359 und 844×390, jeweils hell und dunkel. Querformat und Dunkelmodus werden leicht vergessen. Safari und echte Handys ersetzt das nicht.
+
+Zu beachten auf Geräten:
+- Sichere Ränder (`env(safe-area-inset-…)`) bei festen Leisten einrechnen. Statt `100vh` zählt der sichtbare Bereich.
+- Android meldet die Höhe der Tastatur über `window.__kb(px)`, im Web dient `visualViewport`.
+- Die Zurück-Geste schließt erst das Fenster, dann geht sie zurück, auf der Startseite minimiert sie.
+
+## Einrichtung auf GitHub
+
+Pages (Branch `main`) und das Secret `PARTYSPIELE_KEYSTORE` sind eingerichtet. Ein neues Claude-Projekt braucht nur Lese- und Schreibzugriff auf dieses Repository, nicht den Schlüssel.
