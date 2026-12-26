@@ -1,7 +1,7 @@
 /* ===== Gerät: Version, Updates, Installation, Android-App =====
    Kennungen: Schreibweise genau so lassen, App und GitHub lesen die Zahlen per Textsuche.
    APPV bei jeder Auslieferung + 1. NATV (= NAT in LiveUpdatePlugin.java) nur bei Änderungen am Android-Teil. */
-const APPV=3,NATV=1,VN='1.2',BETA=0;
+const APPV=4,NATV=1,VN='1.3',BETA=0;
 const SITE='https://bengbyte.github.io/partyspiele/',RAW='https://raw.githubusercontent.com/BenGbyte/partyspiele/main/',APKU='https://github.com/BenGbyte/partyspiele/releases/download/latest/Partyspiele.apk';
 const CAP=window.Capacitor,APK=()=>!!(CAP&&CAP.getPlatform&&CAP.getPlatform()=='android'),plug=n=>CAP&&CAP.Plugins&&CAP.Plugins[n];
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1;
@@ -68,6 +68,6 @@ if(APK()){
 /* Zurück-Geste im Browser */
 else if(!EMB)try{history.replaceState({r:1},'');history.pushState({p:1},'');addEventListener('popstate',()=>{if(sheets.length||V!='home'){back();history.pushState({p:1},'')}else history.back()})}catch(e){}
 if(WEB&&'serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-document.body.dataset.game=G;theme();go('home','up');
+document.body.dataset.game=G;theme();go('home','up');resume();
 /* Erst jetzt ist alles durchgelaufen. Ohne diese Meldung nimmt die App beim nächsten Start wieder die eingebaute Fassung. */
 if(APK())try{plug('LiveUpdate').ok()}catch(e){}

@@ -11,7 +11,7 @@ const GAME={q:'Fragenspiel',w:'Imposter'},WHO='Wer in dieser Gruppe',KEY='partys
 /* ===== Speicher ===== */
 const uid=()=>Math.random().toString(36).slice(2,9);
 const cfg=know=>({mode:'fest',n:1,w:{},show:false,know,each:false,skip:false,cat:false,hint:false,nofirst:false,decks:[...START[know?'w':'q']]});
-const fresh=()=>({v:2,players:[0,1,2].map(i=>({id:uid(),name:'',hat:i})),recent:[],groups:[],q:cfg(false),w:cfg(true),timer:0,answer:0,turn:0,rounds:2,vote:true,calm:false,upd:true,scores:{},theme:'dark',vib:true,seen:{},own:[]});
+const fresh=()=>({v:2,players:[0,1,2].map(i=>({id:uid(),name:'',hat:i})),recent:[],groups:[],q:cfg(false),w:cfg(true),timer:0,answer:0,turn:0,rounds:2,vote:true,calm:false,upd:true,scores:{},theme:'dark',vib:true,seen:{},ban:{},own:[]});
 const str=(x,n)=>typeof x=='string'?x.trim().slice(0,n):'';
 function cleanDeck(d){if(!d||(d.type!='q'&&d.type!='w')||!Array.isArray(d.items))return null;
  return{id:/^own:\w+$/.test(d.id)?d.id:'own:'+uid(),type:d.type,name:str(d.name,30)||'Eigenes Deck',items:d.items.filter(Array.isArray).map(i=>{const a=i.slice(0,3).map(x=>str(x,200));return d.type=='w'?[a[0],(a.length>2?a[2]:a[1])||'']:[a[0],a[1]]}).filter(i=>i[0]&&(i[1]||d.type=='w')).slice(0,500)}}
@@ -26,6 +26,7 @@ function load(o){const s=fresh();if(!o||typeof o!='object')return s;
  if(o.v!==2){s.w.hint=false;s.w.know=true}
  if(o.scores&&typeof o.scores=='object')for(const k in o.scores)if(Number.isFinite(o.scores[k]))s.scores[k]=o.scores[k];
  for(const g of['q','w']){const all=[...s.own.filter(d=>d.type==g),...DECKS[g]].map(d=>d.id),d=[...new Set(s[g].decks)].filter(x=>all.includes(x)).slice(0,MAX);s[g].decks=d.length?d:[...START[g]]}
+ if(o.ban&&typeof o.ban=='object')for(const k in o.ban)if(typeof o.ban[k]=='string')s.ban[k]=o.ban[k].slice(0,410);
  if(o.seen&&typeof o.seen=='object')for(const k in o.seen)s.seen[k]=1;
  return s}
 const ST=['#7ed1bf','#b99cf2','#ef8a7a','#f2e4c9','#7eb2ea','#e9bd62'];
@@ -40,6 +41,11 @@ const HATS=[
  (a,b)=>`<path fill="${a}" d="M5 26C2 13 17 7 28 9c12 2 18 10 14 15-3 4-10 3-15 5z"/><path fill="${b}" d="M8 25c6-3 14-3 21 0l-1 6c-6-2-12-2-18 0z"/><path stroke="${a}" stroke-width="3" stroke-linecap="round" d="m26 9 2-5"/>`];
 const hat=h=>`<svg class="hat" viewBox="0 0 48 38" aria-hidden="true"><g transform="rotate(-7 24 20)">${HATS[h%HATS.length](ST[h%ST.length],ST[(h+3)%ST.length])}</g></svg>`;
 let S,mem=null;try{S=load(JSON.parse(localStorage.getItem(KEY)))}catch(e){S=load(null)}
+/* Laufende Runde getrennt merken, falls das Handy die App zwischendurch schließt */
+const RKEY=KEY+'r',keep=()=>{try{if(R&&inGame())localStorage.setItem(RKEY,JSON.stringify({g:G,v:V,at:Date.now(),r:R}));else if(V!='home')localStorage.removeItem(RKEY)}catch(e){}};
+function resume(){let o;try{o=JSON.parse(localStorage.getItem(RKEY));localStorage.removeItem(RKEY)}catch(e){}
+ if(!o||!GAME[o.g]||!o.r||!Array.isArray(o.r.players)||Date.now()-o.at>108e5)return;
+ ask('Runde fortsetzen?',`Beim letzten Mal lief noch eine Runde ${GAME[o.g]}.`,'Fortsetzen',()=>{G=o.g;document.body.dataset.game=G;R=o.r;if(R.end)R.end+=Date.now()-o.at;R.aend=R.tend=0;R.go=!R.tsec;U.sel=[];U.ans='';U.pick=null;awake(true);go(['talk','vote','voted'].includes(o.v)?o.v:'pass','up')},true,'Nein')}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 /* ===== Helfer ===== */
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -96,7 +102,7 @@ const rowT=(k,on,t,sub)=>`<button class="ln tap${on?' on':''}" data-act="tog" da
 VIEW.settings=()=>{const T=[['dark','Dunkel'],['light','Hell'],['auto','System']],n=S.own.length;return`<div class="screen"><div class="head"><button class="round tap" data-act="back" aria-label="Zurück">${ic('back')}</button><h1>Einstellungen</h1></div><div class="main">
 <div class="lab" style="margin-top:0"><span>Spiel</span></div><div class="grp">${row('how','','So wird gespielt')}${row('sheet','mine','Deine eigenen Fragen und Wörter',n?String(n):'')}${row('sheet','code','Deck von Freunden importieren')}</div>
 <div class="lab"><span>Aussehen</span></div><div class="grp"><div class="ln col"><b>Design</b><div class="seg in"><i style="width:calc((100% - 8px)/3);transform:translateX(${T.findIndex(x=>x[0]==S.theme)*100}%)"></i>${T.map(([k,t])=>`<button class="tap${S.theme==k?' on':''}" data-act="theme" data-arg="${k}">${t}</button>`).join('')}</div></div>${rowT('calm',S.calm,'Bewegung reduzieren','Weniger Animationen in der ganzen App')}${navigator.vibrate?rowT('vib',S.vib,'Vibration','Beim Halten und Antippen'):''}</div>
-<div class="lab"><span>Daten</span></div><div class="grp">${row('export','','Sicherung speichern')}${row('import','','Sicherung einspielen')}${row('unseen','','Gespielte Fragen zurücksetzen')}${row('sheet','stored','Was gespeichert wird')}${row('wipe','','Meine Daten löschen','','red2')}</div>${appRows()}</div></div>`};
+<div class="lab"><span>Daten</span></div><div class="grp">${row('export','','Sicherung speichern')}${row('import','','Sicherung einspielen')}${row('unseen','','Gespielte Fragen zurücksetzen')}${Object.keys(S.ban).length?row('sheet','bans','Aussortiert',String(Object.keys(S.ban).length)):''}${row('sheet','stored','Was gespeichert wird')}${row('wipe','','Meine Daten löschen','','red2')}</div>${appRows()}</div></div>`};
 const HOW={q:['Einer von euch hat eine andere Frage bekommen.','Die Crew bekommt eine Frage. Der Imposter eine andere.','Alle schreiben heimlich eine Antwort.','Erklärt eure Antworten und stimmt dann ab.'],w:['Alle kennen das Wort. Außer einem.','Alle sehen dasselbe Wort. Der Imposter nicht.','Nennt reihum ein Wort, das zum geheimen Wort passt.','Stimmt gemeinsam ab. Liegt ihr falsch, gewinnt der Imposter.']};
 VIEW.how=()=>{const g=U.how,t=HOW[g];return`<div class="screen" data-game="${g}"><div class="head"><button class="round tap" data-act="back" aria-label="Zurück">${ic('back')}</button><h1>${U.from2=='settings'?'So wird gespielt':GAME[g]}</h1></div>
 ${U.from2=='settings'?`<div class="seg big"><i style="width:calc(50% - 4px);transform:translateX(${g=='q'?100:0}%)"></i>${['w','q'].map(k=>`<button class="tap${g==k?' on':''}" data-act="howTab" data-arg="${k}">${GAME[k]}</button>`).join('')}</div>`:''}
@@ -172,7 +178,7 @@ VIEW.voted=()=>{const t=tally(),o=t.out.map(x=>R.players.find(p=>p.id==x));
 const board=()=>{const v=R.vote;if(!v)return'';const nm=x=>(R.players.find(p=>p.id==x)||{}).label;return`<div class="lab"><span>Punkte</span></div>${[...R.players].sort((a,b)=>(S.scores[b.id]||0)-(S.scores[a.id]||0)).map(p=>`<div class="rw pt"><div><b>${esc(p.label)}</b><small>tippte auf ${(R.votes[p.id]||[]).map(x=>esc(nm(x))).join(' und ')}</small></div>${v.gain[p.id]?`<u>+${v.gain[p.id]}</u>`:''}<i>${S.scores[p.id]||0}</i></div>`).join('')}`};
 VIEW.reveal=()=>{const im=R.players.filter(p=>p.imp),n=im.length,t=n?im.map(p=>p.label).join(', '):'Niemand',L=n?esc([...im[0].label][0].toUpperCase()):'0',v=R.vote;
  const tag=`<div class="tg">${n>1?n+' Imposter':'Imposter'}</div>`,out=v&&v.res?`<div class="tg ${v.good?'':'bad'}">${v.res}</div>`:'',bk=`<div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button></div>`;
- const foot=`<div class="foot"><button class="btn tap" data-act="start">${ic('again')}Nochmal spielen</button></div>`;
+ const foot=`<div class="foot" style="gap:4px"><button class="btn tap" data-act="start">${ic('again')}Nochmal spielen</button><button class="txt tap" data-act="ban">${S.ban[R.id]?'Aussortiert. Rückgängig machen':G=='q'?'Diese Frage nie wieder zeigen':'Dieses Wort nie wieder zeigen'}</button></div>`;
  if(G=='w'){const cr=R.players.filter(p=>!p.imp);return`<div class="screen two"><div class="main" style="padding-top:0">${bk}<div class="res wr"><em>${L}</em><div>${tag}${out}<h1 style="font-size:${t.length<9?50:t.length<16?36:t.length<34?28:21}px">${esc(t)}</h1>${n?'':'<p>Ihr hattet alle dasselbe Wort.</p>'}</div></div>
 <div class="sec"><div><small>Geheimes Wort</small><b style="font-size:${R.crew.length<9?31:R.crew.length<13?25:R.crew.length<18?19:17}px">${esc(R.crew)}</b></div><span class="tag">${ic('tag')}${esc(R.deck)}</span></div>
 ${cr.length?`<div class="crew">${ic('users')}${cr.map(p=>`<span class="chip">${esc(p.label)}</span>`).join('')}</div>`:''}${board()}</div>${foot}</div>`}
@@ -199,25 +205,26 @@ SH.extra=()=>top_('Spielregeln')+`<div class="body">${G=='q'?`<div class="lab" s
 ${tog('vote',S.vote,'vote','Voting mit Punkten',S.vote?'Crew: 1 Punkt für jeden richtig getippten Imposter. Imposter: 2 Punkte, wenn er nicht gewählt wird.':'Aus: Ihr diskutiert nur, das Handy zählt nichts.')}
 ${S.vote&&Object.values(S.scores).some(Boolean)?`<div data-key="sc">${[...S.players].map((p,i)=>[pname(p,i),S.scores[p.id]||0]).sort((a,b)=>b[1]-a[1]).map(([n,v])=>`<div class="rw"><b>${esc(n)}</b><i>${v}</i></div>`).join('')}<button class="txt tap" style="display:block;margin:4px auto 10px" data-act="zero">Punkte zurücksetzen</button></div>`:''}
 <hr style="margin:10px 0 20px">${togs()}</div>`;
-SH.stored=()=>top_('Was gespeichert wird')+`<div class="body"><p class="note" style="margin:0">Spielernamen, Gruppen, Punkte, deine Einstellungen, eigene Decks und welche Fragen ihr schon hattet. Antworten werden nie gespeichert. Alles bleibt nur auf diesem Gerät, nichts davon geht ins Internet. Die App fragt nur auf GitHub nach, ob es eine neue Version gibt.</p></div>`;
+SH.stored=()=>top_('Was gespeichert wird')+`<div class="body"><p class="note" style="margin:0">Spielernamen, Gruppen, Punkte, deine Einstellungen, eigene Decks und welche Fragen ihr schon hattet oder aussortiert habt. Eine laufende Runde wird nur gemerkt, bis sie vorbei ist. Alles bleibt nur auf diesem Gerät, nichts davon geht ins Internet. Die App fragt nur auf GitHub nach, ob es eine neue Version gibt.</p></div>`;
+SH.bans=()=>top_('Aussortiert')+`<div class="body"><p class="note">Das kommt nicht mehr dran. Tippe auf das X, um etwas zurückzuholen.</p>${Object.entries(S.ban).map(([k,t])=>{const[a,b]=t.split(' | ');return`<div class="pair" data-key="b${k}"><div style="flex:1;min-width:0"><b>${esc(a)}</b>${b?`<span>${esc(b)}</span>`:''}</div><button class="ib tap" data-act="unban" data-arg="${k}" aria-label="Zurückholen">${ic('x')}</button></div>`}).join('')}${Object.keys(S.ban).length?`<button class="btn sm pl2 tap" data-act="copyBans">${ic('copy')}Liste kopieren</button>`:''}</div>`;
 SH.groups=()=>{const now=S.players.map(p=>p.name.trim()).filter(Boolean),ok=now.length>2,same=S.groups.some(g=>g.players.join('|')==now.join('|'));return top_('Gruppen')+`<div class="body">${S.groups.map(g=>`<div class="item" data-key="g${g.id}"><button class="tap" data-act="loadGroup" data-arg="${g.id}">${g.players.length} Spieler<small>${esc(g.players.join(', '))}</small></button><button class="ib tap" data-act="delGroup" data-arg="${g.id}" aria-label="Löschen">${ic('trash')}</button></div>`).join('')}${same?'':`<button class="savg tap" data-key="save" data-act="saveGroup" ${ok?'':'disabled'}><i class="sq">${ic('plus')}</i><div><b>${ok?`Diese ${now.length} Spieler speichern`:'Diese Spieler speichern'}</b><small>${ok?esc(now.join(', ')):'Erst mindestens 3 Namen eintragen'}</small></div></button>`}<button class="txt tap" data-key="ng" style="display:flex;align-items:center;gap:10px;margin:12px auto 0" data-act="newGroup">${ic('plus')}Neue Gruppe</button></div>`};
 SH.mine=()=>top_('Deine eigenen')+`<div class="body">${S.own.map(d=>`<div class="item" data-key="${d.id}"><button class="tap" data-act="editDeck" data-arg="${d.id}">${esc(d.name)}<small>${GAME[d.type]} · ${d.items.length} ${d.type=='q'?(d.items.length==1?'Fragenpaar':'Fragenpaare'):(d.items.length==1?'Wort':'Wörter')}</small></button><span style="color:var(--mut);padding-right:8px">${ic('next')}</span></div>`).join('')||'<p class="note">Schreib eigene Fragen oder Wörter. Fertige Decks kannst du als Code an Freunde schicken.</p>'}<div class="rowb"><button class="btn sm tap" data-act="newDeck" data-arg="q">${ic('plus')}Fragen</button><button class="btn sm tap" data-game="w" data-act="newDeck" data-arg="w">${ic('plus')}Wörter</button></div></div>`;
 SH.code=()=>top_('Deck importieren','Abbrechen')+`<div class="body"><p class="note">Hat dir jemand ein eigenes Deck geschickt? Füge den Code hier ein.</p><input class="field" id="code" placeholder="PARTY1…" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn sm tap" data-keep data-act="redeem">Deck übernehmen</button></div>`;
 SH.share=()=>top_('Deck exportieren')+`<div class="body"><p class="note">Schick diesen Code einem Freund. Er tippt bei seinen eigenen Decks auf „Importieren“ und fügt ihn dort ein.</p><input class="field" id="shc" readonly value="${esc(U.code)}"><div class="rowb"><button class="btn sm pl2 tap" data-act="copy">${ic('copy')}Kopieren</button>${(navigator.share||APK())&&!EMB?`<button class="btn sm tap" data-act="send">${ic('share')}Senden</button>`:''}</div></div>`;
 SH.peek=()=>{const d=U.peek;return top_(esc(d.name))+`<div class="body"><p class="note" style="margin-bottom:12px">${d.items.length} ${G=='q'?'Fragenpaare, zum Beispiel:':'Wörter, zum Beispiel:'}</p>${U.ex.map(x=>`<div class="pair" style="padding-right:15px"><b>${esc(x[0])}</b></div>`).join('')}<button class="btn sm tap" style="margin-top:6px" data-act="only" data-arg="${d.id}">Nur dieses Deck spielen</button></div>`};
-SH.ask=()=>top_(U.ask.t,'')+`<div class="body"><p class="note">${U.ask.p}</p><div class="rowb"><button class="btn sm pl2 tap" data-act="close">Abbrechen</button><button class="btn sm ${U.ask.safe?'':'dng '}tap" data-act="yes">${U.ask.y}</button></div></div>`;
+SH.ask=()=>top_(U.ask.t,'')+`<div class="body"><p class="note">${U.ask.p}</p><div class="rowb"><button class="btn sm pl2 tap" data-act="close">${U.ask.n||'Abbrechen'}</button><button class="btn sm ${U.ask.safe?'':'dng '}tap" data-act="yes">${U.ask.y}</button></div></div>`;
 /* ===== Wechsel zwischen Ansichten ===== */
 const stage=$('#stage');let sheets=[];
 const mk=h=>{const t=document.createElement('template');t.innerHTML=h.trim();return t.content.firstElementChild};
 const MOVE={fwd:[{translate:'46px 0',opacity:0},{translate:'-46px 0',opacity:0}],back:[{translate:'-46px 0',opacity:0},{translate:'46px 0',opacity:0}],up:[{translate:'0 60px',opacity:0,scale:.97},{translate:'0 -40px',opacity:0,scale:.97}]};
 function go(v,how='fwd'){
  stopHold();if(document.activeElement&&document.activeElement!==document.body)document.activeElement.blur();
- const old=$('.screen:not([inert])',stage),n=mk(VIEW[v]());V=v;stage.append(n);fx.set(v);
+ const old=$('.screen:not([inert])',stage),n=mk(VIEW[v]());V=v;keep();stage.append(n);fx.set(v);
  if(old){old.inert=true;
   if(how=='burst'){if(!n.matches('.wc'))n.style.background='var(--bg)';n.animate([{clipPath:'circle(0% at 50% 48%)'},{clipPath:'circle(120% at 50% 48%)'}],{duration:D(620),easing:'cubic-bezier(.5,0,.2,1)'}).onfinish=()=>{n.style.background=''};old.animate([{opacity:1,scale:1},{opacity:0,scale:1.12}],{duration:D(480),fill:'forwards'}).onfinish=()=>old.remove()}
   else{const[a,b]=MOVE[how];n.animate([a,{translate:'0 0',opacity:1,scale:1}],{duration:D(460),easing:'cubic-bezier(.2,.85,.25,1)'});old.animate([{translate:'0 0',opacity:1,scale:1},b],{duration:D(230),easing:'ease-in',fill:'forwards'}).onfinish=()=>old.remove()}}
  $$('.slot,.el,.vp,.game,.grp,.howc,.hs,.pl,.add,.chip,.st,.deck,.newdeck,.tab,.ps,.an,.rw,.res,.sec,.qs,.q,.pick,.pair,.av,.bub,.fig,.wm h1,.hb,.rm h1',n).slice(0,34).forEach((e,i)=>e.animate([{opacity:0,translate:'0 22px',scale:.96},{opacity:1,translate:'0 0',scale:1}],{duration:D(480),delay:D(how=='burst'?160+i*45:40+i*24),easing:'cubic-bezier(.2,1.1,.35,1)',fill:'backwards'}))}
-function refresh(){const s=$('.screen:not([inert])',stage),n=mk(VIEW[V]());if(n.dataset.game)s.dataset.game=n.dataset.game;flip(s,n.innerHTML);sheets.forEach(x=>flip(x.el,SH[x.n]()))}
+function refresh(){keep();const s=$('.screen:not([inert])',stage),n=mk(VIEW[V]());if(n.dataset.game)s.dataset.game=n.dataset.game;flip(s,n.innerHTML);sheets.forEach(x=>flip(x.el,SH[x.n]()))}
 function open(n){if(document.activeElement)document.activeElement.blur();const sc=mk('<div class="scrim"></div>'),el=mk(`<div class="sheet${n=='rules'||n=='extra'?' full':''}" role="dialog" aria-modal="true">${SH[n]()}</div>`);
  document.body.append(sc,el);sheets.push({n,el,sc});sc.onclick=()=>close();
  sc.animate([{opacity:0},{opacity:1}],{duration:D(300)});el.animate([{translate:'0 100%'},{translate:'0 0'}],{duration:D(480),easing:'cubic-bezier(.2,.95,.25,1)'});
@@ -227,12 +234,12 @@ function close(){const s=sheets.pop();if(!s)return;s.el.inert=true;s.sc.style.po
  const y=s.el.style.translate||'0 0';s.el.animate([{translate:y},{translate:'0 100%'}],{duration:D(270),easing:'cubic-bezier(.5,0,.9,.6)',fill:'forwards'}).onfinish=()=>s.el.remove();
  s.sc.animate([{opacity:1},{opacity:0}],{duration:D(270),fill:'forwards'}).onfinish=()=>s.sc.remove();
  if(!sheets.length)stage.animate([{scale:.95},{scale:1}],{duration:D(360),easing:'cubic-bezier(.2,.85,.25,1)'}).onfinish=()=>stage.getAnimations().forEach(a=>a.cancel());
- U.editBars=false;if(['rules','extra','groups','mine','code','peek'].includes(s.n)&&V!='card')refresh()}
+ U.editBars=false;if(['rules','extra','groups','mine','code','peek','bans'].includes(s.n)&&V!='card')refresh()}
 const closeAll=()=>{while(sheets.length)close()};
-const ask=(t,p,y,f,safe)=>{U.ask={t,p,y,f,safe};open('ask')};
+const ask=(t,p,y,f,safe,n)=>{U.ask={t,p,y,f,safe,n};open('ask')};
 let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2300)};
 /* ===== Spielablauf ===== */
-function pickItem(){const g=G,skip=x=>g=='q'&&C().skip&&(isWho(x)||x[1].startsWith(WHO)),id=x=>g+hash(x[0]),ds=chosen().map(d=>[d,d.items.filter(x=>!skip(x))]).filter(x=>x[1].length);
+function pickItem(){const g=G,id=x=>g+hash(x[0]),skip=x=>S.ban[id(x)]||g=='q'&&C().skip&&(isWho(x)||x[1].startsWith(WHO)),ds=chosen().map(d=>[d,d.items.filter(x=>!skip(x))]).filter(x=>x[1].length);
  if(!ds.length)return null;let f=ds.map(([d,l])=>[d,l.filter(x=>!S.seen[id(x)])]).filter(x=>x[1].length);
  if(!f.length){ds.forEach(x=>x[1].forEach(y=>delete S.seen[id(y)]));f=ds.map(([d,l])=>[d,l.length>1&&R?l.filter(y=>y[0]!==R.crew&&y[0]!==R.imp):l]).filter(x=>x[1].length);if(!f.length)f=ds}
  const[d,l]=f[rnd(f.length)],x=l[rnd(l.length)];S.seen[id(x)]=1;return[d,x]}
@@ -241,7 +248,7 @@ function howMany(){const n=nP(),m=C().mode;if(m=='fest')return count();if(m=='zu
 function deal(){const x=pickItem();if(!x)return false;let[a,b='']=x[1];const q=G=='q',who=q&&a.startsWith(WHO)&&b.startsWith(WHO);
  if(q&&Math.random()<.5)[a,b]=[b,a];
  const n=howMany(),im=new Set(shuf(S.players.map(p=>p.id)).slice(0,n)),c=C(),m=c.mode;
- R={mode:m,crew:a,imp:b,hint:!q&&c.hint?b:'',cat:!q&&c.cat?x[0].name:'',deck:x[0].name,who,know:knows(),each:mates(),show:c.show&&(m=='zufall'||m=='eigen'),cur:0,t:0,go:!S.turn,fin:false,tsec:q?0:S.turn,rounds:S.rounds,votes:{},vi:0,first:rnd(nP()),players:S.players.map((p,i)=>({id:p.id,label:pname(p,i),hat:p.hat,imp:im.has(p.id),done:false,ans:''}))};
+ R={id:G+hash(x[1][0]),txt:x[1].join(' | '),mode:m,crew:a,imp:b,hint:!q&&c.hint?b:'',cat:!q&&c.cat?x[0].name:'',deck:x[0].name,who,know:knows(),each:mates(),show:c.show&&(m=='zufall'||m=='eigen'),cur:0,t:0,go:!S.turn,fin:false,tsec:q?0:S.turn,rounds:S.rounds,votes:{},vi:0,first:rnd(nP()),players:S.players.map((p,i)=>({id:p.id,label:pname(p,i),hat:p.hat,imp:im.has(p.id),done:false,ans:''}))};
  if(!q&&c.nofirst&&m!='chaos'){const cr=R.players.map((p,i)=>p.imp?-1:i).filter(i=>i>=0);if(cr.length)R.first=cr[rnd(cr.length)]}
  U.ans='';U.pick=null;U.sel=[];save();return true}
 let wl;const awake=async on=>{if(APK()){try{plug('LiveUpdate').wach({an:!!on})}catch(e){}return}try{if(on)wl=await navigator.wakeLock.request('screen');else if(wl){wl.release();wl=null}}catch(e){}};
@@ -293,7 +300,7 @@ const A={
   if(U.edit>=0)d.items[U.edit]=v;else d.items.push(v);U.edit=-1;f.forEach(x=>x.value='');save();const k=f.includes(document.activeElement);refresh();if(k)f[0].focus();const m=$('.main');requestAnimationFrame(()=>m.scrollTo({top:m.scrollHeight,behavior:'smooth'}))},
  askDelDeck(){ask('Deck löschen?','Alle Einträge darin sind dann weg.','Löschen',()=>{const id=U.own.id;U.own.items=[];S.own=S.own.filter(d=>d.id!=id);back()})},
  shareDeck(){if(!U.own.items.length)return toast('Erst etwas hinzufügen, dann exportieren.');U.code=enc(U.own);open('share')},
- async copy(){let ok=false;try{await navigator.clipboard.writeText(U.code);ok=true}catch(e){const i=$('#shc');i.focus();i.select();try{ok=document.execCommand('copy')}catch(e){}i.blur()}toast(ok?'Kopiert':'Bitte den Code markieren und kopieren.')},
+ async copy(){let ok=false;try{await navigator.clipboard.writeText(U.code);ok=true}catch(e){const i=$('#shc');if(!i)return toast('Kopieren hat nicht geklappt');i.focus();i.select();try{ok=document.execCommand('copy')}catch(e){}i.blur()}toast(ok?'Kopiert':'Bitte den Code markieren und kopieren.')},
  send(){shareText(U.code)},
  redeem(){const i=$('#code'),d=dec(i.value);if(!d){shake(i);return toast('Dieser Code stimmt nicht.')}if(V=='own'&&!U.own.items.length)S.own=S.own.filter(x=>x!==U.own);S.own.unshift(d);save();const w=V;close();if(w=='own')A.editDeck(d.id);else{if(w=='decks'&&d.type==G)U.tab[G]='eigene';refresh()}toast(`„${d.name}“ ist jetzt bei deinen Decks${w=='decks'&&d.type!=G?' im Spiel '+GAME[d.type]:''}`)},
  newGroup(){const n=S.players.map(p=>p.name.trim()).filter(Boolean);S.recent=[...new Set([...n,...S.recent])].slice(0,14);S.players=fresh().players;save();close();toast('Tragt jetzt eure Namen ein')},
@@ -301,6 +308,7 @@ const A={
  delGroup(a){S.groups=S.groups.filter(g=>g.id!=a);save();refresh()},
  loadGroup(a){const g=S.groups.find(x=>x.id==a);S.players=g.players.map((n,i)=>S.players.find(p=>p.name.trim()==n)||{id:uid(),name:n,hat:i%24});save();close()},
  yes(){const f=U.ask.f;close();f()},
+ ban(){if(S.ban[R.id])delete S.ban[R.id];else{S.ban[R.id]=R.txt;toast('Kommt nicht mehr dran')}save();buzz(8);refresh()},unban(a){delete S.ban[a];save();refresh()},copyBans(){U.code=Object.values(S.ban).join('\n');A.copy()},
  unseen(){S.seen={};save();toast('Alle Fragen sind wieder neu')},
  wipe(){ask('Alles löschen?','Spieler, Gruppen, Punkte und eigene Decks verschwinden für immer.','Löschen',()=>{S=fresh();save();theme();closeAll();refresh();toast('Alles gelöscht')})},
  async export(){if(EMB){try{const d=self.claude&&await Promise.race([claude.use('downloads'),new Promise(r=>setTimeout(r,5000,null))]);if(!d)return toast('Sichern geht in der Vorschau nicht');await d.save({filename:'partyspiele-sicherung.json',data:JSON.stringify(S)});toast('Sicherung gespeichert')}catch(e){toast('Nicht gespeichert')}return}
