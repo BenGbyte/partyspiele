@@ -85,6 +85,37 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   }
   ok('Nichts ragt seitlich heraus');
 
+  // iPhone-Tastatur nachgestellt: Die Seite bleibt gleich groß, iOS schiebt nur den sichtbaren Bereich hoch
+  for (const [width, height, taste] of [[390, 844, 336], [320, 568, 253]]) {
+    const ios = await (await browser.newContext({ viewport: { width, height }, hasTouch: true, isMobile: true })).newPage();
+    ios.on('pageerror', e => fehler.push(e.message));
+    await ios.addInitScript(taste => {
+      const vv = new EventTarget; vv.scale = 1; vv.offsetTop = 0; vv.height = innerHeight;
+      Object.defineProperty(window, 'visualViewport', { value: vv });
+      window.scrollTo = () => { if (vv.offsetTop) { vv.offsetTop = 0; setTimeout(() => vv.dispatchEvent(new Event('scroll'))) } };
+      window.tastatur = (auf, schub) => { vv.height = innerHeight - (auf ? taste : 0); vv.offsetTop = auf ? schub : 0; vv.dispatchEvent(new Event('resize')) };
+    }, taste);
+    await ios.goto(SEITE); await ios.waitForTimeout(700);
+    const stellen = {
+      ans: () => { G = 'q'; deal(); R.who = false; R.cur = 0; go('card') },
+      add: () => { S.players = Array.from({ length: 9 }, (_, i) => ({ id: 'x' + i, name: 'Spieler ' + i, hat: i })); go('setup') },
+      f1: () => { S.own = [{ id: 'own:t', type: 'q', name: 'Test', items: [] }]; U.own = S.own[0]; go('own') },
+      code: () => open('code'),
+    };
+    for (const [id, hin] of Object.entries(stellen)) for (const schub of [0, taste - 40, taste]) {
+      await ios.evaluate(hin); await ios.waitForTimeout(700);
+      const [oben, unten] = await ios.evaluate(async ([id, schub]) => {
+        const e = document.querySelector(`.screen:not([inert]) #${id}, .sheet #${id}`); e.focus({ preventScroll: true }); tastatur(true, schub);
+        await new Promise(r => setTimeout(r, 1300)); const b = e.getBoundingClientRect(); return [b.top, b.bottom];
+      }, [id, schub]);
+      assert(oben >= 0 && unten <= height - taste, `Feld ${id} verdeckt: ${oben} bis ${unten}, frei bis ${height - taste} (${width}x${height}, Schub ${schub})`);
+      await ios.evaluate(() => { document.activeElement.blur(); tastatur(false) }); await ios.waitForTimeout(900);
+      assert.equal(await ios.evaluate(() => document.documentElement.style.getPropertyValue('--kb')), '0px');
+      if (id == 'code') await ios.evaluate(() => close()), await ios.waitForTimeout(500);
+    }
+  }
+  ok('Eingabefelder bleiben über der iPhone-Tastatur');
+
   assert.deepStrictEqual(fehler, []);
   await browser.close(); server.close();
   console.log('Alles bestanden');
