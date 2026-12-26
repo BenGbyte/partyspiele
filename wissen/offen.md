@@ -2,7 +2,7 @@
 
 ## 1. Aufträge
 
-Keine offen. Fragen und Wörter wurden mit 1.4 überarbeitet: 1.590 Fragenpaare (30 je Kategorie) und 2.400 Wörter (40 je Kategorie).
+Keine offen. Fragen und Wörter wurden mit 1.4 überarbeitet und mit 1.5 verdoppelt: 3.180 Fragenpaare (60 je Kategorie) und 4.800 Wörter (80 je Kategorie).
 
 Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nicht einzeln bestätigt: realistische statt absurder Szenarien, keine Annahmen wie „jeder hat einen Ex“, keine Fragen, die mit „und“ zwei Dinge verbinden. „Ex“ kommt deshalb außerhalb von „Dating & Ex“ seltener vor, aber noch vor.
 
@@ -14,7 +14,7 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 - Zu dritt hat jeder nur 1 Stimme. Sich selbst kann man nicht wählen. Bei Gleichstand gilt niemand als gewählt.
 - Standard: 2 Runden, Voting an.
 - Helles Design und Sicherung als Datei.
-- Seit 1.4: 30 Fragenpaare und 40 Wörter je Kategorie. Spicy und Schwarzer Humor wurden dafür von 83 und 73 auf die besten 30 gekürzt, der Rest steht im Git-Verlauf.
+- Die mit 1.5 ergänzten Fragen und Wörter hat noch niemand in einer echten Runde gespielt. Schwache fallen am besten beim Spielen auf (Aussortieren).
 - Seit 1.3: Fragen und Wörter nach der Auflösung aussortieren (Liste in den Einstellungen kopierbar), laufende Runde nach dem Schließen der App fortsetzen.
 
 ## 3. Noch ungetestet
