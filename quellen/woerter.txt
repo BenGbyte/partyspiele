@@ -1,53 +1,43 @@
 # essen | Essen & Trinken | klassiker
 Döner|Mit alles
-Spargel|Urin
-Sushi|Kalt
-Espresso|Wach
+Spargel|Rächt sich später
+Sushi|Roh und teuer
+Espresso|Kurz und stark
 Nutella|Löffel
 Knoblauch|Atem
 Leberkäse|Lüge
 Austern|Schlürfen
 Rotwein|Teppich
-Popcorn|Film
+Popcorn|Im Dunkeln
 Tofu|Strafe
 Spiegelei|Verhütung
 Ananas|Tropen
-Lasagne|Kater Garfield
-Eiswürfel|Schmelzen
-Senf|Aus der Tube
-Honig|Bienenkotze
+Senf|Seinen dazugeben
+Honig|Fleißarbeit
 Fondue|Käse
 Wassermelone|Klopfen
 Chili|Tränen
-Pizza|Karton
+Pizza|Rettet den Abend
 Currywurst|Schale
-Pommes|Salz
+Pommes|Finger ablecken
 Schnitzel|Schläge
 Lakritz|Streitfall
 Zwiebel|Ausziehen
-Avocado|Kern
+Avocado|Miete
 Oliven|Entkernt
-Kaviar|Ungeboren
+Kaviar|Angeber
 Rosenkohl|Kindheitstrauma
-Fischstäbchen|Panade
 Gurke|Größe
 Banane|Rein damit
 Schokolade|Sexersatz
-Rührei|Frühstück
 Blauschimmelkäse|Pelz
-Spaghetti|Schlürfen
+Spaghetti|Aufdrehen
 Sauerkraut|Fass
-Erdnussbutter|Gaumen
-Pfannkuchen|Flach
-Croissant|Krümel
 Gulasch|Reste vom Chef
 Mettbrötchen|Nackt und roh
-Haferflocken|Gefängnis
 Hackfleisch|Durchgedreht
-Blutwurst|Geronnen
 Weißwurst|Pelle runter
 Bockwurst|Länge
-Hodensuppe|Mutprobe
 Bohneneintopf|Druckausgleich
 # alltag | Gegenstände | klassiker
 Wecker|Mordlust
@@ -56,38 +46,31 @@ Zahnbürste|Vibriert
 Regenschirm|Vergessen
 Fernbedienung|Suchen
 Klobrille|Runter damit
-Steuererklärung|Papier
+Steuererklärung|Morgen vielleicht
 Matratze|Beweise
-Aufzug|Stehen
-Parkplatz|Rückwärts
+Aufzug|Peinliches Schweigen
 Socke|Einsamer Abend
-Passwort|Vergessen
-Kaugummi|Schulbank
+Passwort|Falsch
 Nachbar|Hört mit
 Mülltonne|Runterbringen
 Ladekabel|Verheddert
 Spiegel|Enttäuschung
-Föhn|Badewanne
+Föhn|Heiße Luft
 Klopapier|Notstand
-Waschmaschine|Draufsetzen
-Kerze|Tropfen
-Schere|Spitz
-Portemonnaie|Hintern
-Brille|Putzen
+Waschmaschine|Schleudertrauma
+Portemonnaie|Gähnende Leere
+Brille|Beschlägt
 Kugelschreiber|Klauen
-Koffer|Rollen
-Teppich|Leiche
+Koffer|Draufsetzen
+Teppich|Drunterkehren
 Hängematte|Verrenkung
 Feuerzeug|Tasche
 Wärmflasche|Partnerersatz
-Nagelknipser|Fliegen
-Stempel|Amt
 Mikrowelle|Pling
 Schlüssel|Reinstecken
-Kissen|Ersticken
+Kissen|Nachts umklammert
 Duschkopf|Beste Freundin
-Badewanne|Föhn
-Vorhang|Ziehen
+Badewanne|Zu zweit zu eng
 Briefkasten|Schlitz
 Kaffeemaschine|Tropfen
 Rasierer|Klinge
@@ -99,12 +82,12 @@ Lottoschein|Hoffnung
 Müllbeutel|Tropft
 # orte | Orte | klassiker
 Sauna|Nackt
-Friedhof|Endstation
-Flughafen|Koffer
+Friedhof|Ruhige Nachbarn
+Flughafen|Viel zu früh da
 Baumarkt|Männerparadies
 Fitnessstudio|Stöhnen
 Gefängnis|Duschen
-Casino|Glück
+Casino|Hemd weg
 Zahnarzt|Weit aufmachen
 Kirche|Knien
 Dönerladen|Geöffnet
@@ -113,7 +96,6 @@ Standesamt|Letzte Chance
 Kreuzfahrtschiff|Buffet
 Autobahnraststätte|Parken
 Wartezimmer|Husten
-Dachboden|Leiche
 Las Vegas|Eskalation
 Bibliothek|Flüstern
 Zoo|Lebenslänglich
@@ -124,24 +106,18 @@ Krankenhaus|Hinten offen
 Museum|Alt und nackt
 Bauernhof|Melken
 Friseursalon|Kopf hinhalten
-Parkhaus|Überfall
+Parkhaus|Ebene vergessen
 Kino|Letzte Reihe
-Leuchtturm|Phallus
-Zirkus|Zelt
-Spielplatz|Sand
-Supermarkt|Schlange
-Waschsalon|Münzen
-Aussichtsplattform|Knie
+Zirkus|Clowns
+Supermarkt|Falsche Schlange
 Tattoostudio|Nadel
 Escape Room|Schloss
 Schrebergarten|Zaun
 Kloster|Trockenzeit
-Schlachthof|Fließband
-Bahnhofsklo|Loch in der Wand
-Keller|Leiche
+Bahnhofsklo|Fünfzig Cent
+Keller|Lieber nicht allein
 Hotelbar|Zimmernummer
 Altersheim|Warteschleife
-Leichenhalle|Kühl
 Rotlichtviertel|Schaufenster
 Swingerclub|Bademantel
 Umkleide|Vergleichen
@@ -152,21 +128,20 @@ Hebamme|Pressen
 Pilot|Stewardess
 Lehrer|Ferien
 Politiker|Lügen
-Detektiv|Beobachten
 Koch|Spucke
 Masseur|Happy End
 Klempner|Rohr verlegen
 DJ|Regler
 Richter|Hammer
 Psychologe|Mutter
-Metzger|Blutige Hände
+Metzger|Bisschen mehr
 Zauberer|Finger
 Influencer|Kein Beruf
 Postbote|Vater unbekannt
 Feuerwehrmann|Schlauch
-Proktologe|Finger
-Astronaut|Höhe
-Kellner|Tablett
+Proktologe|Dunkle Einblicke
+Astronaut|Windel
+Kellner|Daumen in der Suppe
 Gynäkologe|Arbeitsplatz
 Bäcker|Früh
 Friseur|Plaudertasche
@@ -176,130 +151,107 @@ Schornsteinfeger|Durchputzen
 Tätowierer|Schmerz
 Schauspieler|Maske
 Fahrlehrer|Todesangst
-Makler|Lage
+Makler|Provision
 Spion|Zeitung
 Chirurg|Ups
 Pfarrer|Verzicht
-Bademeister|Rote Hose
-Müllmann|Früh wach
-Fluglotse|Funk
-Hausmeister|Porno
+Bademeister|Nicht rennen
+Hausmeister|Tausend Schlüssel
 Gerichtsvollzieher|Ungebeten
 Barkeeper|Schütteln
-Fotograf|Lächeln
-Totengräber|Tiefe
-Callboy|Stundenlohn
+Fotograf|Bauch einziehen
 Stripperin|Trinkgeld
-Tierpräparator|Ausstopfen
-Pornodarsteller|Ausdauer
 Urologe|Husten bitte
 # tiere | Tiere | klassiker
 Faultier|Montag
 Pinguin|Frack
 Stinktier|Abstand
-Giraffe|Hals
-Qualle|Meer
+Giraffe|Überblick
 Mops|Atemnot
 Hai|Blut
-Mücke|Sommer
-Nacktkatze|Hodensack
+Mücke|Nachts am Ohr
+Nacktkatze|Faltiger Opa
 Schwan|Aggressiv
-Kamel|Reiten
+Kamel|Säuft auf Vorrat
 Zecke|Schmarotzer
 Krake|Acht Hände
 Papagei|Nachplappern
 Igel|Vorsicht beim Sex
-Regenwurm|Zweigeteilt
 Katze|Psychopath
 Hund|Schnüffeln
 Elefant|Gedächtnis
 Schildkröte|Runzlig
 Hamster|Klodeckel
-Krokodil|Tasche
-Löwe|Mähne
-Ameise|Straße
-Delfin|Klug
-Kuh|Melken
+Krokodil|Handtasche
+Löwe|Lässt Frauen arbeiten
+Kuh|Alles zweimal kauen
 Esel|Ausstattung
 Pfau|Angeber
-Eule|Drehen
-Floh|Sprung
-Känguru|Beutel
+Känguru|Boxt
 Taube|Scheißt drauf
 Wal|Riesenteil
-Wildschwein|Vorgarten
 Waschbär|Dieb
 Gottesanbeterin|Nach dem Sex
 Kaninchen|Dauergeil
 Chamäleon|Tarnung
-Maulwurf|Blind
 Kakerlake|Überleben
 Lama|Spucken
-Blutegel|Saugen
 Goldfisch|Klospülung
 Hahn|Früh dran
 Ziege|Meckern
 Seepferdchen|Schwangerer Mann
 Bandwurm|Mitbewohner
 Schwein|Dreckig
-Zuchtbulle|Samen
-Geier|Wartet auf den Tod
-Bonobo|Problemlösung
+Geier|Wartet geduldig
 # getraenke | Getränke | klassiker
 Bier|Bauch
 Jägermeister|Filmriss
 Milch|Euter
 Champagner|Vorzeitig
-Aperol Spritz|Orange
-Cola|Koffein
+Aperol Spritz|Drei Freundinnen
+Cola|Mit Schuss
 Leitungswasser|Geizhals
 Whisky|Fass
 Bubble Tea|Kugeln
-Kamillentee|Durchfall
-Smoothie|Mixer
+Smoothie|Gesund getarnt
 Sangria|Eimer
-Cappuccino|Schaum
+Cappuccino|Milchbart
 Absinth|Ohr ab
 Hustensaft|Rausch auf Rezept
 Proteinshake|Schlucken
 Apfelschorle|Kinderkarte
 Caipirinha|Stoßen
-Energydrink|Dose
+Energydrink|Herzrasen
 Kakao|Haut
-Wein|Verkostung
+Wein|Abgang
 Radler|Weichei
 Prosecco|Tante
 Tomatensaft|Nur im Flugzeug
-Eierpunsch|Klebrig
 Gin Tonic|Gurke
 Ouzo|Aufs Haus
-Mineralwasser|Blasen
 Milkshake|Strohhalm
 Grüner Tee|Geduld
-Rum|Seefahrt
+Rum|Piraten
 Eiskaffee|Sahne
-Pfefferminztee|Bauchweh
-Bloody Mary|Blutig
+Bloody Mary|Sellerie
 Mojito|Minze
 Wodka|Frühstück in Russland
 Limonade|Kindheit
-Buttermilch|Glibber
-Eistee|Tetrapak
+Eistee|Klassenfahrt
 Tequila|Lecken
 Sekt|Ausrede
-Muttermilch|Nippel
 Sex on the Beach|Sand
 Selbstgebrannter|Erblinden
 Orgasmus-Shot|Bestellung peinlich
 Prostatatee|Alte Männer
 # sport | Sport | klassiker
 Fußball|Schwalbe
-Boxen|Gehirnschaden
+Boxen|Blaues Auge
 Golf|Einlochen
 Ringen|Männer umarmen
 Bowling|Finger rein
-Synchronschwimmen|Unter Wasser spreizen
-Poledance|Beine breit
+Synchronschwimmen|Nasenklammer
+Poledance|An die Stange
 Marathon|Blutige Nippel
 Yoga|Herabschauender Hund
 Skispringen|Fliegen
@@ -312,74 +264,61 @@ Tennis|Stöhnen
 Schach|Dame opfern
 Bungee-Jumping|Kurz vor tot
 Gewichtheben|Pupsgefahr
-Minigolf|Familie
-Volleyball|Netz
-Wasserball|Unter Wasser
-Judo|Gürtel
+Minigolf|Letzte Bahn
+Volleyball|Knappe Hosen
+Wasserball|Unten wird getreten
 Biathlon|Puste
-Rodeln|Aufeinanderliegen
 Formel 1|Boxenstopp
-Klettern|Griff
+Klettern|Am Seil hängen
 Wellenreiten|Brett
 Billard|Stoßen
 Eiskunstlauf|Glitzer
-Hammerwurf|Drehung
-Hürdenlauf|Sprung
 Stabhochsprung|Langer Stab
 Tischtennis|Rundlauf
-Rudern|Rücken
+Rudern|Rückwärts zum Sieg
 Fechten|Stoß
 Fallschirmspringen|Letzter Fehler
 Kegeln|Alle neune
-Handball|Harz
 Turnen|Spagat
 Pilates|Beckenboden
 Angeln|Rute
-Schwimmen|Bahnen
-Spagat|Aua
+Schwimmen|Fremdes Pflaster
 Schlammcatchen|Rutschig
 Nacktwandern|Zecken
 # kleidung | Kleidung | klassiker
 Tanga|Zahnseide
-Krawatte|Erdrosseln
+Krawatte|Zu eng
 Bademantel|Aufblitzen
 Socken in Sandalen|Verhütung
 Jogginghose|Beule
 High Heels|Anbehalten
 Korsett|Atemnot
 Badehose|Kaltes Wasser
-Pelzmantel|Tote Tiere
-Gummistiefel|Matsch
+Pelzmantel|Farbbeutel
 Lederjacke|Motorrad
-Leggings|Kamel
+Leggings|Nichts bleibt geheim
 Schlafanzug|Sonntag
-Sonnenbrille|Verstecken
+Sonnenbrille|Kater verstecken
 Zwangsjacke|Kuscheln allein
 Strumpfhose|Bankraub
 Hosenträger|Schnalzen
 Rollkragen|Hals
 BH|Einhändig
 Boxershorts|Baumelt
-Bikini|Ziehen
-Gürtel|Loch
-Handschuhe|Verloren
-Fliege|Kellner
+Bikini|Dreiecke
+Gürtel|Ein Loch weiter
+Handschuhe|Einer fehlt
 Minirock|Windstoß
-Schal|Wickeln
-Mütze|Frisur
-Smoking|Anlass
+Mütze|Haare im Eimer
 Hawaiihemd|Papageien
 Skinny Jeans|Unfruchtbar
 Kniestrümpfe|Rutschen
-Badelatschen|Quietschen
 Trenchcoat|Exhibitionist
 Skianzug|Klo
-Latzhose|Träger
-Unterhemd|Alkoholiker
-Hoodie|Klauen
+Unterhemd|Vom Papa
+Hoodie|Klaut die Freundin
 Cowboystiefel|Sporen
 Crop Top|Bauch
-Kimono|Schleife
 Lederhose|Quietschen
 Hosenstall|Zugluft
 Push-up-BH|Mogelpackung
@@ -388,61 +327,57 @@ Lederstiefel|Ablecken
 Windel|Wieder ab 80
 Latexanzug|Babypuder
 # werkzeug | Werkzeug & Haushalt | klassiker
-Hammer|Schädel
+Hammer|Daumen
 Bohrmaschine|Tief rein
 Pümpel|Saugen
-Klebeband|Entführung
-Kettensäge|Massaker
+Klebeband|Hält die Welt zusammen
+Kettensäge|Bitte nicht sonntags
 Akkuschrauber|Kräftig
 Zollstock|Männer übertreiben
 Schraubzwinge|Quetschen
-Axt|Familiendrama
-Taschenlampe|Dunkel
+Axt|Holz vor der Hütte
 Dampfreiniger|Zischen
 Fliegenklatsche|Hintern
-Bügeleisen|Falten
+Bügeleisen|Noch an?
 Korkenzieher|Drehen
 Nudelholz|Hausfrau wartet
 Heckenschere|Nachbar
-Schaufel|Leiche
+Schaufel|Tief graben
 Schleifpapier|Klopapier alternativ
 Leiter|Rock
 Spülmaschine|Einräumen
 Wischmopp|Eimer
-Toaster|Badewanne
-Schraubenzieher|Drehen
+Toaster|Springt raus
+Schraubenzieher|Immer der falsche
 Dosenöffner|Kurbel
 Kreissäge|Neun Finger
 Wasserwaage|Schief
 Zange|Kneifen
 Kabelbinder|Handgelenke
 Gießkanne|Tülle
-Thermoskanne|Ausflug
-Bratpfanne|Hinterkopf
-Wäscheleine|Klammer
+Bratpfanne|Ehestreit
+Wäscheleine|Alles hängt raus
 Sekundenkleber|Peinliche Notaufnahme
-Pinsel|Borsten
 Schneebesen|Sahne
-Abflussreiniger|Säurebad
+Abflussreiniger|Haarige Sache
 Dübel|Passt nicht rein
 Mixer|Deckel
 Klobürste|Spuren
-Knoblauchpresse|Quetschen
-Gummihandschuhe|Keine Spuren
-Vorschlaghammer|Eifersucht
-Fleischwolf|Beweise vernichten
-Fleischerbeil|Knochen
+Knoblauchpresse|Will keiner abwaschen
+Gummihandschuhe|Jetzt wird es ernst
+Vorschlaghammer|Renovieren mit Wut
+Fleischwolf|Durchgedreht
 # koerper | Körperteile | klassiker
 Bauchnabel|Schnaps
 Hintern|Klatschen
 Zunge|Talent
 Ellenbogen|Stoßen
-Kniescheibe|Vorne
+Kniescheibe|Skiunfall
 Augenbraue|Zupfen
 Doppelkinn|Selfie
 Nippel|Kalt
 Ohrläppchen|Knabbern
-Weisheitszahn|Unnötig
+Weisheitszahn|Hamsterbacken
 Achselhöhle|Gestank
 Kleiner Zeh|Tischkante
 Adamsapfel|Schlucken
@@ -453,7 +388,7 @@ Brusthaar|Goldkette
 Wade|Krampf
 Zeigefinger|Drohen
 Muttermal|Kontrolle
-Leber|Opfer
+Leber|Arbeitet am Wochenende
 Rippe|Selbst drankommen
 Bierbauch|Schwanger
 Prostata|Finger
@@ -468,20 +403,20 @@ Penis|Vermessung
 Hoden|Volltreffer
 Brüste|Augen hier oben
 Schamhaare|Frisur
-Vorhaut|Schnipp
 Arschritze|Bauarbeiter
 Speckröllchen|Festhalten
 Mandeln|Tief im Hals
+Nase|Läuft gern weg
+Ohr|Rein und wieder raus
 # party | Party & Nachtleben | party
 Tequila|Lecken
 Karaoke|Ohrenbluten
 Kater|Nie wieder
 Türsteher|Heute nicht
-Discokugel|Decke
 Bierpong|Fremde Spucke
 Garderobe|Quickie
 Polonaise|Anfassen
-Shisha|Rauch
+Shisha|Doppelapfel
 Taxi|Nicht kotzen
 Kondom|Luftballon
 Flaschendrehen|Zunge
@@ -489,33 +424,28 @@ Filmriss|Unschuldig
 Trinkspiel|Regeln
 Afterparty|Fremde Wohnung
 Dixi-Klo|Luft anhalten
-Festival|Zelt
 Glitzer|Überall
 Knutschfleck|Rollkragen
 Stagediving|Grapschen
-DJ-Pult|Wünsche
+DJ-Pult|Keine Wünsche
 Nebelmaschine|Husten
-Barhocker|Absturz
 Clubstempel|Handrücken
 Katerfrühstück|Rollmops
-Zigarettenautomat|Kleingeld
 Tanzfläche|Reiben
-Wodka-Shot|Kurz
 Kotzen|Haare halten
 Schaumparty|Pilz
 Mottoparty|Verkleiden
 Whirlpool|Wessen Fuß
 Goldkettchen|Brust
-Damentoilette|Koks
-Partykeller|Holz
+Damentoilette|Nie allein
+Partykeller|Holzvertäfelung
 Zapfanlage|Hahn
-Heimweg|Einer zu viel
+Heimweg|Schlangenlinien
 Spätkauf|Letzte Rettung
 Absacker|Einer noch
-Silent Disco|Kopfhörer
+Silent Disco|Alle bekloppt
 Vergessener Schlüssel|Klingeln
 Clubklo|Zu zweit
-Trockener Alkoholiker|Fahrer
 Nacktbaden|Schrumpfen
 Strip-Karaoke|Doppelt peinlich
 Partyschreck|Um zehn im Bett
@@ -524,45 +454,50 @@ Zelt|Stöhnen
 Schlafsack|Zu zweit
 Isomatte|Wund gescheuert
 Moshpit|Zähne
-Dosenravioli|Kotze
+Dosenravioli|Kalt gelöffelt
 Schlamm|Catchen
 Festivalbändchen|Abschneiden
 Campingkocher|Gas
-Headliner|Letzter
+Headliner|Viel zu spät
 Regenponcho|Riesenkondom
 Bierdusche|Einzige Dusche
-Flunkyball|Kotzen
-Bühne|Oben
+Flunkyball|Flasche in der Mitte
+Bühne|Zu weit weg
 Crowdsurfing|Fremde Hände
 Dosenbier|Frühstück
 Ohrstöpsel|Schaumstoff
-Klappstuhl|Einklemmen
-Wasserkanister|Schleppen
+Klappstuhl|Thron
+Wasserkanister|Zwei Kilometer
 Sonnenstich|Kopf
 Feuchttücher|Katzenwäsche
-Bollerwagen|Leichentransport
+Bollerwagen|Vatertag
 Pavillon|Sturm
 Zugabe|Rufen
 Security|Körbchenkontrolle
 Merchandise|Überteuert
 Seifenblasen|Pusten
-Panzertape|Mund
+Panzertape|Repariert alles
 Lagerfeuer|Gitarre
 Zeltnachbar|Alles gehört
 Dixi-Klo umwerfen|Todsünde
 Zeltsex|Schattentheater
-Kotzbeutel|Warm
-Urinflasche|Nachts
 Festivalfreundin|Name vergessen
+Gummistiefel|Bis zum Knie
+Luftmatratze|Morgens platt
+Dixi-Klo|Luft anhalten
+Vorband|Kennt keiner
+Handyempfang|Ein Balken
+Kühlbox|Wichtiger als Kleidung
+Regenwolke|Pünktlich zum Aufbau
+Nächtlicher Klogang|Stirnlampe
 # kneipe | Kneipe & Trinkspiele | party
 Bierdeckel|Schulden
-Dartscheibe|Mitte
 Wirt|Beichtvater
 Stammgast|Kein Zuhause
 Kneipenquiz|Raten
 Looping Louie|Flugzeug
 Mäxchen|Lügen
-Kicker|Drehen
+Kicker|Nicht kurbeln
 Flipperautomat|Kugel
 Kurzer|Kleiner Mann
 Ein Meter Bier|Brett
@@ -574,9 +509,9 @@ Freibier|Freunde
 Bierstiefel|Fußpilz
 Zechprellen|Rennen
 Ich hab noch nie|Geständnis
-Skat|Drei
+Skat|Zwei gegen einen
 Würfelbecher|Knallen
-Erdnüsse|Urinspuren
+Erdnüsse|Fremde Finger
 Jukebox|Münze
 Schnapsglas|Boden
 Arschkarte|Pech
@@ -591,7 +526,11 @@ Kneipenschlägerei|Barhocker
 Pinkelrinne|Nachbar guckt
 Kondomautomat|Optimist
 Zapfhahn|Tropft
-Lebertod|Prost
+Aschenbecher|Voll bis oben
+Barkeeper|Kennt alle Geheimnisse
+Klospruch|Große Philosophie
+Strichliste|Wird immer länger
+Promille|Mehr als gefühlt
 # affaere | Dating & Affären | liebe
 Tinder|Links
 Ex-Freund|Wieder im Bett
@@ -600,27 +539,26 @@ Fremdgehen|Falscher Name
 Dickpic|Ungefragt
 Freundschaft Plus|Gefühle
 Eifersucht|Handy
-Blind Date|Hintertür
+Blind Date|Fluchtweg
 Ghosting|Tot oder Arsch
 Sugardaddy|Taschengeld
 Schwangerschaftstest|Draufpinkeln
 Pille danach|Sonntagsapotheke
-Eheberatung|Zu spät
-Korb|Abfuhr
+Eheberatung|Fünf Jahre zu spät
+Korb|Autsch
 Swingerpärchen|Tauschen
 Verhütung|Ups
 Sexting|Einhändig tippen
-Aufriss|Bar
 Speed-Dating|Klingel
 Trennung|Per WhatsApp
 Trostpflaster|Schnell drüber
 Beziehungspause|Ausrede
 Seitensprung|Dienstreise
 Dating-Profil|Lügen
-Erster Kuss|Nase
+Erster Kuss|Nasen im Weg
 Ex stalken|Daumen verrutscht
 Liebeskummer|Eis und Wein
-Verlobung|Knie
+Verlobung|Auf Knien
 Polyamorie|Kalender
 Offene Beziehung|Nur er weiß es
 Heimlicher Verehrer|Anonym
@@ -636,31 +574,31 @@ Bootycall|Zwei Uhr nachts
 Chlamydien|Mitbringsel
 # romantik | Flirt & Romantik | liebe
 Händchenhalten|Schweiß
-Sonnenuntergang|Kitsch
+Sonnenuntergang|Fünfzig Fotos
 Massageöl|Bettlaken ruiniert
 Kuscheldecke|Flecken
 Anmachspruch|Ohrfeige
-Zwinkern|Auge
+Zwinkern|Was im Auge
 Schmetterlinge im Bauch|Blähungen
 Liebesschloss|Brücke
 Picknick|Zecken
 Tanzkurs|Unterleib
 Badewanne zu zweit|Wer liegt am Stöpsel
 Rosenblätter|Pickst
-Liebeslied|Kotzreiz
+Liebeslied|Schmalz
 Kompliment|Netter Hintern
 Frühstück im Bett|Morgenatem
 Sternschnuppe|Wunsch
-Kamin|Nackt davor
+Kamin|Bärenfell
 Autokino|Beschlagen
 Partnerlook|Peinlich
 Schwarm|Stottern
 Liebe auf den ersten Blick|Brille
-Gänsehaut|Kälte
+Gänsehaut|Gerupft
 Erdbeeren mit Sahne|Ablecken
 Mondschein|Werwolf
 Fernbeziehung|Rechte Hand
-Kuscheltier|Schießbude
+Kuscheltier|Dritter im Bett
 Lippenstift|Kragen
 Blickkontakt|Wegschauen
 Serenade|Balkon
@@ -668,6 +606,13 @@ Liebesroman|Einhändig lesen
 Knie streicheln|Höher
 Heiratsantrag im Stadion|Buhrufe
 Unterm Sternenhimmel|Mücken am Po
+Whirlpool|Blubbert verdächtig
+Nackenmassage|Wandert tiefer
+Kuschelsocken|Sexy ist anders
+Liebesfilm|Einer schläft
+Tandemfahrt|Hinten faul
+Hotelwochenende|Kaum rausgegangen
+Erster gemeinsamer Urlaub|Härtetest
 # paarleben | Beziehungsalltag | liebe
 Schnarchen|Mordmotiv
 Zahnpastatube|Ausdrücken
@@ -690,11 +635,11 @@ Hund statt Kind|Kastriert
 Silberhochzeit|Lebenslänglich
 Offene Badtür|Romantik tot
 Heizung|Pulli
-Handyortung|Bordell
+Handyortung|Angeblich im Büro
 Socken auf dem Boden|Daneben
 Bausparvertrag|Vorspiel
 Jahrestag|Tankstelle
-Zusammenziehen|Kisten
+Zusammenziehen|Wessen Sofa
 Doppelbett|Eigene Decke
 Paartherapie|Der andere ist schuld
 Schwiegereltern|Vergiften
@@ -703,35 +648,30 @@ Furzen unter der Decke|Echte Liebe
 Pflichtsex|Sonntag
 Mundgeruch am Morgen|Kuss
 Zehennägel im Bett|Kratzen
-Lebensversicherung|Motiv
+Lebensversicherung|Plötzlich so nett
+Bettdecke|Nächtlicher Krieg
+Abwasch|Muss noch einweichen
+IKEA-Besuch|Trennung am Samstag
+Netflix-Serie|Heimlich weitergeschaut
+Besuch der Eltern|Schnell aufräumen
 # spicy | Spicy | ab18
 Handschellen|Schlüssel weg
 Vibrator|Nachttisch summt
 Dreier|Wohin mit den Händen
 One-Night-Stand|Wie heißt du nochmal
 Gleitgel|Flutscht
-Striptease|Ausziehen
 Swingerclub|Handtuch unterlegen
 Kamasutra|Hexenschuss
-Peitsche|Knall
 Orgasmus|Gesicht
 Vorgetäuschter Orgasmus|Schauspiel
 Nacktfoto|Winkel
 Quickie|Hose an
-Dessous|Spitze
-Bordell|Stundenweise
-Fesselspiele|Knoten
-Zungenkuss|Mandeln
 Dirty Talk|Lachanfall
 Morgenlatte|Pinkeln schwierig
 Viagra|Vier Stunden
-Latex|Quietschen
 Walk of Shame|Unterhose in der Tasche
 Blowjob|Zähne
-Neunundsechzig|Nase
-Löffelchenstellung|Spürt was
 Doggystyle|Nicht anschauen
-Reiterstellung|Cowgirl
 Missionarsstellung|Decke anstarren
 Analsex|Falsches Loch
 Handjob|Handcreme
@@ -739,34 +679,21 @@ Domina|Ja, Herrin
 Penisring|Schmuck
 Kondom|Spaßbremse
 Buttplug|Sitzen
-Analkette|Perlen
 Gummipuppe|Bläst nicht zurück
-Sexschaukel|Deckenhaken
 Safeword|Ananas
-Augenbinde|Dunkel
 Knebel|Sabbern
-Erotikmassage|Happy End
 Porno|Stiefschwester
 OnlyFans|Füße
-Telefonsex|Leitung
 Selbstbefriedigung|Taschentuch
 G-Punkt|Existiert angeblich
 Vorspiel|Übersprungen
-Fußfetisch|Zehen
-Knutschfleck am Oberschenkel|Verdächtig
 Sex im Auto|Hupe
 Sex am Strand|Schmirgelpapier
-Swingerurlaub|Schlüssel
-Schlafzimmerblick|Augen
-Reizwäsche|Strapse
 Penispumpe|Unterdruck
 Squirten|Handtuch
 Sperma|Ananas hilft
 Cunnilingus|Zungenkrampf
 Rimming|Vorher duschen
-Analbleaching|Weiß
-Sexspielzeug im Handgepäck|Vibriert
-Bukkake|Sonnenbrille
 Glory Hole|Vertrauen
 # schwarz | Schwarzer Humor | ab18
 Sarg|Probeliegen
@@ -780,50 +707,30 @@ Auftragskiller|Quittung
 Kannibale|Gäste zum Essen
 Obduktion|Innere Werte
 Witwe|Wieder zu haben
-Grabrede|Arschloch loben
-Gift|Schwiegermutter
 Hölle|Alle Freunde da
 Krematorium|Gut durch
 Koma|Ausschlafen
 Beinprothese|Halber Schuhpreis
-Voodoopuppe|Nadel
-Geist|Geräusche
 Leichenwagen|Kein Gegenverkehr
 Zombie|Montag
 Elektrischer Stuhl|Letzter Kick
-Totenkopf|Grinsen
 Scheintod|Kratzspuren
 Organspende|Herz verschenken
-Friedhofsgärtner|Guter Dünger
-Grabstein|Schwerer Abschied
 Pathologe|Stille Patienten
 Erbschaft|Freudentränen
-Organhandel|Zwei Nieren
 Leichenstarre|Endlich hart
-Kettenraucher|Schneller tot
-Witwenrente|Pilzgericht
 Letzte Ölung|Vor dem Braten
-Galgen|Abhängen
-Mordopfer|Umriss
 Seebestattung|Fischfutter
 Todesanzeige|Endlich in der Zeitung
 Beerdigung|Buffet
 Letzter Wunsch|Verlängerung
 Beileidskarte|Herzlichen Glückwunsch
-Pestarzt|Schnabel
 Ausgestopftes Tier|Oma daneben
-Massengrab|Gruppenkuscheln
 Beatmungsgerät|Handy laden
 Rollstuhl|Bergab
-Leichensack|Reißverschluss
-Friedhof der Kuscheltiere|Zurück
 Sterbehilfe|Schweiz
-Lawine|Kalt erwischt
-Landmine|Falscher Schritt
-Blindenhund|Zebrastreifen
 Amputation|Abspecken
 Totenwache|Eingeschlafen
-Tollwut|Schaum
 Schrumpfkopf|Zu heiß gewaschen
 Grabräuber|Goldzähne
 Menschenfleisch|Schmeckt wie Huhn
@@ -879,7 +786,6 @@ Achselschweiß|Umarmung
 Nasenhaar|Zupfen
 Filzläuse|Andenken
 Darmspiegelung|Vorher essen gehen
-Arschgeweih|2000er
 Hämorrhoiden|Kissenring
 Mundgeruch|Abstand
 Popel|Snack
@@ -889,7 +795,6 @@ Bremsspur|Vollbremsung
 Fußpilz|Kein Speisepilz
 Rückenhaare|Pullover
 Offener Hosenstall|Durchzug
-Katheter|Aua
 Sabbern|Nachbarschulter
 Klopapier am Schuh|Schleppe
 Schuppen|Schnee
@@ -899,7 +804,6 @@ Pickel|Spiegel putzen
 Blähungen|Aufzug
 Eiter|Vanillesoße
 Urinprobe|Apfelsaft
-Zungenbelag|Pelzig
 Schweißfüße|Raclette
 Warze|Hexe
 Arschhaare|Klopapier verheddert
@@ -910,7 +814,6 @@ Verstopfung|Gebären
 Kopfläuse|Kamm
 Speichelfaden|Kuss
 Einlauf|Andersrum
-Furunkel|Nicht ausdrücken
 Intimrasur|Pflaster
 Kot am Schuh|Teppich
 Nasser Furz|Glücksspiel
@@ -954,7 +857,6 @@ Windelfetisch|Erwachsen
 Natursekt|Kein Alkohol
 Fußfetisch|Käse
 Andreaskreuz|Nicht IKEA
-Analhaken|Angeln
 Furry|Kostüm waschen
 Cuckold|Zuschauer zahlt
 # verbrechen | Verbrechen & Knast | ab18
@@ -996,21 +898,23 @@ Heiratsschwindler|Konto leer
 Knasttattoo|Träne
 Falscher Polizist|Stripper
 Brandstifter|Versicherung
+Handschellen|Klick
+Überwachungskamera|Bitte lächeln
 # trends | Trends & TikTok | jung
 Dubai-Schokolade|Kreditrahmen
 Matcha Latte|Wiese
 Labubu|Hässlich
 Stanley Cup|Henkel
 Airfryer|Fritteuse für Reuige
-Selfiestick|Arm
+Selfiestick|Deppenzepter
 Ringlicht|Augen
 Mundtape|Partner hat Ruhe
 Eisbaden|Schrumpft
 Fidget Spinner|Drehen
 Detox-Saft|Rennen
-Unboxing|Karton
+Unboxing|Nur die Verpackung
 Mukbang|Schmatzen
-ASMR|Kribbeln unten
+ASMR|Kribbeln im Ohr
 Prank|Versteckte Kamera
 Tanz-Challenge|Fremdscham
 Hafermilch|Barista
@@ -1018,11 +922,11 @@ Ice Bucket Challenge|Kübel
 Hot Yoga|Fremder Schweiß
 Tiny House|Eng
 Vape|USB-Stick
-Smartwatch|Puls beim Sex
+Smartwatch|Weiß, wann du schnaufst
 Padel|Glaswand
 Gelnägel|Popo abputzen
 Aufgespritzte Lippen|Schlauchboot
-Selbstbräuner|Trump
+Selbstbräuner|Karotte
 Botox|Pokerface
 Erfolgscoach|Lebt bei Mama
 Doomscrolling|Daumen
@@ -1032,10 +936,11 @@ Protein-Pudding|Furz
 Overnight Oats|Glas
 Morgenroutine|Gelogen
 Edelstein-Rose fürs Gesicht|Rollen
-Analbleaching|Nicht im Gesicht
 Brazilian Butt Lift|Sitzverbot
 Fußfotos verkaufen|Nebenjob
 Ozempic|Spritze
+Proteinriegel|Schmeckt nach Pappe
+Avocadotoast|Kein Eigenheim
 # genz | Jugendsprache | jung
 Cringe|Papa tanzt
 Rizz|Bettgarantie
@@ -1052,14 +957,14 @@ Ick|Falsche Socken
 Main Character|Kopfhörer
 NPC|Hintergrund
 Situationship|Sex ohne Antwort
-FOMO|Orgie ohne dich
+FOMO|Party ohne dich
 Vibe|Stimmung
 Boomer|Schickt Daumen
 Flexen|Angeben
 Simp|Zahlt Füße
 Troll|Kommentar
 Lost|Tinder mit 40
-Safe|Sicher
+Safe|Ohne Zweifel
 Shippen|Traumpaar
 Hater|Kein Leben
 Side Eye|Blick
@@ -1068,12 +973,15 @@ Glow-up|Nach der Trennung
 YOLO|Ausrede
 Wild|Übertrieben
 Aura|Punkte
-Low Budget|Billig
+Low Budget|Vom Grabbeltisch
 Ghosten|Tot stellen
 Bodycount|Zahl gelogen
 Sugarbaby|Sponsor
 Netflix and Chill|Film egal
 Catfish|Fotos von 2009
+Talahon|Bauchtasche
+Bruder|Nicht verwandt
+Ehrenmann|Hält die Tür auf
 # social | Apps & Internet | jung
 WhatsApp-Gruppe|Familie schweigt
 Sprachnachricht|Podcast
@@ -1081,11 +989,11 @@ Blaue Haken|Feigling
 Instagram-Story|Sie hat geguckt
 Snapchat|Nackt
 Emoji|Pfirsich
-Spam-Mail|Penisverlängerung
-Suchverlauf|Lieber sterben
+Spam-Mail|Reicher Prinz
+Suchverlauf|Bitte niemals zeigen
 WLAN|Reichweite
 Cookies|Weiß alles
-Shitstorm|Morddrohungen
+Shitstorm|Handy aus
 Meme|Weiterleiten
 Google Maps|Umweg
 Podcast|Selbstverliebt
@@ -1093,15 +1001,15 @@ Handyakku|Beim Ex geladen
 Screenshot|Scheidung
 Hashtag|Raute
 Profilbild|Vor 20 Kilo
-Autokorrektur|Ficken statt Fliegen
+Autokorrektur|Schuld an allem
 ChatGPT|Liebesbrief
-Deepfake|Kopf auf Porno
+Deepfake|Nie gesagt
 Follower|Bots mit Brüsten
 Browser-Tabs|Eins davon versaut
 Inkognito-Modus|Taschentücher
 Videokonferenz|Ohne Hose
-YouTube-Werbung|Überspringen
-Kleinanzeigen|Tausche gegen Frau
+YouTube-Werbung|Fünf Sekunden
+Kleinanzeigen|Letzter Preis?
 Lieferando|Faul
 Bluescreen|Panik
 Captcha|Ampeln
@@ -1109,8 +1017,12 @@ Online-Banking|Hinschauen
 Rabattcode|Influencer
 Nudes|Falscher Empfänger
 Familiengruppe|Falsches Foto
-Pornhub|Kommentare lesen
-Sexbot|Verliebt sich
+Gruppenanruf|Alle reden gleichzeitig
+Like|Daumen
+Filter|Haut wie Plastik
+Online-Bewertung|Drei Sterne
+Chatbot|Verliebt sich
+Lesezeichen|Nie wieder geöffnet
 # schule | Schule & Studium | jung
 Spickzettel|Verbrecherkarriere
 Klassenfahrt|Alkohol in Shampoo
@@ -1120,8 +1032,8 @@ Overheadprojektor|Schwitzender Lehrer
 Mathearbeit|Schwitzen
 Hausaufgabenheft|Unterschrift
 Pausenbrot|Lebt schon
-Abiball|Kotzen im Kleid
-Mensa|Lebensmittelvergiftung
+Abiball|Viel zu enger Anzug
+Mensa|Fraglich lecker
 Nachsitzen|Knast für Anfänger
 Vertretungsstunde|Film
 Sitzenbleiben|Alt und bärtig
@@ -1146,10 +1058,16 @@ Referat|Vorlesen
 Schulklo|Rauchzeichen
 Sexualkunde|Banane
 Blauer Brief|Abfangen
+Pausengong|Rettung
+Klassenbuch|Einträge
+Schulranzen|Rückenschaden
+Federmäppchen|Duftstifte
+Direktor|Vorgeladen
+Sportunterricht|Zuletzt gewählt
 # gaming | Gaming & Streaming | jung
 Minecraft|Zehnjähriger beleidigt dich
 Fortnite|Tanz
-FIFA|Tor
+FIFA|Jedes Jahr dasselbe
 Controller|Vibriert
 Endgegner|Schwiegermutter
 Twitch|Badewanne
@@ -1158,7 +1076,7 @@ Lag|Ausrede
 Cheater|Fremdgeher
 Game Boy|Blasen hilft
 Counter-Strike|Bombe
-LAN-Party|Jungfrauen
+LAN-Party|Kabelsalat
 Respawn|Wäre schön
 Highscore|Initialen
 Pac-Man|Fressen
@@ -1170,7 +1088,7 @@ Candy Crush|Chef auf dem Klo
 Farmville|Tante nervt
 Headset|Mutterwitze
 Gaming-Stuhl|Pupskissen
-Virtual Reality|Porno
+Virtual Reality|Gegen den Schrank
 Speedrun|Stoppuhr
 Pokémon Go|Klippe
 Snake|Handy
@@ -1178,12 +1096,15 @@ Wii Sports|Fernseher kaputt
 Rage Quit|Loch in der Wand
 Skin|Mamas Kreditkarte
 Guitar Hero|Plastik
-Tomb Raider|Spitze Brüste
+Tomb Raider|Eckige Kurven
 Sonic|Ringe
-Die Sims|Ertränken
-GTA|Prostituierte
-Pinkelflasche|Keine Pause
+Die Sims|Leiter weg
+GTA|Fremde Autos
 Gamer Girl|Badewasser
+Tutorial|Überspringen
+Speicherpunkt|Kurz davor gestorben
+Let's Play|Anderen zuschauen
+Zocknacht|Draußen wird es hell
 # wgleben | WG-Leben | jung
 Putzplan|Märchen
 WG-Casting|Psychopathen
@@ -1207,16 +1128,24 @@ Untermieter|Nie gesehen
 Semesterticket|Bahn
 Wäscheständer|Dauergast
 Hochbett|Beule beim Sex
-Hausparty|Kotze im Waschbecken
+Hausparty|Nachbar klingelt
 Rundfunkbeitrag|Tot stellen
 Tiefkühlpizza|Kochkunst
 Pfandautomat|Schlange
 Schuhregal|Haufen
-Zimmerpflanze|Mordopfer
+Zimmerpflanze|Durst
 Haushaltskasse|Bier ist Haushalt
 Mitbewohner|Ein Paarungsruf
 Dünne Wände|Mitzählen
 Socke an der Tür|Besetzt
+WG-Küche|Klebt
+Gemeinsames Bad|Schlange am Morgen
+Kühlschrankfach|Grenzverletzung
+Abwasch|Nicht meiner
+Couchsurfer|Bleibt noch kurz
+Klingelschild|Sechs Namen
+Spieleabend|Endet um fünf
+Wasserkocher|Einziges Kochgerät
 # boomer | Boomer-Klassiker | boomer
 Fliesentisch|Trennung
 Raufasertapete|Krümel
@@ -1225,7 +1154,7 @@ Wackeldackel|Nickt alles ab
 Klorolle mit Häkelhut|Auto
 Gartenzwerg|Hose runter
 Kegelclub|Ehefrau ahnt nichts
-Tupperparty|Dildoparty ist besser
+Tupperparty|Deckel fehlt immer
 Wohnwagen|Kolonne
 Kaffeefahrt|Entführung
 Anrufbeantworter|Piep
@@ -1239,7 +1168,7 @@ Trainingsanzug|Ballonseide
 Faxgerät|Lebt in Behörden
 Tennissocken|Verhütung
 Autowäsche am Samstag|Eimer
-Schützenfest|Vollrausch mit Waffe
+Schützenfest|Drei Tage wach
 Musikantenstadl|Folter
 Treppenlift|Letzte Achterbahn
 Outdoorjacke|Mount Fußgängerzone
@@ -1256,6 +1185,8 @@ Feinrippunterhemd|Soßenfleck
 Swingerkeller|Lambada
 Herrenwitz|Nur er lacht
 Viagra vom Arzt|Freitag
+Jägerzaun|Ordnung muss sein
+Kreuzfahrt|Buffet um halb sechs
 # nostalgie | 80er, 90er, 2000er | boomer
 Vokuhila|Kein Sex
 Walkman|Ehe auf Kassette
@@ -1275,7 +1206,7 @@ Bravo|Doktor Sommer
 Schlaghose|Klofußboden
 Loveparade|Pupillen
 Neon-Leggings|Aerobic
-Telefonzelle|Urin
+Telefonzelle|Kleingeld alle
 Polaroid|Nacktfoto ohne Entwickler
 Lavalampe|Blubbern
 Jo-Jo|Schnur
@@ -1295,8 +1226,10 @@ Tamagotchi|Verhungert
 Arschgeweih|Aussicht von hinten
 Erotik-Teletext|Pixelbrüste
 Sexfilm auf VHS|Falsch beschriftet
+Poesiealbum|Schreib was Nettes
+Telefonkarte|Gesammelt
 # oma | Bei Oma | boomer
-Häkeldecke|Sofa
+Häkeldecke|Kratzt am Hintern
 Kompott|Einmachglas
 Klosterfrau Melissengeist|Oma ist voll
 Gebiss|Knutschen im Glas
@@ -1306,15 +1239,15 @@ Sonntagsbraten|Soße
 Lockenwickler|Außerirdische
 Kittelschürze|Nichts drunter
 Stützstrümpfe|Reizwäsche ab 80
-Kreuzworträtsel|Demenz
+Kreuzworträtsel|Fluss mit vier
 Werther's Echte|Papier
-Haftcreme|Blowjob-Unfall
-Sahnetorte|Mordversuch mit Liebe
+Haftcreme|Fester Biss
+Sahnetorte|Nur noch ein Stückchen
 Kaffeeservice|Goldrand
-Fotoalbum|Alle tot
+Fotoalbum|Wer war das noch
 Hörgerät|Hört nur Schlechtes
 Schlagerradio|Mitsummen
-Porzellanpuppe|Beobachtet beim Sex
+Porzellanpuppe|Beobachtet dich nachts
 Franzbranntwein|Trinkt sie heimlich
 Strickpullover|Kratzt
 Vorratskeller|Kriegsbereit
@@ -1333,63 +1266,65 @@ Kaffeekränzchen|Wer ist gestorben
 Rollator|Tuning
 Eierlikör|Oma tanzt
 Grabpflege|Opa gießen
+Häkelnadel|Masche
+Zugluft|Tödliche Gefahr
+Nachschlag|Widerstand zwecklos
 # garten | Garten & Nachbarn | boomer
-Rasenmäher|Mordgedanken
+Rasenmäher|Sonntag verboten
 Gartenschlauch|Spritzt
-Komposthaufen|Leichenversteck
+Komposthaufen|Lebt
 Gartenzaun|Grenze
 Hecke|Untenrum trimmen
 Laubbläser|Bläst sinnlos
 Vogelhaus|Vögeln
 Schneckenkorn|Schleim
-Planschbecken|Warm von Pipi
+Planschbecken|Verdächtig warm
 Regentonne|Mücken
 Kleingartenverein|Diktatur
-Nachbarschaftsstreit|Hund vergiftet
+Nachbarschaftsstreit|Zwei Zentimeter
 Maulwurfshügel|Krieg
 Grillzange|Macht des Mannes
 Tomatenpflanze|Stolz
 Gewächshaus|Spezielle Pflanzen
 Sonnenliege|Nachbar mit Fernglas
 Trampolin|Beckenbodenschwäche
-Unkraut|Mitarbeiter
+Unkraut|Kommt immer wieder
 Hollywoodschaukel|Quietschen
 Buchsbaum|Kugel
-Mähroboter|Igelmörder
+Mähroboter|Arbeitet heimlich
 Mülltrennung|Kontrolle
 Paket beim Nachbarn|Er weiß, was drin ist
 Neugierige Nachbarin|Stasi
 Kehrwoche|Schwaben
-Spaten|Zwei Meter tief
+Spaten|Rücken kaputt
 Fahnenmast|Hochziehen
 Gartenteich|Reiher
 Riesenkürbis|Rekord
-Carport|Stolz
+Carport|Angeberei
 Türspion|Stalker
 Vogelscheuche|Hut
 Rosenschere|Autsch da unten
 Nacktgärtnern|Brennnessel
-Gartenhäcksler|Fargo
+Gartenhäcksler|Nichts für Finger
 Ehepaar im Whirlpool|Nachbarn eingeladen
+Gartenparty|Polizei kommt später
+Rasensprenger|Gratis Dusche
+Feuerschale|Rauch zieht hinterher
 # film | Filmklassiker | popkultur
 Titanic|Beschlagene Scheibe
 James Bond|Schläft mit allen
 Darth Vader|Asthma
 Harry Potter|Zauberstab
-Tatort|Leiche mit Butterbrot
-Dschungelcamp|Hoden
+Tatort|Sonntagabend
 Batman|Mann in Latex
 Dracula|Hals
 King Kong|Blondine
-Der Bachelor|Mund voller Bakterien
 Godzilla|Trampeln
-Pinocchio|Setz dich auf mein Gesicht
+Pinocchio|Lügen sieht man
 Rocky|Matschbirne
 Schneewittchen|Sieben Männer
 Der Pate|Familie
 Terminator|Wiederkommen
-Netflix|Sofa
-Eurovision|Punkte
 Der weiße Hai|Nacktschwimmerin
 Star Wars|Schwert
 Dirty Dancing|Bandscheibe
@@ -1400,35 +1335,29 @@ Avatar|Blau
 Forrest Gump|Lauf
 Fifty Shades of Grey|Baumarkt
 Der König der Löwen|Onkel ist schuld
-Findet Nemo|Mutter tot
+Findet Nemo|Papa dreht durch
 Shrek|Sumpf
 Frankenstein|Ersatzteile
 Indiana Jones|Hut
 Der Exorzist|Kopf dreht sich
-Psycho|Mama im Keller
 Kevin allein zu Haus|Rabeneltern
 Zurück in die Zukunft|Auto
 Herr der Ringe|Schmuck
-Barbie|Untenrum glatt
+Barbie|Untenrum nichts
 Fluch der Karibik|Rum
 E.T.|Leuchtender Finger
 Joker|Lachen
 Fast & Furious|Quietschen
 American Pie|Warmer Apfelkuchen
-Basic Instinct|Unterhose vergessen
 Das Schweigen der Lämmer|Essen mit Freunden
-Saw|Fuß ab
-The Human Centipede|Mund an Po
-Bambi|Trauma
-Hannibal Lecter|Chianti
+Saw|Schwere Entscheidung
 # promis | Prominente | popkultur
 Dieter Bohlen|Solarium
 Heidi Klum|Junger Mann
-Helene Fischer|Eltern rasten aus
+Helene Fischer|Fliegt übers Publikum
 Angela Merkel|Hosenanzug
 Elon Musk|Viele Kinder
 Taylor Swift|Ex-Freunde
-Michael Jackson|Nase
 Stefan Raab|Zähne
 Günther Jauch|Fragen
 Lady Gaga|Fleisch
@@ -1437,13 +1366,12 @@ Albert Einstein|Zunge
 Kleopatra|Schlange
 Arnold Schwarzenegger|Muskeln
 Beyoncé|Königin
-Harald Glööckler|Pompös
 David Hasselhoff|Burger auf dem Boden
 Queen Elizabeth|Überlebte alle
 Cristiano Ronaldo|Jubel
 Thomas Gottschalk|Locken
 Donald Trump|Orange
-Kim Kardashian|Sexvideo
+Kim Kardashian|Berühmt fürs Berühmtsein
 Karl Lagerfeld|Katze erbt
 Boris Becker|Besenkammer
 Lothar Matthäus|Jünger als die Tochter
@@ -1456,28 +1384,20 @@ Udo Lindenberg|Hut
 Barack Obama|Rede
 Leonardo DiCaprio|Ab 25 raus
 Mike Tyson|Ohrensnack
-Jesus|Drei Tage tot
+Jesus|Drei Tage weg
 Bill Gates|Fenster
 Sigmund Freud|Mutter
-Reiner Calmund|Zweites Buffet
 Rihanna|Regenschirm
-Prinz Harry|Erfrorener Penis
+Prinz Harry|Familie verlassen
 Papst|Kein Sex
 Mozart|Leck mich am Arsch
-Daniela Katzenberger|Tattoo-Brauen
 Snoop Dogg|Dauerdicht
-Charlie Sheen|Tigerblut
-Casanova|Alle Betten
-Rocco Siffredi|Italienische Wurst
-Hugh Hefner|Bademantel
-Dolly Buster|Zwei Argumente
-Dschingis Khan|Millionen Kinder
 # marken | Marken | popkultur
 IKEA|Trennung
 Aldi|Kasse
 Durex|Gerissen
-Red Bull|Herzinfarkt
-Haribo|Leim
+Red Bull|Schlaf ist überbewertet
+Haribo|Rote zuerst
 Birkenstock|Haarige Zehen
 Tupperware|Omas Erbe
 Crocs|Sexverbot
@@ -1485,10 +1405,10 @@ Apple|Angebissen
 McDonald's|Drei Uhr nachts
 Lego|Schmerzensschrei
 Tempo|Neben dem Computer
-Tesla|Fährt allein in den Baum
-Deutsche Bahn|Tod im Zug
+Tesla|Fährt allein
+Deutsche Bahn|Umgekehrte Reihenfolge
 Rolex|Ersatz für unten
-Playboy|Nur wegen der Artikel
+Playboy|Nur wegen der Interviews
 Dixi|Festival
 Thermomix|Rühren
 Nivea|Einsamer Abend
@@ -1501,25 +1421,18 @@ Spotify|Zufall
 Überraschungsei|Verhütung vergessen
 Maggi|Suppe
 Labello|Herpes
-Edding|Penis auf der Stirn
+Edding|Auf der Stirn
 Post-it|Klebt
 Zalando|Zurückschicken
-Dr. Oetker|Puddingpimmel
+Dr. Oetker|Kann jeder backen
 Ryanair|Stehplatz
-Jack Wolfskin|Tatze
 Gucci|Fälschung
 Chupa Chups|Lutschen
 Ritter Sport|Quadrat
 Kärcher|Spritzt fest
 Sagrotan|Nach dem Besuch
 Pampers|Anfang und Ende
-Rügenwalder|Wurst ohne Wurst
 Capri-Sonne|Einstechen
-Beate Uhse|Schaufenster
-Orion|Neutraler Karton
-Amorelie|Adventskalender
-Viagra|Steht für Qualität
-Granufink|Nachts dreimal
 # spiele | Spiele | popkultur
 Monopoly|Scheidung
 Twister|Fremder Schritt
@@ -1529,16 +1442,13 @@ Strip-Poker|Absichtlich verlieren
 Wahrheit oder Pflicht|Zunge
 Tetris|Reihe
 Super Mario|Klempner
-Die Sims|Mord im Pool
 Pokémon|Fangen
 Jenga|Zieh ihn raus
 Scrabble|Buchstaben
 Uno|Letzte Karte
 Reise nach Jerusalem|Fremder Schoß
 Topfschlagen|Kochtopf auf Kopf
-GTA|Oma überfahren
 Schiffe versenken|Reinstecken
-Tamagotchi|Verhungert
 Memory|Merken
 Kniffel|Fünf gleiche
 Risiko|Einmarsch
@@ -1549,16 +1459,16 @@ Stadt, Land, Fluss|Tier mit X
 Domino|Kettenreaktion
 Blackjack|21
 Siedler von Catan|Schaf
-Werwölfe von Düsterwald|Freunde lynchen
+Werwölfe von Düsterwald|Lügen unter Freunden
 Cards Against Humanity|Geschmacklos
-Black Stories|Leiche
-Wer bin ich?|Alzheimer
+Black Stories|Rabenschwarz
+Wer bin ich?|Identitätskrise
 Verstecken|Bis heute nicht gefunden
 Gummitwist|Knöchel
 Murmeln|Glas
 Puzzle|Letztes Teil
 Lotto|Dummensteuer
-Vier gewinnt|Gruppensex
+Vier gewinnt|Drei reichen nicht
 Sieben Minuten im Himmel|Schrank
 Flaschendrehen|Fremde Spucke
 Russisch Roulette|Einmal verlieren
@@ -1566,19 +1476,18 @@ Blinde Kuh|Tasten
 Galgenmännchen|Ein Buchstabe zu viel
 # musik | Musik & Hits | popkultur
 Blockflöte|Blasen
-Dudelsack|Sterbende Katze
+Dudelsack|Unterm Rock
 Techno|Pupillen
 Schlager|Fremdgehen im Refrain
-Triangel|Dreier
+Triangel|Ein Pling
 Atemlos|Durch die Nacht
 Macarena|Hüfte
-Beatbox|Speichelregen
 Kuschelrock|Gezeugt dabei
 Luftgitarre|Einsamer Abend
 Heavy Metal|Nackenschaden
 Nationalhymne|Hand aufs Herz
-Ballermann-Hit|Titten
-Harfe|Zu früh gestorben
+Ballermann-Hit|Drei Promille
+Harfe|Engel
 Boygroup|Kreischen
 Ohrwurm|Loswerden
 Autotune|Schief
@@ -1588,12 +1497,11 @@ Bohemian Rhapsody|Mama
 Gangnam Style|Pferd
 Layla|Puff
 Rammstein|Bück dich
-Saxofon|Pornomusik
+Saxofon|Verführerisches Solo
 Akkordeon|Quetschen
 Kirchenorgel|Große Pfeifen
 Wonderwall|Lagerfeuer
 YMCA|Buchstaben
-99 Luftballons|Himmel
 Griechischer Wein|Schunkeln
 Despacito|Langsam
 Baby Shark|Folter für Eltern
@@ -1602,15 +1510,11 @@ Opernsängerin|Glas
 Dirigent|Stab
 Schlagzeug|Nachbarn
 Kontrabass|Zwischen den Beinen
-Happy Birthday|Schief
-Playback|Orgasmus auch
+Happy Birthday|Zu hoch angestimmt
+Playback|Nur so tun
 Trompete|Dicke Backen
-Trauermarsch|Langsam schreiten
 Je t'aime|Stöhnen
-Posaune|Rein und raus
 Highway to Hell|Beerdigung
-Zehn nackte Friseusen|Haare
-Dicke Titten Kartoffelsalat|Ballermann
 # serien | Serien & TV | popkultur
 Tagesschau|Weltuntergang um acht
 Die Simpsons|Vater würgt
@@ -1633,7 +1537,7 @@ Teletubbies|Drogen
 Spongebob|Ananas
 Die Geissens|Rooobert
 Shopping Queen|500 Euro
-Der Tatortreiniger|Hirn an der Wand
+Der Tatortreiniger|Fremde Flecken
 Grey's Anatomy|Abstellkammer
 Haus des Geldes|Maske
 GZSZ|Täglich
@@ -1644,13 +1548,14 @@ Sandmännchen|Sand in den Augen
 Bares für Rares|Omas Erbe
 Die Höhle der Löwen|Prozente
 Fernsehgarten|Kater am Sonntag
-Dexter|Frischhaltefolie
+Dexter|Nachts beschäftigt
 Eis am Stiel|Badeanstalt
 Naked Attraction|Von unten nach oben
 Frauentausch|Halt Stop
 Aktenzeichen XY|Nachts allein
-Promis unter Palmen|Kotzen
+Promis unter Palmen|Teller fliegen
 Erotik um Mitternacht|Ruf an
+Sturm der Liebe|Hotel
 # comics | Helden & Zeichentrick | popkultur
 Superman|Hose vergessen
 Hulk|Hose hält immer
@@ -1683,12 +1588,15 @@ Dragon Ball|Schreien
 Thor|Großer Hammer
 Captain America|Schild
 Minions|Banane
-Rapunzel|Schamhaar
+Rapunzel|Lass es runter
 Rotkäppchen|Wolf im Bett
-Spider-Man|Klebriges aus dem Handgelenk
+Spider-Man|Klebrige Hände
 Dornröschen|Ungefragter Kuss
 Deadpool|Rosa Einhorn
 Pinocchio|Holzlatte
+Benjamin Blümchen|Törööö
+Bibi Blocksberg|Besen
+Heidi|Opa auf der Alm
 # fussball | Fußball & Stadion | popkultur
 Elfmeter|Hosen voll
 Schiedsrichter|Wir wissen, wo dein Auto steht
@@ -1729,6 +1637,7 @@ Vereinsheim|Schnaps vor Anpfiff
 Muskelfaserriss|Beim Sex passiert
 Hooligan|Zahnlos
 Tunnel|Durch die Beine
+Eigentor|Falsche Richtung
 # sommer | Sommer & Urlaub | unterwegs
 Sonnenbrand|Nicht anfassen
 Sonnencreme|Rücken bitte
@@ -1737,7 +1646,7 @@ Luftmatratze|Aufblasen
 Sandburg|Vater vergraben
 Arschbombe|Hose weg
 All-inclusive|Mittags voll
-Freibad|Goldregen im Becken
+Freibad|Pommes
 Grill|Kohle
 Flugzeug|Beinfreiheit
 Jetlag|Müde
@@ -1758,24 +1667,26 @@ Beachvolleyball|Sand
 Urlaubsflirt|Alimente
 Poolbar|Keiner geht aufs Klo
 Mückenstich|Kratzen bis Blut
-Hitzewelle|Rentnersterben
+Hitzewelle|Nackt vorm Kühlschrank
 Handtuch auf der Liege|Deutscher
 Zuckerwatte|Klebrig
 Bananenboot|Reiten
 FKK|Schrumpfkopf
 Quallenbrand|Draufpinkeln
-Badeunfall|Bademeister gafft
 Haiangriff|Appetithappen
 Nacktbaden|Kalt
 Sonnenstich|Heiratsantrag
+Strandbar|Barfuß
+Wassereis|Zunge blau
+Campingplatz|Mit Klorolle spazieren
 # fahrzeuge | Fahrzeuge | unterwegs
 E-Scooter|Zahnlücke
-Müllwagen|Leiche entsorgt
+Müllwagen|Immer vor dir
 Wohnmobil|Wackelt nachts
 Panzer|Langes Rohr
 Traktor|Dorfporsche
 Kinderwagen|Unfall mit Folgen
-U-Boot|Lange Männer, enge Röhre
+U-Boot|Eng und feucht
 Einkaufswagen|Obdachlos
 Polizeiauto|Hinten sitzen
 Rollator|Opas Porsche
@@ -1783,11 +1694,11 @@ Gondel|Schaukeln
 Heißluftballon|Korb
 Schlitten|Bergab
 Autoscooter|Von hinten rammen
-Bagger|Baggern
-Porsche|Kleiner Penis
+Bagger|Väter bleiben stehen
+Porsche|Midlife-Crisis
 Helikopter|Mutter
-Leichenwagen|Hinten schweigt er
-Motorrad|Organspender
+Leichenwagen|Keiner drängelt
+Motorrad|Zweiter Frühling
 Fahrrad|Klauen
 Straßenbahn|Schiene
 Krankenwagen|Gaffer
@@ -1807,17 +1718,15 @@ Bobbycar|Besoffen bergab
 SUV|Bordstein
 Rakete|Längenvergleich
 Skateboard|Rollen
-Seilbahn|Schaukeln
-Liebesmobil|Rotes Licht
-Leichenzug|Alle in Schwarz
-Betonmischer|Mafia
+Seilbahn|Hängen geblieben
+Betonmischer|Dreht sich
 # laender | Länder & Städte | unterwegs
 Paris|Rattenliebe
-Mallorca|Kotzen am Meer
+Mallorca|Eimer mit Strohhalm
 Amsterdam|Schaufensterbummel
 Italien|Mamas Söhnchen
-Schweiz|Letzte Reise
-Österreich|Jodeln beim Sex
+Schweiz|Teuer
+Österreich|Schmäh
 England|Schlechte Zähne
 Australien|Alles tötet dich
 Japan|Verbeugung
@@ -1827,10 +1736,10 @@ München|Miete
 Hamburg|Reeperbahn
 Bielefeld|Ohne Zeugen
 New York|Taxi
-Ägypten|Eingewickelte Leiche
+Ägypten|Eingewickelt
 Brasilien|Untenrum gewachst
 Schweden|Dreier
-Russland|Fenstersturz
+Russland|Weit und kalt
 Spanien|Siesta
 Niederlande|Kiffen
 Griechenland|Insel
@@ -1839,21 +1748,19 @@ Dubai|Gold
 Rom|Alle Wege
 Island|Vulkan
 Nordpol|Schrumpft
-Texas|Todesstrafe
 Indien|Heilige Kuh
 China|Mauer
 Ibiza|Koksvideo
 Sylt|Betrunkene Erben
 Transsilvanien|Blutspende
 Finnland|Nackt schlagen
-Mexiko|Köpfe rollen
-Saarland|Stammbaum ist ein Kreis
+Mexiko|Scharf
+Saarland|Jeder kennt jeden
 Kuba|Zigarre
 Las Vegas|Betrunken geheiratet
-Bangkok|Tischtennisball
+Bangkok|Handeln
 Prag|Junggesellenabschied
 Nordkorea|Alle klatschen
-Pattaya|Rentnerliebe
 # reisen | Reisen & Hotels | unterwegs
 Zimmerservice|Bademantel offen
 Minibar|Ruin
@@ -1893,22 +1800,24 @@ Hotelpool|Haarknäuel
 Flugzeugklo|Zu zweit eng
 Reisewarnung|Billiger Urlaub
 Schwarzlicht im Hotel|Beweise
+Kofferpacken|Viel zu viele Unterhosen
+Landung|Applaus
 # strasse | Straße & Bahn | unterwegs
 Blitzer|Popel in der Nase
 Stau|In die Flasche
 Führerschein|Lappen weg
-Zebrastreifen|Volltreffer
+Zebrastreifen|Beatles
 Parkkralle|Gelb
 Ampel|Grün
 Kreisverkehr|Betrunken dreimal
-Autobahn|Parkplatzsex
+Autobahn|Links bleiben
 Drängler|Von hinten
 Schaffner|Zange
 Speisewagen|Kaputt
 Schienenersatzverkehr|Bus
 U-Bahn|Fremder Atem
 Radweg|Klingel
-Falschparker|Mordlust
+Falschparker|Nur ganz kurz
 Pannendienst|Gelber Engel
 Verkehrskontrolle|Blasen
 TÜV|Plakette
@@ -1922,27 +1831,28 @@ Tunnel|Rein und durch
 Zugtoilette|Unter Wasser
 Tempolimit|Streit
 Punkte in Flensburg|Sammeln
-Bushaltestelle|Uringeruch
+Bushaltestelle|Gerade weggefahren
 Rückspiegel|Rückbank läuft was
 Ruheabteil|Telefonieren
 Bahncard|Rabatt
 Parkplatz am Waldrand|Lichthupe
-Straßenstrich|Kordel runter
 Notbremse|Einmal ziehen
 Bahnübergang|Zu spät
 Schwarzfahren|Klo
-Kondom auf dem Rasthof|Automat
 Wildunfall|Abendessen
+Fahrgemeinschaft|Jeden Tag derselbe Witz
+Raststättenklo|Ein Euro
+Parklücke|Passt niemals
 # restaurant | Restaurant & Imbiss | unterwegs
 Speisekarte|Klebrig
 Reservierung|Schildchen
 Rechnung|Klo rufen
-Serviette|Popel
+Serviette|Im Kragen
 Stäbchen|Fallen lassen
 All you can eat|Rauswurf
 Drive-in|Fenster
 Kindermenü|Spielzeug
-Salatbar|Lügen
+Salatbar|Gutes Gewissen
 Sommelier|Spuckt
 Hummer|Schreit im Topf
 Imbissbude|Hände nicht gewaschen
@@ -1956,9 +1866,9 @@ Spareribs|Wessen Rippen
 Knoblauchsoße|Heute kein Sex
 Eisbecher|Coup Dänemark
 Michelin-Stern|Danach Döner
-Lieferdienst|Kalt
+Lieferdienst|Kennt deinen Bademantel
 Buffet|Kriegszone
-Fritteuse|Ratte
+Fritteuse|Altes Öl
 Haar in der Suppe|Woher am Körper
 Bratwurst|Platzt
 Gruß aus der Küche|Winzig
@@ -1969,31 +1879,35 @@ Spucke im Essen|Trinkgeld war mies
 Nacktsushi|Teller atmet
 Kugelfisch|Letzte Mahlzeit
 Zechpreller|Fenster vom Klo
+Kellner|Hört dich nicht
+Nachtisch|Zweiter Magen
+Tischdecke|Rotwein
+Weinkarte|Der zweitbilligste
+Kinderstuhl|Brei an der Wand
 # aengste | Ängste | kopfkino
 Zahnarzt|Hand im Mund
 Spinne|Nachts im Mund
 Höhenangst|Bloß nicht runterschauen
-Clown|Gully
-Dunkelheit|Schalter
+Clown|Rote Nase
+Dunkelheit|Kleiner Zeh
 Prüfung|Durchfall
 Schwiegereltern|Nackt überrascht
 Fahrstuhl steckt fest|Einer hat gefurzt
 Verlassen werden|Per SMS
 Rede halten|Stimme
 Haarausfall|Sexleben vorbei
-Akku leer|Rot
+Akku leer|Ein Prozent
 Kontostand|Augen zu
 Älter werden|Alles hängt
 Nackt im Traum|Vor dem Chef
-Lebendig begraben|Kratzen
 Klingeln an der Tür|Hose suchen
 Frauenarzt|Kalte Hände
 Schlangen|Zischen
 Spritze|Großer Mann heult
 Flugangst|Turbulenzen
-Alleinsein|Vibrator
+Alleinsein|Selbstgespräche
 Gewitter|Zählen
-Tiefes Wasser|Unten
+Tiefes Wasser|Was war das?
 Ratten|Schwanz
 Ungewollt schwanger|Vater unklar
 Nachts im Keller|Glühbirne
@@ -2003,19 +1917,16 @@ Vater werden|Test fordern
 Falscher Chat|Nacktfoto an Mama
 Elternabend|Kleine Stühle
 Beim Lügen erwischt|Zweites Handy
-Montag|Wecker
 Vergessen werden|Name
-Freitag der 13.|Kalender
 Keime|Türklinke
 Heiraten|Nie wieder jemand anders
 Erektionsprobleme|Passiert mir sonst nie
 Eltern beim Sex erwischen|Trauma
 Geplatztes Kondom|Neun Monate
 Vom Partner erwischt|Nicht, wonach es aussieht
-Krebs googeln|Schon tot
 Klo ohne Schloss|Fuß dagegen
 # mythen | Mythen & Fabelwesen | kopfkino
-Meerjungfrau|Wo ist das Loch
+Meerjungfrau|Keine Schuhe
 Einhorn|Jungfrauen
 Yeti|Nie rasiert
 Zahnfee|Kauft Körperteile
@@ -2030,10 +1941,10 @@ Atlantis|Untergang
 Nessie|See
 Kobold|Gold
 Sirene|Tödliche Frau
-Poltergeist|Nachbarn beim Sex
+Poltergeist|Schmeißt mit Tassen
 Illuminati|Auge
 Klapperstorch|Lüge der Eltern
-Zentaur|Gut bestückt
+Zentaur|Halb und halb
 Hexenhaus|Lebkuchen
 Phönix|Asche
 Dschinn|Reiben
@@ -2043,9 +1954,7 @@ Fluch|Schwiegermutter
 Heiliger Gral|G-Punkt
 Riese|Alles größer
 Schutzengel|Betrunken im Dienst
-Hades|Unten
 Elfe|Ohren
-Zyklop|Einäugig
 Minotaurus|Labyrinth
 Marsmännchen|Grün
 Kristallkugel|Sehen
@@ -2053,7 +1962,6 @@ Jungbrunnen|Besser als Botox
 Werwolf|Rücken nie gewaxt
 Wahrsagerin|Du wirst sterben
 Paradies|Nackt mit Schlange
-Sukkubus|Nachts auf dir
 Liebestrank|Nur Schnaps
 Jungfrauengeburt|Beste Ausrede
 Nymphe|Immer willig
@@ -2063,13 +1971,12 @@ Titanic|Tür war groß genug
 Mondlandung|Studio
 Berliner Mauer|Hammer
 Steinzeit|Keule
-Pest|Dorfparty vorbei
+Pest|Abstand halten
 Ritter|Pinkeln in Rüstung
-Pyramide|Sklaven
+Pyramide|Spitze Sache
 Trojanisches Pferd|Voller Männer
 Eiffelturm|Größter Ständer
 Wikinger|Plündern
-Hexenverbrennung|Grillabend
 Napoleon|Kleiner Mann
 Olympiade|Ringe
 Gladiator|Wenig an
@@ -2083,10 +1990,9 @@ Dinosaurier|Komet
 Kalter Krieg|Knopf
 Französische Revolution|Kopf ab
 Buchdruck|Blei
-Kreuzzug|Töten für den Lieben
-Dschingis Khan|Vater von allen
+Kreuzzug|Weite Reise
 Höhlenmalerei|Wand
-Pompeji|Beim Sex versteinert
+Pompeji|Rauch
 Rosinenbomber|Berlin
 Woodstock|Nackt und dicht
 Mona Lisa|Hat gefurzt
@@ -2099,9 +2005,7 @@ Kolosseum|Snack für Löwen
 Hofnarr|Kopf riskieren
 Römische Orgie|Trauben
 Harem|Terminplan
-Eunuche|Schnipp
 Heinrich der Achte|Frauenverschleiß
-Folterkammer|Streckbank
 Titanic-Kapelle|Bis zum Schluss
 # gefuehle | Gefühle & Zustände | kopfkino
 Schadenfreude|Oma fällt
@@ -2110,7 +2014,7 @@ Lampenfieber|Hose nass
 Langeweile|Hand in der Hose
 Müdigkeit|Heute nicht, Schatz
 Muskelkater|Welche Stellung
-Hunger|Kannibale
+Hunger|Diva
 Geilheit|Hirn aus
 Fernweh|Karte
 Neid|Seine ist größer
@@ -2119,7 +2023,7 @@ Schluckauf|Beim Sex
 Wut|Teller
 Verliebtheit|Dumm im Kopf
 Peinlichkeit|Laut gefurzt
-Trauer|Testament lesen
+Trauer|Taschentuch
 Größenwahn|Spiegel
 Midlife-Crisis|Sekretärin
 Paranoia|Alufolie
@@ -2129,42 +2033,44 @@ Rachegelüste|Autolack
 Scham|Hände
 Nervosität|Nägel
 Panik|Er ruft an
-Glück|Ex wurde fett
+Glück|Vierblättrig
 Winterblues|Vitamin D
 Einsamkeit|Rechte Hand
 Sehnsucht|Fenster
 Schlaflosigkeit|Schafe
-Lachanfall|Offener Sarg
-Pubertät|Verklebte Socken
+Lachanfall|Im falschen Moment
+Pubertät|Türenknallen
 Eifersucht|Reifen zerstochen
 Fremdscham|Papa flirtet
 Torschlusspanik|Nimmt jeden
 Harndrang|Kreuz die Beine
 Erregung|Im Bus
-Mordlust|Schmatzen
+Vorfreude|Tage zählen
+Ungeduld|Sind wir bald da?
+Heißhunger|Nachts um zwei
 # wissen | Weltall & Wissenschaft | kopfkino
 Mond|Zeigt den Hintern
 Schwarzes Loch|Alles verschwindet drin
 Mars|Einzug
 Teleskop|Rohr
 Mikroskop|Spermien
-Atombombe|Schönes Licht
+Atombombe|Roter Knopf
 Klonen|Dreier mit mir
 Labor|Gummihandschuh
 Schwerkraft|Brüste ab 50
 Raumstation|Schwereloser Sex
-Außerirdische|Analsonde
+Außerirdische|Seltsame Untersuchung
 Sonnenfinsternis|Brille
 Urknall|Alles begann klein
 Evolution|Bei manchen gestoppt
-DNA|Bettlaken
+DNA|Spucke reicht
 Magnet|Gegensätze
 Roboter|Tauschhilfe fürs Bett
 Künstliche Intelligenz|Hört dich stöhnen
 Dynamit|Finger weg
 Vulkan|Spritzt
 Erdbeben|Wackeln
-Thermometer|Falsches Loch
+Thermometer|Wohin damit
 Periodensystem|Tabelle
 Zeitmaschine|Verhütung für deine Eltern
 Saturn|Ringe
@@ -2177,26 +2083,29 @@ Flache Erde|Onkel weiß Bescheid
 Komet|Schweif
 Uranus|Schlechter Wortwitz
 Spermien|Millionen Verlierer
-Leiche im Kühlfach|Student fällt um
 Petrischale|Zeugung ohne Spaß
 Laserhaarentfernung|Verbrannt riechen
+Sternschnuppe|Wunsch
+Astronautennahrung|Aus der Tube
+Schwerelosigkeit|Haare überall
+Blutprobe|Umgekippt
 # geburtstag | Geburtstag | feste
 Torte|Nackte springt raus
 Kerze|Lungenvolumen
-Luftballon|Kondom
+Luftballon|Quietscht
 Geschenkpapier|Rolle
 Überraschungsparty|Nackt reingekommen
 Gutschein|Massage mit Happy End
 Geburtstagslied|Mitsingen
-Falten|Hodensack
+Falten|Vom Lachen
 Einladung|Termin
 Sekt|Vorzeitig geknallt
 Geburtstagskarte|Geldschein
 Partyhut|Gummi am Kinn
-Altersflecken|Friedhofsblumen
+Altersflecken|Kein Kaffee
 Geschenk|Socken statt Sex
-Runder Geburtstag|Halb tot
-Kaffee und Kuchen|Darmkrebs-Gespräch
+Runder Geburtstag|Panik
+Kaffee und Kuchen|Krankheiten vergleichen
 Girlande|Aufhängen
 Kindergeburtstag|Alkohol für Eltern
 Wunschliste|Scheidung
@@ -2206,14 +2115,21 @@ Ständchen|Peinlich
 Reinfeiern|Rausgetragen
 Altersheim|Nächster Halt
 Stripper aus der Torte|Oma pfeift
-Seniorenrabatt|Billiger sterben
+Seniorenrabatt|Endlich alt genug
 Geburtsurkunde|Vater unbekannt
 Sternzeichen|Datum
 Topflappen|Selbst gemacht
-Geburt|Dammriss
+Geburt|Pressen
 Falsches Alter|Seit Jahren 29
 Prostatauntersuchung|Zum Fünfzigsten
-Kerze im Po|Falsch gehalten
+Geburtstagskind|Muss nichts machen
+Topfschlagen|Blind auf allen vieren
+Geschenkband|Kringeln
+Geburtstagsrede|Alle schauen weg
+Gästeliste|Wen vergessen
+Buffet|Nudelsalat
+Geldgeschenk|Keine Idee gehabt
+Kater|Ab 30 zwei Tage
 # valentin | Valentinstag | feste
 Rose|Dornen
 Liebesbrief|An die Falsche
@@ -2250,6 +2166,11 @@ Sexgutschein|Verfallen
 Pizza allein|Zufriedener als Paare
 Selbstliebe|Fünf Minuten
 Partnerring|Vibriert
+Valentinskarte|Ohne Absender
+Romantikfilm|Taschentücher
+Nelke|Zweite Wahl
+Liebesschwur|Haltbar bis März
+Frühstück im Bett|Krümel
 # karneval | Karneval | feste
 Konfetti|Fegen
 Perücke|Kopf
@@ -2263,7 +2184,7 @@ Pirat|Stock im Holzbein
 Krawatte abschneiden|Schere
 Kölsch|Reagenzglas
 Narrenkappe|Bimmelt
-Umzugswagen|Kotzt runter
+Umzugswagen|Viel zu laut
 Funkenmariechen|Unterm Rock
 Bützchen|Herpes
 Alaaf|Rufen
@@ -2286,6 +2207,11 @@ Nonnenkostüm|Nichts drunter
 Sträflingskostüm|Freigang
 Ganzkörperkostüm|Pinkelproblem
 Karnevalskind|November
+Bierbank|Schunkeln
+Rotkäppchen|Korb voller Schnaps
+Hexenkostüm|Ungeschminkt
+Karnevalsumzug|Kalte Füße
+Karnevalsorden|Blech
 # ostern | Ostern | feste
 Osterhase|Verkleideter Mann im Garten
 Eierlikör|Oma singt
@@ -2295,13 +2221,13 @@ Osterfeuer|Hexe fehlt
 Eierfärben|Blaue Eier
 Osterlamm|Niedlich und lecker
 Karfreitag|Hängt rum
-Möhre|Sexspielzeug der Hasen
+Möhre|Krumm
 Eierlauf|Festhalten
 Hefezopf|Flechten
-Küken|Schredder
+Küken|Flauschig
 Gekochtes Ei|Abschrecken
 Ostergottesdienst|Voll
-Auferstehung|Viagra
+Auferstehung|Sonntag nach der Party
 Narzissen|Gelb
 Hasenohren|Playmate
 Fastenzeit|Kein Sex
@@ -2320,12 +2246,17 @@ Faules Ei|Furz
 Schlagsahne|Nicht nur für Kuchen
 Eierschaukeln|Fauler Mann
 Dicke Eier|Mut
-Kreuzigung|Langes Wochenende
 Hasenbraten|Kinder weinen
+Osterglocke|Läutet nicht
+Osterbrunch|Bis in den Nachmittag
+Eierbecher|Hinten im Schrank
+Eierwärmer|Gestrickt
+Rührei|Reste
+Osterstau|Alle gleichzeitig
 # oktoberfest | Oktoberfest | feste
 Dirndl|Auspacken
 Lederhose|Klappe vorne
-Maßkrug|Schädelbruch
+Maßkrug|Armtraining
 Brezel|Verschlungen
 Lebkuchenherz|Hängt zwischen Brüsten
 Achterbahn|Kommt wieder hoch
@@ -2334,14 +2265,13 @@ Bierzelt|Warmer Nebel
 Weißwurst|Haut abziehen
 Riesenrad|Ausblick
 Hendl|Schenkel
-Karussell|Regen aus Mageninhalt
+Karussell|Magen dreht mit
 Trachtenstrümpfe|Wade
 Trachtenhut|Ersatz fürs Kleine
 Schießbude|Trophäe fürs Bett
 Tischreservierung|Beziehungen
 Gebrannte Mandeln|Tüte
 Hau den Lukas|Männlichkeit testen
-Kotzhügel|Aussichtspunkt
 Wiesn-Bedienung|Kräftige Arme
 Ein Prosit|Schon wieder
 Schuhplattler|Hintern hauen
@@ -2354,9 +2284,16 @@ Jodeln|Berg
 Bierleiche|Atmet noch
 Weißbier|Schaumkrone
 Italiener-Wochenende|Pfeifen
-Taxi zur Notaufnahme|Alkoholvergiftung
-Pinkelwiese|Kein Barfuß
+Taxi zur Notaufnahme|Teure Heimfahrt
 Wiesn-Affäre|Name war irgendwas mit A
+Losbude|Lauter Nieten
+Magenbrot|Klebt am Zahn
+Zapfer|Viel Schaum
+Fundbüro|Gebiss
+Autoscooter|Von hinten
+Radi|Scharf geschnitten
+Wiesn-Hügel|Nur kurz hinlegen
+Bierzeltbank|Wackelt bedenklich
 # halloween | Halloween | feste
 Kürbis|Ausgehöhlt
 Vampir|Lutscht nachts
@@ -2370,7 +2307,7 @@ Kettensäge|Beinfreiheit
 Werwolf|Brusthaar
 Spinnennetz|Ecke
 Süßes oder Saures|Tür zu, Licht aus
-Horrorclown|Kinder im Gully
+Horrorclown|Luftballon
 Gruselfilm|Ankuscheln
 Hexenkessel|Kind mit Karotten
 Grabstein|Deko
@@ -2393,11 +2330,16 @@ Blondine im Horrorfilm|Läuft nach oben
 Poltergeist|Wackelt am Bett
 Kannibalenmaske|Hunger
 Gummipuppe als Kostüm|Offener Mund
+Kunstwunde|Ketchup
+Rabe|Krächzt
+Vampirzähne|Lispeln
+Knarrende Tür|Öl fehlt
+Hexenbesen|Putzen oder fliegen
 # weihnachten | Weihnachten | feste
 Weihnachtsmann|Fremder Mann im Haus
 Glühwein|Kollegin geküsst
 Weihnachtsbaum|Kugeln hängen
-Adventskalender|24 Orgasmen
+Adventskalender|Am dritten schon leer
 Lebkuchen|Gewürz
 Schneemann|Kalte Kugeln
 Lametta|Hodenschmuck
@@ -2408,8 +2350,8 @@ Krippe|Geburt im Stall
 Gänsebraten|Hand hinten rein
 Christkind|Vater umstritten
 Weihnachtsmarkt|Gedränge
-Elf|Kinderarbeit
-Schrottwichteln|Benutzter Dildo
+Elf|Überstunden
+Schrottwichteln|Fonduetopf
 Kartoffelsalat|Scheidungsgrund
 Plätzchen|Ausstechen
 Kirchgang|Einmal im Jahr heucheln
@@ -2417,7 +2359,7 @@ Rute|Artig sein lohnt nicht
 Geschenkband|Nur das anhaben
 Christstollen|Trocken wie Oma
 Last-Minute-Geschenk|Scheibenwischer
-Räuchermännchen|Lungenkrebs
+Räuchermännchen|Kettenraucher
 Rudolf|Nase
 Zimtstern|Zacken
 Familienstreit|Pünktlich um acht
@@ -2430,17 +2372,21 @@ Brennender Weihnachtsbaum|Alle Jahre wieder
 Besoffener Weihnachtsmann|Stundenlohn
 Sexy Weihnachtsoutfit|Glöckchen
 Einsames Weihnachten|Endlich Ruhe
+Weihnachtskarte|Familie im Partnerlook
+Gutschein|Keine Idee
+Geschenkpapier|Rolle zu kurz
+Weihnachtsgeld|Schon weg
 # silvester | Silvester | feste
-Feuerwerk|Hund stirbt
+Feuerwerk|Hund unterm Bett
 Böller|Acht Finger
 Raclette|Stinkt drei Tage
 Countdown|Zu früh gekommen
 Vorsatz|Bis Dienstag
 Sektkorken|Glasauge
-Dinner for One|Alle Gäste tot
-Glückskeks|Du stirbst bald
+Dinner for One|Jedes Jahr dasselbe
+Glückskeks|Weisheit
 Mitternachtskuss|Wer gerade da ist
-Bleigießen|Penis oder Schiff
+Bleigießen|Wird nie ein Herz
 Wunderkerze|Abgebrannt
 Bowle|Obst ist gefährlich
 Luftschlangen|Blasen
@@ -2449,7 +2395,7 @@ Neujahrsansprache|Kanzler
 Volles Fitnessstudio|Bis Februar
 Rakete|Aus dem Hintern
 Berliner mit Senf|Freunde verlieren
-Notaufnahme|Finger suchen
+Notaufnahme|Volles Wartezimmer
 Käsefondue|Brot verloren, ausziehen
 Katerfrühstück|Schnaps im Kaffee
 Schornsteinfeger|Anfassen erlaubt
@@ -2461,10 +2407,16 @@ Neujahrsschwimmen|Kleiner als sonst
 Wiener Walzer|Drei
 Konfettikanone|Höhepunkt
 Mitternachtssuppe|Löffel
-Handschuh mit Loch|Böller
-Kotzender Gast|Topfpflanze
 Neujahrsbaby|Karneval war schuld
 Brennender Balkon|Nachbars Rakete
+Neujahrskater|Nie wieder
+Knallerbsen|Für Feiglinge
+Glitzerkleid|Viel zu kalt
+Partyhut|Gummi am Kinn
+Fernsehgala|Playback
+Neujahrsputz|Übermorgen
+Silvesterparty|Teurer als sonst
+Letzter Gast|Will nicht gehen
 # hochzeit | Hochzeit & JGA | feste
 Brautkleid|Weiß ist gelogen
 Ehering|Fußfessel
@@ -2474,7 +2426,7 @@ Trauzeuge|Kennt die Ex
 Stripper|Tante fasst an
 Hochzeitsnacht|Eingeschlafen
 Scheidung|Haus weg
-Hochzeitstorte|Danach kein Blowjob
+Hochzeitstorte|Wessen Hand ist oben
 Bauchladen|Kondome und Kurze
 Schleier|Überraschung drunter
 Junggesellenabschied|Was in Prag passiert
@@ -2493,7 +2445,7 @@ Polterabend|Scherbenhaufen
 Bräutigam|Flucht möglich
 Weddingplanner|Klemmbrett
 Freudentränen|Rechnung gesehen
-Goldene Hochzeit|Keiner hat sich ermordet
+Goldene Hochzeit|Gute Nerven
 Heiratsschwindler|Dritte Witwe
 Dosen am Auto|Scheppern
 Brautentführung|Behaltet sie
@@ -2501,3 +2453,8 @@ Schwangere Braut|Muss schnell gehen
 Einspruch in der Kirche|Affäre steht auf
 Brautjungfer|Trauzeuge im Gebüsch
 Dritte Ehe|Mengenrabatt
+Hochzeitsfotograf|Bauch rein
+Ehegelübde|Abgelesen
+Hochzeitsspiel|Fremdscham
+Gästebuch|Schreib was Nettes
+Einladungskarte|Plus eins

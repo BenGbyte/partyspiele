@@ -16,6 +16,7 @@ Gesammelt aus allen Rückmeldungen bis 26.12.2026. Wo sich Aussagen widerspreche
 - **Schwarzer Humor:** so krass, dass man beim Lesen direkt stutzt. Es geht um Tod, Mord und Böses. Sex- oder Körperfragen ohne diesen Bezug gehören nicht hinein.
 - **Spicy:** konkret, ohne Hemmungen, mit vielen Anspielungen. Zu offene, harmlose Fragen hat er bemängelt.
 - Natürliches Deutsch mit deutschem Humor, nichts, was übersetzt klingt.
+- **Richtig Schwarzes, Ekliges und Explizites nur in den Kategorien ab 18** (am 26.12.2026 von ihm bestätigt, gilt auch für Wörter und Hinweise). Überall sonst frech und zweideutig.
 
 Bewährte Anfänge: „Für wie viel Euro würdest du …“, „Wen hier …“, „Wie viele … hast du“, „Wer in dieser Gruppe …“.
 
@@ -45,7 +46,7 @@ Die Gruppe bekommt eine Frage, der Imposter die andere. Welche Seite an wen geht
 ## Umfang
 
 - Viele Überthemen, auch für Jugendliche und Boomer, mit großem Vorrat, damit sich selten etwas wiederholt.
-- **Neu, noch nicht umgesetzt:** jede Kategorie bekommt gleich viele Fragenpaare und gleich viele Wörter, siehe `offen.md`.
+- Jede Kategorie hat gleich viele Fragenpaare und gleich viele Wörter. Seit 1.4 sind es 30 Paare und 40 Wörter (Zahl von Claude gewählt). `texte.py pruefen` achtet darauf.
 
 ## Selbst gesetzte Grenzen
 
