@@ -1,0 +1,2243 @@
+# essen | Essen & Trinken | klassiker
+Döner|Nachts
+Spargel|Länglich
+Sushi|Kalt
+Espresso|Wach
+Nutella|Löffel
+Knoblauch|Atem
+Leberkäse|Imbiss
+Austern|Glibberig
+Rotwein|Fleck
+Popcorn|Film
+Tofu|Würfel
+Spiegelei|Pfanne
+Ananas|Tropen
+Lasagne|Schichten
+Eiswürfel|Schmelzen
+Senf|Tube
+Honig|Klebrig
+Fondue|Käse
+Wassermelone|Schwer
+Chili|Tränen
+Pizza|Karton
+Currywurst|Schale
+Pommes|Salz
+Schnitzel|Klopfen
+Lakritz|Streitfall
+Zwiebel|Weinen
+Avocado|Kern
+Oliven|Glas
+Kaviar|Löffelchen
+Rosenkohl|Kindheit
+Fischstäbchen|Rechteckig
+Gurke|Form
+Banane|Schälen
+Schokolade|Trost
+Rührei|Frühstück
+Blauschimmelkäse|Pelz
+Spaghetti|Schlürfen
+Sauerkraut|Fass
+Erdnussbutter|Gaumen
+Pfannkuchen|Wenden
+Croissant|Krümel
+Gulasch|Topf
+Mettbrötchen|Roh
+Haferflocken|Matsch
+
+# alltag | Gegenstände | klassiker
+Wecker|Morgens
+Staubsauger|Lärm
+Zahnbürste|Borsten
+Regenschirm|Vergessen
+Fernbedienung|Suchen
+Klobrille|Sitzen
+Steuererklärung|Papier
+Matratze|Quietschen
+Aufzug|Stehen
+Parkplatz|Rückwärts
+Socke|Einzeln
+Passwort|Vergessen
+Kaugummi|Tischkante
+Nachbar|Beschwerde
+Mülltonne|Runterbringen
+Ladekabel|Verheddert
+Spiegel|Durchblick
+Föhn|Luft
+Klopapier|Reißen
+Waschmaschine|Schleudern
+Kerze|Docht
+Schere|Spitz
+Portemonnaie|Hintern
+Brille|Putzen
+Kugelschreiber|Klauen
+Koffer|Rollen
+Teppich|Drunter
+Hängematte|Schaukeln
+Feuerzeug|Tasche
+Wärmflasche|Bauch
+Nagelknipser|Fliegen
+Stempel|Amt
+Mikrowelle|Pling
+Schlüssel|Loch
+Kissen|Schlacht
+Duschkopf|Strahl
+Badewanne|Ente
+Vorhang|Ziehen
+Briefkasten|Schlitz
+Kaffeemaschine|Tropfen
+Rasierer|Klinge
+Waage|Lüge
+Wattestäbchen|Drehen
+Kleiderbügel|Haken
+
+# orte | Orte | klassiker
+Sauna|Schwitzen
+Friedhof|Ruhe
+Flughafen|Koffer
+Baumarkt|Samstag
+Fitnessstudio|Umkleide
+Gefängnis|Schlafsaal
+Casino|Glück
+Zahnarzt|Stuhl
+Kirche|Leise
+Dönerladen|Geöffnet
+FKK-Strand|Handtuch
+Standesamt|Unterschrift
+Kreuzfahrtschiff|Buffet
+Autobahnraststätte|Parken
+Wartezimmer|Geduld
+Dachboden|Staub
+Las Vegas|Eskalation
+Bibliothek|Flüstern
+Zoo|Tiere
+Skihütte|Bänke
+Schwimmbad|Fliesen
+Tankstelle|Nachts
+Krankenhaus|Kittel
+Museum|Nicht anfassen
+Bauernhof|Mist
+Friseursalon|Tratsch
+Parkhaus|Etage
+Kino|Dunkel
+Leuchtturm|Rundblick
+Zirkus|Zelt
+Spielplatz|Sand
+Supermarkt|Schlange
+Waschsalon|Münzen
+Aussichtsplattform|Knie
+Tattoostudio|Nadel
+Escape Room|Schloss
+Schrebergarten|Zaun
+Kloster|Schweigen
+Schlachthof|Haken
+Bahnhofsklo|50 Cent
+Keller|Treppe
+Hotelbar|Hocker
+
+# berufe | Berufe | klassiker
+Polizist|Uniform
+Bestatter|Graben
+Hebamme|Handschuhe
+Pilot|Ansage
+Lehrer|Geduld
+Politiker|Versprechen
+Detektiv|Beobachten
+Koch|Mischen
+Masseur|Hände
+Klempner|Nass
+DJ|Regler
+Richter|Urteil
+Psychologe|Zuhören
+Metzger|Früh
+Zauberer|Finger
+Influencer|Überreden
+Postbote|Klingeln
+Feuerwehrmann|Stange
+Proktologe|Aufmachen
+Astronaut|Höhe
+Kellner|Tablett
+Gynäkologe|Stuhl
+Bäcker|Früh
+Friseur|Zuhören
+Anwalt|Rechnung
+Bodyguard|Sonnenbrille
+Schornsteinfeger|Glück
+Tätowierer|Für immer
+Schauspieler|Maske
+Fahrlehrer|Bremse
+Makler|Lage
+Spion|Zeitung
+Chirurg|Naht
+Pfarrer|Kragen
+Bademeister|Pfeife
+Müllmann|Trittbrett
+Fluglotse|Funk
+Hausmeister|Schlüsselbund
+Gerichtsvollzieher|Kuckuck
+Barkeeper|Schütteln
+Fotograf|Lächeln
+Totengräber|Spaten
+
+# tiere | Tiere | klassiker
+Faultier|Hängen
+Pinguin|Frack
+Stinktier|Abstand
+Giraffe|Hals
+Qualle|Meer
+Mops|Schnaufen
+Hai|Flosse
+Mücke|Sommer
+Nacktkatze|Falten
+Schwan|Angriff
+Kamel|Reiten
+Zecke|Festhalten
+Krake|Arme
+Papagei|Nachplappern
+Igel|Umarmung
+Regenwurm|Lang
+Katze|Schrank
+Hund|Bein
+Elefant|Gedächtnis
+Schildkröte|Langsam
+Hamster|Rad
+Krokodil|Tasche
+Löwe|Mähne
+Ameise|Straße
+Delfin|Klug
+Kuh|Flecken
+Esel|Stur
+Pfau|Angeben
+Eule|Drehen
+Floh|Sprung
+Känguru|Beutel
+Taube|Denkmal
+Wal|Fontäne
+Wildschwein|Vorgarten
+Waschbär|Dieb
+Gottesanbeterin|Danach
+Kaninchen|Vermehrung
+Chamäleon|Tarnung
+Maulwurf|Blind
+Kakerlake|Überleben
+Lama|Spucken
+Blutegel|Saugen
+
+# getraenke | Getränke | klassiker
+Bier|Schaum
+Jägermeister|Kräuter
+Milch|Kuh
+Champagner|Knall
+Aperol Spritz|Orange
+Cola|Koffein
+Leitungswasser|Umsonst
+Whisky|Fass
+Bubble Tea|Kugeln
+Kamillentee|Krank
+Smoothie|Mixer
+Sangria|Eimer
+Cappuccino|Schaum
+Absinth|Grün
+Hustensaft|Löffel
+Proteinshake|Schütteln
+Apfelschorle|Kinderkarte
+Caipirinha|Limette
+Energydrink|Dose
+Kakao|Haut
+Wein|Verkostung
+Radler|Hälfte
+Prosecco|Brunch
+Tomatensaft|Flugzeug
+Eierpunsch|Löffel
+Gin Tonic|Gurke
+Ouzo|Aufs Haus
+Mineralwasser|Blasen
+Milkshake|Strohhalm
+Grüner Tee|Geduld
+Rum|Seefahrt
+Eiskaffee|Sahne
+Pfefferminztee|Bauchweh
+Bloody Mary|Sellerie
+Mojito|Minze
+Wodka|Durchsichtig
+Limonade|Kindheit
+Buttermilch|Dickflüssig
+Eistee|Tetrapak
+
+# sport | Sport | klassiker
+Fußball|Schwalbe
+Boxen|Blaues Auge
+Golf|Loch
+Ringen|Nahkampf
+Bowling|Leihschuhe
+Synchronschwimmen|Nasenklammer
+Poledance|Stange
+Marathon|Brustwarzen
+Yoga|Matte
+Skispringen|Fliegen
+Dart|Kneipe
+Tauziehen|Seil
+Sumo|Windel
+Reiten|Sattel
+Curling|Fegen
+Tennis|Stöhnen
+Schach|Sitzen
+Bungee-Jumping|Seil
+Gewichtheben|Grunzen
+Minigolf|Familie
+Volleyball|Netz
+Wasserball|Unter Wasser
+Judo|Gürtel
+Biathlon|Puste
+Rodeln|Eng
+Formel 1|Boxenstopp
+Klettern|Griff
+Wellenreiten|Brett
+Billard|Kugel
+Eiskunstlauf|Glitzer
+Hammerwurf|Drehung
+Hürdenlauf|Sprung
+Stabhochsprung|Biegen
+Tischtennis|Rundlauf
+Rudern|Rücken
+Fechten|Stich
+Fallschirmspringen|Reißleine
+Kegeln|Alle neune
+Handball|Harz
+Turnen|Spagat
+Pilates|Beckenboden
+Angeln|Warten
+Schwimmen|Bahnen
+
+# kleidung | Kleidung | klassiker
+Tanga|Faden
+Krawatte|Knoten
+Bademantel|Hotel
+Socken in Sandalen|Verbrechen
+Jogginghose|Aufgeben
+High Heels|Schmerz
+Korsett|Luft
+Badehose|Knapp
+Pelzmantel|Tier
+Gummistiefel|Matsch
+Lederjacke|Motorrad
+Leggings|Durchsichtig
+Schlafanzug|Sonntag
+Sonnenbrille|Verstecken
+Zwangsjacke|Umarmung
+Strumpfhose|Laufmasche
+Hosenträger|Schnalzen
+Rollkragen|Hals
+BH|Haken
+Boxershorts|Luftig
+Bikini|Dreieck
+Gürtel|Loch
+Handschuhe|Verloren
+Fliege|Kellner
+Minirock|Bücken
+Schal|Wickeln
+Mütze|Frisur
+Smoking|Anlass
+Hawaiihemd|Papageien
+Skinny Jeans|Reinzwängen
+Kniestrümpfe|Rutschen
+Badelatschen|Quietschen
+Trenchcoat|Nichts drunter
+Skianzug|Klo
+Latzhose|Träger
+Unterhemd|Rippen
+Hoodie|Klauen
+Cowboystiefel|Sporen
+Crop Top|Bauch
+Kimono|Schleife
+
+# werkzeug | Werkzeug & Haushalt | klassiker
+Hammer|Daumen
+Bohrmaschine|Sonntag
+Pümpel|Verstopfung
+Klebeband|Mund zu
+Kettensäge|Horrorfilm
+Akkuschrauber|Drehen
+Zollstock|Länge
+Schraubzwinge|Festhalten
+Axt|Wald
+Taschenlampe|Dunkel
+Dampfreiniger|Zischen
+Fliegenklatsche|Mord
+Bügeleisen|Falten
+Korkenzieher|Drehen
+Nudelholz|Ehestreit
+Heckenschere|Nachbar
+Schaufel|Vergraben
+Schleifpapier|Rau
+Leiter|Aberglaube
+Spülmaschine|Einräumen
+Wischmopp|Eimer
+Toaster|Springen
+Schraubenzieher|Schlitz
+Dosenöffner|Kurbel
+Kreissäge|Finger
+Wasserwaage|Blase
+Zange|Kneifen
+Kabelbinder|Entführung
+Gießkanne|Tülle
+Thermoskanne|Ausflug
+Bratpfanne|Waffe
+Wäscheleine|Klammer
+Sekundenkleber|Fingerkuppe
+Pinsel|Borsten
+Schneebesen|Sahne
+Abflussreiniger|Haare
+Dübel|Loch
+Mixer|Deckel
+Klobürste|Ecke
+Knoblauchpresse|Quetschen
+
+# koerper | Körperteile | klassiker
+Bauchnabel|Fussel
+Hintern|Sitzen
+Zunge|Rollen
+Ellenbogen|Stoßen
+Kniescheibe|Vorne
+Augenbraue|Zupfen
+Doppelkinn|Selfie
+Nippel|Kälte
+Ohrläppchen|Knabbern
+Weisheitszahn|Unnötig
+Achselhöhle|Kitzeln
+Kleiner Zeh|Möbel
+Adamsapfel|Schlucken
+Blinddarm|Überflüssig
+Glatze|Polieren
+Gehirn|Falten
+Brusthaar|Goldkette
+Wade|Krampf
+Zeigefinger|Drohen
+Muttermal|Kontrolle
+Leber|Feierabend
+Rippe|Adam
+Bierbauch|Investition
+Prostata|Vorsorge
+Hüfte|Schwung
+Fingernagel|Kauen
+Nacken|Kraulen
+Mittelfinger|Verkehr
+Schläfe|Pochen
+Ferse|Schwachstelle
+
+# party | Party & Nachtleben | party
+Tequila|Salz
+Karaoke|Bühne
+Kater|Bett
+Türsteher|Breit
+Discokugel|Decke
+Bierpong|Becher
+Garderobe|Jacke
+Polonaise|Reihe
+Shisha|Rauch
+Taxi|Heimweg
+Kondom|Aufblasen
+Flaschendrehen|Kreis
+Filmriss|Lücke
+Trinkspiel|Regeln
+Afterparty|Morgens
+Dixi-Klo|Eng
+Festival|Zelt
+Glitzer|Überall
+Knutschfleck|Hals
+Stagediving|Fallen
+DJ-Pult|Wünsche
+Nebelmaschine|Husten
+Barhocker|Runterfallen
+Clubstempel|Handrücken
+Katerfrühstück|Rollmops
+Zigarettenautomat|Kleingeld
+Tanzfläche|Kleben
+Wodka-Shot|Kurz
+Kotzen|Klo
+Schaumparty|Rutschig
+Mottoparty|Verkleiden
+Whirlpool|Blubbern
+Goldkettchen|Brust
+Damentoilette|Freundschaft
+Partykeller|Holz
+Zapfanlage|Hahn
+Heimweg|Schlangenlinie
+Spätkauf|Letzte Rettung
+Absacker|Einer noch
+Silent Disco|Kopfhörer
+Vergessener Schlüssel|Klingeln
+
+# festival | Festival & Camping | party
+Zelt|Stange
+Schlafsack|Reißverschluss
+Isomatte|Luft
+Moshpit|Ellenbogen
+Dosenravioli|Kalt
+Schlamm|Stiefel
+Festivalbändchen|Abschneiden
+Campingkocher|Gas
+Headliner|Letzter
+Regenponcho|Müllsack
+Bierdusche|Haare
+Flunkyball|Flasche
+Bühne|Oben
+Crowdsurfing|Hände
+Dosenbier|Zischen
+Ohrstöpsel|Schaumstoff
+Klappstuhl|Einklemmen
+Wasserkanister|Schleppen
+Sonnenstich|Kopf
+Feuchttücher|Duschersatz
+Bollerwagen|Ziehen
+Pavillon|Sturm
+Zugabe|Rufen
+Security|Abtasten
+Merchandise|Überteuert
+Seifenblasen|Pusten
+Panzertape|Reparatur
+Lagerfeuer|Gitarre
+Zeltnachbar|Schnarchen
+
+# kneipe | Kneipe & Trinkspiele | party
+Bierdeckel|Bauen
+Dartscheibe|Mitte
+Wirt|Tresen
+Stammgast|Immer da
+Kneipenquiz|Raten
+Looping Louie|Flugzeug
+Mäxchen|Lügen
+Kicker|Drehen
+Flipperautomat|Kugel
+Kurzer|Kippen
+Ein Meter Bier|Brett
+Lokalrunde|Glocke
+Sperrstunde|Stühle hoch
+Trinkspruch|Anstoßen
+Soleier|Glas
+Freibier|Schlange
+Bierstiefel|Luftblase
+Zechprellen|Rennen
+Ich hab noch nie|Finger
+Skat|Drei
+Würfelbecher|Knallen
+Erdnüsse|Schale
+Jukebox|Münze
+Schnapsglas|Boden
+Arschkarte|Pech
+Kegelbahn|Rinne
+Anschreiben lassen|Später
+Letzte Runde|Bestellung
+Spielhalle|Dunkel
+Tresenbekanntschaft|Lebensgeschichte
+
+# affaere | Dating & Affären | liebe
+Tinder|Wischen
+Ex-Freund|Vergangenheit
+Affäre|Hotel
+Fremdgehen|Ausrede
+Dickpic|Ungefragt
+Freundschaft Plus|Bonus
+Eifersucht|Handy
+Blind Date|Überraschung
+Ghosting|Stille
+Sugardaddy|Kreditkarte
+Schwangerschaftstest|Warten
+Pille danach|Apotheke
+Eheberatung|Sofa
+Korb|Abfuhr
+Swingerpärchen|Nachbarn
+Verhütung|Vergessen
+Sexting|Tippen
+Aufriss|Bar
+Speed-Dating|Klingel
+Trennung|Karton
+Trostpflaster|Ersatz
+Beziehungspause|Ausrede
+Seitensprung|Alibi
+Dating-Profil|Lügen
+Erster Kuss|Nase
+Ex stalken|Drei Jahre zurück
+Liebeskummer|Eiscreme
+Verlobung|Knie
+Polyamorie|Kalender
+Offene Beziehung|Regeln
+Heimlicher Verehrer|Anonym
+Friendzone|Endstation
+Kosename|Hase
+Eifersuchtsszene|Lautstärke
+Ersatzschlüssel|Vertrauen
+Knutschen|Zunge
+
+# romantik | Flirt & Romantik | liebe
+Händchenhalten|Schwitzen
+Sonnenuntergang|Kitsch
+Massageöl|Rutschig
+Kuscheldecke|Klauen
+Anmachspruch|Peinlich
+Zwinkern|Auge
+Schmetterlinge im Bauch|Flattern
+Liebesschloss|Brücke
+Picknick|Ameisen
+Tanzkurs|Füße
+Badewanne zu zweit|Stöpsel
+Rosenblätter|Aufräumen
+Liebeslied|Schmalz
+Kompliment|Rot werden
+Frühstück im Bett|Krümel
+Sternschnuppe|Wunsch
+Kamin|Bärenfell
+Autokino|Rückbank
+Partnerlook|Peinlich
+Schwarm|Stottern
+Liebe auf den ersten Blick|Brille
+Gänsehaut|Kälte
+Erdbeeren mit Sahne|Verführung
+Mondschein|Spaziergang
+Fernbeziehung|Bahncard
+Kuscheltier|Schießbude
+Lippenstift|Kragen
+Blickkontakt|Wegschauen
+Serenade|Balkon
+Liebesroman|Muskeln
+
+# paarleben | Beziehungsalltag | liebe
+Schnarchen|Säge
+Zahnpastatube|Ausdrücken
+Klodeckel|Streit
+Pärchenabend|Gähnen
+Kalte Füße|Bettdecke
+Gemeinsames Konto|Rechtfertigen
+Filmabend|Einschlafen
+Schlafcouch|Verbannung
+Einkaufszettel|Vergessen
+Möbel aufbauen|Schraube übrig
+Migräne|Heute nicht
+Handy am Esstisch|Schweigen
+Babyname|Nein
+Babyfon|Rauschen
+Beifahrer|Kommentar
+Versöhnungssex|Streit
+Spieleabend|Eskalation
+Hund statt Kind|Leine
+Silberhochzeit|25
+Offene Badtür|Hemmungslos
+Heizung|Pulli
+Handyortung|Erwischt
+Socken auf dem Boden|Daneben
+Bausparvertrag|Leidenschaft
+Jahrestag|Vergessen
+Zusammenziehen|Kisten
+Doppelbett|Ritze
+Paartherapie|Taschentücher
+Schwiegereltern|Kaffee
+Kuscheln|Arm eingeschlafen
+
+# spicy | Spicy | ab18
+Handschellen|Klick
+Vibrator|Batterie
+Dreier|Koordination
+One-Night-Stand|Einmalig
+Gleitgel|Flutschig
+Striptease|Ausziehen
+Swingerclub|Buffet
+Kamasutra|Dehnen
+Peitsche|Knall
+Orgasmus|Höhepunkt
+Vorgetäuschter Orgasmus|Schauspiel
+Nacktfoto|Winkel
+Quickie|Mittagspause
+Dessous|Spitze
+Bordell|Stundenweise
+Fesselspiele|Knoten
+Zungenkuss|Feucht
+Dirty Talk|Flüstern
+Morgenlatte|Aufstehen
+Viagra|Blau
+Latex|Quietschen
+Walk of Shame|Nach Hause
+Blowjob|Kniefall
+Neunundsechzig|Kopfüber
+Löffelchenstellung|Besteck
+Doggystyle|Vierbeiner
+Reiterstellung|Sattel
+Missionarsstellung|Klassiker
+Analsex|Hintereingang
+Handjob|Handarbeit
+Domina|Befehl
+Penisring|Schmuck
+Kondom|Überzieher
+Buttplug|Stöpsel
+Analkette|Perlen
+Gummipuppe|Aufblasen
+Sexschaukel|Deckenhaken
+Safeword|Stopp
+Augenbinde|Dunkel
+Knebel|Sprachlos
+Erotikmassage|Happy End
+Porno|Handlung
+OnlyFans|Abo
+Telefonsex|Leitung
+Selbstbefriedigung|Eigenregie
+G-Punkt|Suche
+Vorspiel|Aufwärmen
+Fußfetisch|Zehen
+Knutschfleck am Oberschenkel|Verdächtig
+Sex im Auto|Beschlagen
+Sex am Strand|Sand
+Swingerurlaub|Schlüssel
+Schlafzimmerblick|Augen
+Reizwäsche|Strapse
+
+# schwarz | Schwarzer Humor | ab18
+Sarg|Liegen
+Urne|Deckel
+Henker|Hals
+Testament|Liste
+Leichenschmaus|Kuchen
+Guillotine|Scharf
+Sensenmann|Klopfen
+Auftragskiller|Rechnung
+Kannibale|Zubereitung
+Obduktion|Aufschneiden
+Witwe|Schwarz
+Grabrede|Übertreiben
+Gift|Dosierung
+Hölle|Heiß
+Krematorium|Asche
+Koma|Lange
+Beinprothese|Laufen
+Voodoopuppe|Stechen
+Geist|Geräusche
+Leichenwagen|Lang
+Zombie|Montag
+Elektrischer Stuhl|Kribbeln
+Totenkopf|Grinsen
+Scheintod|Klopfen
+Organspende|Ausweis
+Friedhofsgärtner|Gießen
+Grabstein|Meißel
+Pathologe|Kalt
+Erbschaft|Lächeln
+Organhandel|Kühlbox
+Leichenstarre|Steif
+Kettenraucher|Husten
+Witwenrente|Motiv
+Letzte Ölung|Einreiben
+Galgen|Schlinge
+Mordopfer|Kreide
+Seebestattung|Fische
+Todesanzeige|Zeitung
+Beerdigung|Regen
+Letzter Wunsch|Letztes Wort
+Beileidskarte|Floskel
+Pestarzt|Schnabel
+Ausgestopftes Tier|Glasaugen
+Massengrab|Eng
+
+# rausch | Laster & Rausch | ab18
+Joint|Lachen
+Glücksspiel|Haus
+Filmriss|Lücke
+Zigarette danach|Balkon
+Magic Mushrooms|Farben
+Wodka-Bull|Herzrasen
+Pornosucht|Verlauf
+Handysucht|Daumen
+Entzug|Zittern
+Kokain|Nase
+Ausnüchterungszelle|Übernachtung
+Shisha-Bar|Nebel
+Spielautomat|Blinken
+Schwarzgebrannter|Blind
+Coffeeshop|Holland
+Sekte|Beitritt
+Alkoholtest|Pusten
+Schnapsidee|Nachts
+Bong|Wasser
+LSD|Tapete
+Leberwerte|Rente
+Roulette|Rot
+Dealer|Parkbank
+Haschkekse|Backen
+Ecstasy|Umarmen
+Nichtraucher|Seit gestern
+Drogentest|Becher
+Kaufrausch|Karton
+Beichte|Kabine
+Völlerei|Nachschlag
+Zigarre|Banker
+Schnupftabak|Niesen
+Black Friday|Rempeln
+Führerscheinentzug|Fahrrad
+Flachmann|Innentasche
+Drogenspürhund|Schnüffeln
+
+# eklig | Peinlich & Eklig | ab18
+Furz|Leise
+Zehennägel|Knipsen
+Kotztüte|Flugzeug
+Ohrenschmalz|Stäbchen
+Achselschweiß|Fleck
+Nasenhaar|Zupfen
+Filzläuse|Jucken
+Darmspiegelung|Schlauch
+Arschgeweih|2000er
+Hämorrhoiden|Sitzen
+Mundgeruch|Abstand
+Popel|Tischkante
+Durchfall|Rennen
+Klofrau|Teller
+Bremsspur|Unterhose
+Fußpilz|Schwimmbad
+Rückenhaare|Teppich
+Offener Hosenstall|Durchzug
+Katheter|Schlauch
+Sabbern|Kissen
+Klopapier am Schuh|Schleppe
+Schuppen|Schnee
+Rülpsen|Lob
+Magen-Darm|Eimer
+Pickel|Drücken
+Blähungen|Aufzug
+Eiter|Gelb
+Urinprobe|Becher
+Zungenbelag|Schaben
+Schweißfüße|Käse
+Warze|Hexe
+Arschhaare|Kitzeln
+Pups beim Yoga|Hund
+Zahnstein|Kratzen
+Bettwanzen|Hotel
+Verstopfung|Geduld
+Kopfläuse|Kamm
+Speichelfaden|Kuss
+
+# fetisch | Fetische & Toys | ab18
+Nippelklemmen|Wäscheleine
+Halsband|Leine
+Paddel|Hintern
+Strap-on|Umschnallen
+Massagestab|Nacken
+Liebeskugeln|Training
+Rollenspiel|Kostüm
+Krankenschwester|Kittel
+Deckenspiegel|Aussicht
+Voyeur|Gebüsch
+Exhibitionist|Mantel
+Federkitzler|Kichern
+Kerzenwachs|Tropfen
+Seidentücher|Bettpfosten
+Sexshop|Neutrale Tüte
+Peepshow|Kabine
+Nylonstrümpfe|Naht
+Lack und Leder|Quietschen
+Gasmaske|Atmung
+Pornodreh|Klappe
+Dominastudio|Termin
+Essbare Unterwäsche|Zucker
+Bodypainting|Pinsel
+Nacktputzer|Staubwedel
+Intimdusche|Vorbereitung
+Taschenmuschi|Dose
+Keuschheitsgürtel|Schlüssel
+Sklave|Gehorsam
+Bondage|Seil
+Spanner|Schlüsselloch
+Gangbang|Anstehen
+Sexroboter|Akku
+Hintern versohlen|Hand
+Intimpiercing|Metalldetektor
+
+# verbrechen | Verbrechen & Knast | ab18
+Bankräuber|Strumpf
+Lösegeld|Koffer
+Absperrband|Gaffer
+Fingerabdruck|Tinte
+Alibi|Zeuge
+Mafia|Pferdekopf
+Fluchtwagen|Motor an
+Geiselnahme|Pizza
+Schutzgeld|Freundlich
+Lügendetektor|Kabel
+Einbrecher|Brecheisen
+Taschendieb|U-Bahn
+Zellennachbar|Hochbett
+Seife in der Dusche|Bücken
+Pistole|Abdrücken
+Geldwäsche|Restaurant
+Schwarzfahrer|Ausrede
+Hochstapler|Titel
+Enkeltrick|Telefon
+Steuerhinterziehung|Schweiz
+Gefängnisausbruch|Löffel
+Fußfessel|Radius
+Kronzeuge|Neuer Name
+Serienmörder|Netter Nachbar
+Phantombild|Bleistift
+Verhör|Lampe
+Erpresserbrief|Zeitungsschnipsel
+Giftmord|Tee
+Falschgeld|Drucker
+Kommissar|Mantel
+Hehler|Kofferraum
+Gefängniswärter|Schlüsselbund
+
+# trends | Trends & TikTok | jung
+Dubai-Schokolade|Pistazie
+Matcha Latte|Grün
+Labubu|Zähne
+Stanley Cup|Henkel
+Airfryer|Fritten
+Selfiestick|Arm
+Ringlicht|Augen
+Mundtape|Schlafen
+Eisbaden|Zittern
+Fidget Spinner|Drehen
+Detox-Saft|Klo
+Unboxing|Karton
+Mukbang|Schmatzen
+ASMR|Flüstern
+Prank|Versteckte Kamera
+Tanz-Challenge|Wohnzimmer
+Hafermilch|Barista
+Ice Bucket Challenge|Kübel
+Hot Yoga|Pfütze
+Tiny House|Eng
+Vape|Mango
+Smartwatch|Schritte
+Padel|Glaswand
+Gelnägel|Tippen
+Aufgespritzte Lippen|Ente
+Selbstbräuner|Orange
+Botox|Überrascht
+Erfolgscoach|Lamborghini
+Doomscrolling|Daumen
+Digital Detox|Zwei Stunden
+Showaufguss|Handtuch
+Protein-Pudding|Regal
+Overnight Oats|Glas
+Morgenroutine|Fünf Uhr
+Edelstein-Rose fürs Gesicht|Rollen
+
+# genz | Jugendsprache | jung
+Cringe|Zusammenzucken
+Rizz|Charme
+Delulu|Traumwelt
+Red Flag|Warnung
+Sus|Komisch
+Digga|Anrede
+Slay|Applaus
+Goofy|Ente
+Snack|Hübsch
+Crush|Heimlich
+No Cap|Ehrlich
+Ick|Plötzlich vorbei
+Main Character|Kopfhörer
+NPC|Hintergrund
+Situationship|Unklar
+FOMO|Verpassen
+Vibe|Stimmung
+Boomer|Alt
+Flexen|Angeben
+Simp|Betteln
+Troll|Kommentar
+Lost|Ahnungslos
+Safe|Sicher
+Shippen|Traumpaar
+Hater|Neid
+Side Eye|Blick
+Beef|Streit
+Glow-up|Vorher nachher
+YOLO|Ausrede
+Wild|Übertrieben
+Aura|Punkte
+Low Budget|Billig
+
+# social | Apps & Internet | jung
+WhatsApp-Gruppe|Stumm
+Sprachnachricht|Zwölf Minuten
+Blaue Haken|Ignoriert
+Instagram-Story|24 Stunden
+Snapchat|Flammen
+Emoji|Aubergine
+Spam-Mail|Prinz
+Suchverlauf|Löschen
+WLAN|Reichweite
+Cookies|Akzeptieren
+Shitstorm|Kommentare
+Meme|Weiterleiten
+Google Maps|Umweg
+Podcast|Zwei Männer
+Handyakku|Prozent
+Screenshot|Beweis
+Hashtag|Raute
+Profilbild|Filter
+Autokorrektur|Peinlich
+ChatGPT|Hausaufgaben
+Deepfake|Gesicht
+Follower|Kaufen
+Browser-Tabs|Hundert
+Inkognito-Modus|Nur für mich
+Videokonferenz|Stumm geschaltet
+YouTube-Werbung|Überspringen
+Kleinanzeigen|Letzter Preis
+Lieferando|Faul
+Bluescreen|Panik
+Captcha|Ampeln
+Online-Banking|Hinschauen
+Rabattcode|Influencer
+
+# schule | Schule & Studium | jung
+Spickzettel|Ärmel
+Klassenfahrt|Flur
+Tafel|Quietschen
+Bundesjugendspiele|Demütigung
+Overheadprojektor|Folie
+Mathearbeit|Schwitzen
+Hausaufgabenheft|Unterschrift
+Pausenbrot|Tauschen
+Abiball|Kleid
+Mensa|Tablett
+Nachsitzen|Uhr
+Vertretungsstunde|Film
+Sitzenbleiben|Wiederholung
+Elternsprechtag|Ausreden
+Gruppenarbeit|Einer
+Zirkel|Stechen
+Freundebuch|Lieblingsfarbe
+Schulhofprügelei|Kreis
+Bachelorarbeit|Nachtschicht
+BAföG|Formular
+Erstsemesterparty|Rallye
+Turnbeutel|Vergessen
+Hörsaal|Schlafen
+Schulbus|Hinten
+Tintenkiller|Radieren
+Klassenclown|Rausgehen
+Turnmatte|Geruch
+Vokabeltest|Blackout
+Professor|Zerstreut
+Exmatrikulation|Brief
+Referat|Vorlesen
+
+# gaming | Gaming & Streaming | jung
+Minecraft|Blöcke
+Fortnite|Tanz
+FIFA|Tor
+Controller|Knöpfe
+Endgegner|Musik
+Twitch|Spende
+Lootbox|Taschengeld
+Lag|Ausrede
+Cheater|Gesperrt
+Game Boy|Pusten
+Counter-Strike|Bombe
+LAN-Party|Verlängerungskabel
+Respawn|Nochmal
+Highscore|Initialen
+Pac-Man|Fressen
+Mario Kart|Blauer Panzer
+Animal Crossing|Schulden
+Zelda|Krüge
+Among Us|Lüftung
+Candy Crush|Klo
+Farmville|Anfragen
+Headset|Schreien
+Gaming-Stuhl|Rücken
+Virtual Reality|Gegen die Wand
+Speedrun|Stoppuhr
+Pokémon Go|Laufen
+Snake|Handy
+Wii Sports|Fernseher kaputt
+Rage Quit|Tür
+Skin|Bezahlen
+Guitar Hero|Plastik
+Tomb Raider|Dreiecke
+Sonic|Ringe
+
+# wgleben | WG-Leben | jung
+Putzplan|Ignorieren
+WG-Casting|Lügen
+Kaution|Nie wieder
+Nudeln mit Pesto|Montag
+Schimmel|Pelzig
+Sperrmüll|Straßenrand
+Bierkasten|Hocker
+Matratze auf dem Boden|Minimalismus
+Haare im Abfluss|Angeln
+Nebenjob|Tablett
+Rauchmelder|Batterie
+Umzug|Pizza
+Balkon|Aschenbecher
+Vermieter|Heizung
+Pfandflaschen|Reichtum
+Lichterkette|Gemütlich
+Dachschräge|Stirn
+Waschkeller|Einzelne Socke
+Untermieter|Fremd
+Semesterticket|Bahn
+Wäscheständer|Dauergast
+Hochbett|Decke
+Hausparty|Schuhe
+Rundfunkbeitrag|Klingeln
+Tiefkühlpizza|Folie
+Pfandautomat|Schlange
+Schuhregal|Haufen
+Zimmerpflanze|Tot
+Haushaltskasse|Leer
+Mitbewohner|Kühlschrank
+
+# boomer | Boomer-Klassiker | boomer
+Fliesentisch|Couch
+Raufasertapete|Krümel
+Schrankwand|Eiche
+Wackeldackel|Hutablage
+Klorolle mit Häkelhut|Auto
+Gartenzwerg|Mütze
+Kegelclub|Mallorca
+Tupperparty|Wohnzimmer
+Wohnwagen|Kolonne
+Kaffeefahrt|Heizdecke
+Anrufbeantworter|Piep
+Fernsehzeitung|Ankreuzen
+Butterfahrt|Schiff
+Hobbykeller|Eisenbahn
+Toast Hawaii|Kirsche
+Käseigel|Spieße
+Grog|Erkältung
+Trainingsanzug|Ballonseide
+Faxgerät|Papierstau
+Tennissocken|Sandalen
+Autowäsche am Samstag|Eimer
+Schützenfest|Scheibe
+Musikantenstadl|Schunkeln
+Treppenlift|Sitzend
+Outdoorjacke|Partnerlook
+Lesebrille|Stirn
+Mittagsruhe|Rasenmäher
+Heimwerken|Fluchen
+Quizshow|Mitraten
+Kurschatten|Kur
+Doppelkorn|Klar
+Filterkaffee|Kanne
+Herrengedeck|Tresen
+
+# nostalgie | 80er, 90er, 2000er | boomer
+Vokuhila|Hinten
+Walkman|Kassette
+Kassettenrekorder|Bleistift
+Videothek|Vorhang
+Diddl-Maus|Blöcke
+Nokia 3310|Unzerstörbar
+Klingelton-Abo|Frosch
+ICQ|Oh-oh
+Schulterpolster|Breit
+Dauerwelle|Friseur
+Buffalo-Schuhe|Plateau
+Furby|Augen
+Zauberwürfel|Drehen
+Discman|Ruckeln
+Bravo|Doktor
+Schlaghose|Weit
+Loveparade|Wagen
+Neon-Leggings|Aerobic
+Telefonzelle|Groschen
+Polaroid|Schütteln
+Lavalampe|Blubbern
+Jo-Jo|Schnur
+D-Mark|Umrechnen
+Trabi|Warteliste
+Backstreet Boys|Poster
+Modem|Pfeifen
+Röhrenfernseher|Schwer
+Glitzergel|Schulhof
+Bandsalat|Aufwickeln
+Pager|Gürtel
+Kaugummiautomat|Drehen
+Vinylplatte|Kratzer
+Wählscheibe|Finger
+Stirnband|Schweiß
+
+# oma | Bei Oma | boomer
+Häkeldecke|Sofa
+Kompott|Einmachglas
+Klosterfrau Melissengeist|Medizin
+Gebiss|Wasserglas
+Zugesteckter Fünfer|Heimlich
+Kuckucksuhr|Stündlich
+Sonntagsbraten|Soße
+Lockenwickler|Haube
+Kittelschürze|Taschen
+Stützstrümpfe|Anziehen
+Kreuzworträtsel|Drei Buchstaben
+Werther's Echte|Papier
+Haftcreme|Hält
+Sahnetorte|Noch ein Stück
+Kaffeeservice|Goldrand
+Fotoalbum|Früher
+Hörgerät|Pfeifen
+Schlagerradio|Mitsummen
+Porzellanpuppe|Starren
+Franzbranntwein|Einreiben
+Strickpullover|Kratzt
+Vorratskeller|Notfall
+Klatschzeitschrift|Königshaus
+Nachttisch|Tropfen
+Dackel|Dick
+Küchenuhr|Ticken
+Kirchenchor|Donnerstag
+Blutdruckmessgerät|Pumpen
+Selbst gemachte Marmelade|Etikett
+Stofftaschentuch|Ärmel
+Zierkissen|Handkante
+Pillendose|Wochentage
+Handtasche|Bonbons
+Kaffeekränzchen|Lästern
+
+# garten | Garten & Nachbarn | boomer
+Rasenmäher|Sonntag
+Gartenschlauch|Knick
+Komposthaufen|Dampfen
+Gartenzaun|Grenze
+Hecke|Millimeter
+Laubbläser|Hass
+Vogelhaus|Körner
+Schneckenkorn|Schleim
+Planschbecken|Aufblasen
+Regentonne|Mücken
+Kleingartenverein|Satzung
+Nachbarschaftsstreit|Gericht
+Maulwurfshügel|Krieg
+Grillzange|Klacken
+Tomatenpflanze|Stolz
+Gewächshaus|Feucht
+Sonnenliege|Nackt
+Trampolin|Netz
+Unkraut|Bücken
+Hollywoodschaukel|Quietschen
+Buchsbaum|Kugel
+Mähroboter|Igel
+Mülltrennung|Kontrolle
+Paket beim Nachbarn|Zettel
+Neugierige Nachbarin|Gardine
+Kehrwoche|Schwaben
+Spaten|Tief
+Fahnenmast|Hochziehen
+Gartenteich|Goldfisch
+Riesenkürbis|Rekord
+Carport|Stolz
+Türspion|Linse
+Vogelscheuche|Hut
+
+# film | Filmklassiker | popkultur
+Titanic|Eis
+James Bond|Martini
+Darth Vader|Atmen
+Harry Potter|Brille
+Tatort|Sonntag
+Dschungelcamp|Ekel
+Batman|Nacht
+Dracula|Blut
+King Kong|Hochhaus
+Der Bachelor|Rosen
+Godzilla|Trampeln
+Pinocchio|Nase
+Rocky|Treppe
+Schneewittchen|Schlaf
+Der Pate|Familie
+Terminator|Wiederkommen
+Netflix|Sofa
+Eurovision|Punkte
+Der weiße Hai|Boot
+Star Wars|Schwert
+Dirty Dancing|Hebefigur
+Pretty Woman|Badewanne
+Jurassic Park|Zaun
+Matrix|Pille
+Avatar|Blau
+Forrest Gump|Bank
+Fifty Shades of Grey|Keller
+Der König der Löwen|Hochheben
+Findet Nemo|Suchen
+Shrek|Sumpf
+Frankenstein|Schrauben
+Indiana Jones|Hut
+Der Exorzist|Erbsensuppe
+Psycho|Dusche
+Kevin allein zu Haus|Fallen
+Zurück in die Zukunft|Auto
+Herr der Ringe|Schmuck
+Barbie|Pink
+Fluch der Karibik|Rum
+E.T.|Finger
+Joker|Lachen
+Fast & Furious|Quietschen
+American Pie|Kuchen
+Basic Instinct|Beine
+Das Schweigen der Lämmer|Leber
+
+# promis | Prominente | popkultur
+Dieter Bohlen|Urteil
+Heidi Klum|Foto
+Helene Fischer|Atemlos
+Angela Merkel|Raute
+Elon Musk|Rakete
+Taylor Swift|Ex-Freunde
+Michael Jackson|Handschuh
+Stefan Raab|Zähne
+Günther Jauch|Fragen
+Lady Gaga|Fleisch
+Mr. Bean|Teddy
+Albert Einstein|Zunge
+Kleopatra|Milch
+Arnold Schwarzenegger|Muskeln
+Beyoncé|Königin
+Harald Glööckler|Pompös
+David Hasselhoff|Rote Badehose
+Queen Elizabeth|Winken
+Cristiano Ronaldo|Jubel
+Thomas Gottschalk|Locken
+Donald Trump|Frisur
+Kim Kardashian|Hintern
+Karl Lagerfeld|Sonnenbrille
+Boris Becker|Hecht
+Lothar Matthäus|Ehen
+Madonna|Kegel
+Britney Spears|Schuluniform
+Elvis Presley|Hüfte
+Marilyn Monroe|Luftschacht
+Freddie Mercury|Schnurrbart
+Udo Lindenberg|Hut
+Barack Obama|Rede
+Leonardo DiCaprio|Unter 25
+Mike Tyson|Ohr
+Jesus|Wein
+Bill Gates|Fenster
+Sigmund Freud|Couch
+Reiner Calmund|Portion
+Rihanna|Regenschirm
+Prinz Harry|Buch
+Papst|Balkon
+Mozart|Perücke
+Daniela Katzenberger|Augenbrauen
+Snoop Dogg|Rauchzeichen
+
+# marken | Marken | popkultur
+IKEA|Streit
+Aldi|Kasse
+Durex|Schutz
+Red Bull|Flügel
+Haribo|Kinder froh
+Birkenstock|Bequem
+Tupperware|Deckel
+Crocs|Löcher
+Apple|Angebissen
+McDonald's|Nachts
+Lego|Barfuß
+Tempo|Nase
+Tesla|Steckdose
+Deutsche Bahn|Verspätung
+Rolex|Handgelenk
+Playboy|Hase
+Dixi|Festival
+Thermomix|Rühren
+Nivea|Dose
+Amazon|Karton
+Coca-Cola|Geheimrezept
+Adidas|Streifen
+Ferrari|Pferd
+Lidl|Backshop
+Spotify|Zufall
+Überraschungsei|Schütteln
+Maggi|Suppe
+Labello|Winter
+Edding|Riechen
+Post-it|Klebt
+Zalando|Zurückschicken
+Dr. Oetker|Backpulver
+Ryanair|Handgepäck
+Jack Wolfskin|Tatze
+Gucci|Fälschung
+Chupa Chups|Lutschen
+Ritter Sport|Quadrat
+Kärcher|Druck
+Sagrotan|99 Prozent
+Pampers|Voll
+Rügenwalder|Mühle
+Capri-Sonne|Strohhalm
+
+# spiele | Spiele | popkultur
+Monopoly|Familienkrach
+Twister|Verknotet
+Poker|Gesicht
+Mensch ärgere dich nicht|Rauswerfen
+Strip-Poker|Verlieren
+Wahrheit oder Pflicht|Feige
+Tetris|Reihe
+Super Mario|Klempner
+Die Sims|Pool ohne Leiter
+Pokémon|Fangen
+Jenga|Wackeln
+Scrabble|Buchstaben
+Uno|Letzte Karte
+Reise nach Jerusalem|Stuhl
+Topfschlagen|Blind
+GTA|Klauen
+Schiffe versenken|Treffer
+Tamagotchi|Verhungern
+Memory|Merken
+Kniffel|Fünf gleiche
+Risiko|Weltmacht
+Activity|Pantomime
+Tabu|Verbotene Wörter
+Mikado|Zittern
+Stadt, Land, Fluss|Tier mit X
+Domino|Kettenreaktion
+Blackjack|21
+Siedler von Catan|Schaf
+Werwölfe von Düsterwald|Augen zu
+Cards Against Humanity|Geschmacklos
+Black Stories|Mord
+Wer bin ich?|Zettel
+Verstecken|Zählen
+Gummitwist|Knöchel
+Murmeln|Glas
+Puzzle|Letztes Teil
+Lotto|Samstag
+Vier gewinnt|Schräg
+
+# musik | Musik & Hits | popkultur
+Blockflöte|Folter
+Dudelsack|Aufblasen
+Techno|Bumm
+Schlager|Klatschen
+Triangel|Klein
+Atemlos|Durch die Nacht
+Macarena|Hüfte
+Beatbox|Spucke
+Kuschelrock|Kerzen
+Luftgitarre|Unsichtbar
+Heavy Metal|Haare
+Nationalhymne|Hand aufs Herz
+Ballermann-Hit|Refrain
+Harfe|Engel
+Boygroup|Kreischen
+Ohrwurm|Loswerden
+Autotune|Schief
+Kopfhörer|Ruhe
+Last Christmas|Dezember
+Bohemian Rhapsody|Mama
+Gangnam Style|Pferd
+Layla|Puffmutter
+Rammstein|Feuer
+Saxofon|Erotisch
+Akkordeon|Quetschen
+Kirchenorgel|Pfeifen
+Wonderwall|Lagerfeuer
+YMCA|Buchstaben
+99 Luftballons|Himmel
+Griechischer Wein|Schunkeln
+Despacito|Langsam
+Baby Shark|Folter
+Plattenspieler|Nadel
+Opernsängerin|Glas
+Dirigent|Stab
+Schlagzeug|Nachbarn
+Kontrabass|Transport
+Happy Birthday|Schief
+Playback|Lippen
+
+# serien | Serien & TV | popkultur
+Tagesschau|Gong
+Die Simpsons|Gelb
+Game of Thrones|Hochzeit
+Breaking Bad|Wohnwagen
+Squid Game|Puppe
+Friends|Sofa
+Sex and the City|Schuhe
+Baywatch|Zeitlupe
+Lindenstraße|Ewig
+Stranger Things|Lichterkette
+The Walking Dead|Schlurfen
+The Big Bang Theory|Klopfen
+Bauer sucht Frau|Scheune
+Germany's Next Topmodel|Laufsteg
+Wer wird Millionär?|Joker
+Love Island|Villa
+Temptation Island|Lagerfeuer
+Teletubbies|Bauch
+Spongebob|Ananas
+Die Geissens|Jacht
+Shopping Queen|500 Euro
+Der Tatortreiniger|Eimer
+Grey's Anatomy|Aufzug
+Haus des Geldes|Maske
+GZSZ|Täglich
+Der Preis ist heiß|Rad
+Wetten, dass..?|Bagger
+Das perfekte Dinner|Punkte
+Sandmännchen|Augen
+Bares für Rares|Dachboden
+Die Höhle der Löwen|Prozente
+Fernsehgarten|Sonntag
+
+# comics | Helden & Zeichentrick | popkultur
+Superman|Unterhose
+Hulk|Zerrissene Hose
+Donald Duck|Unten ohne
+Micky Maus|Handschuhe
+Asterix|Trank
+Biene Maja|Honig
+Pumuckl|Kleben
+Obelix|Stein
+Catwoman|Latex
+Wonder Woman|Lasso
+Iron Man|Rüstung
+Tom und Jerry|Jagd
+Garfield|Lasagne
+Popeye|Spinat
+Homer Simpson|Donut
+Die Schlümpfe|Weiß
+Aladdin|Lampe
+Bambi|Mutter
+Arielle|Muscheln
+Cinderella|Mitternacht
+Peter Pan|Erwachsen
+Pippi Langstrumpf|Pferd
+Tarzan|Liane
+Robin Hood|Umverteilung
+Bugs Bunny|Möhre
+Winnie Puuh|Keine Hose
+Sailor Moon|Verwandlung
+Dragon Ball|Schreien
+Thor|Hammer
+Captain America|Schild
+Minions|Banane
+Rapunzel|Runterlassen
+Rotkäppchen|Korb
+Spider-Man|Netz
+
+# fussball | Fußball & Stadion | popkultur
+Elfmeter|Punkt
+Schiedsrichter|Pfeife
+Rote Karte|Dusche
+Fankurve|Gesang
+Stadionwurst|Senf
+Videobeweis|Warten
+Schwalbe|Schreien
+Trikottausch|Schweiß
+La Ola|Aufstehen
+Abseits|Erklären
+Pyrotechnik|Nebel
+Trainer|Rausschmiss
+Torwart|Handschuhe
+Eckball|Fahne
+Public Viewing|Leinwand
+Autokorso|Hupen
+WM-Pokal|Gold
+Tippspiel|Kollegin gewinnt
+Spielerfrau|Tribüne
+Kreisliga|Bierkasten
+Vuvuzela|Tröten
+Nachspielzeit|Zittern
+Flitzer|Nackt
+Mannschaftsbus|Hinten
+Bundestrainer|82 Millionen
+Sammelbilder|Doppelt
+Dopingprobe|Becher
+Handspiel|Absicht
+Ersatzbank|Decke
+Fallrückzieher|Kopfüber
+Umkleidekabine|Ansprache
+Blutgrätsche|Rasen
+
+# sommer | Sommer & Urlaub | unterwegs
+Sonnenbrand|Rot
+Sonnencreme|Einreiben
+Liegestuhl|Reservieren
+Luftmatratze|Treiben
+Sandburg|Bauen
+Arschbombe|Platschen
+All-inclusive|Bändchen
+Freibad|Pommes
+Grill|Kohle
+Flugzeug|Beinfreiheit
+Jetlag|Müde
+Tretboot|Beine
+Bikinistreifen|Weiß
+Eisdiele|Kugel
+Strandkorb|Nordsee
+Postkarte|Briefmarke
+Flipflops|Schlappen
+Sangria-Eimer|Strohhalme
+Reiseleiter|Schirm
+Schnorchel|Rohr
+Animateur|Gute Laune
+Wasserrutsche|Stau
+Sonnenschirm|Wegfliegen
+Muschel|Rauschen
+Beachvolleyball|Sand
+Urlaubsflirt|Adresse
+Poolbar|Nass
+Mückenstich|Kreuz
+Hitzewelle|Nackt
+Handtuch auf der Liege|Sechs Uhr
+Zuckerwatte|Klebrig
+Bananenboot|Festhalten
+
+# fahrzeuge | Fahrzeuge | unterwegs
+E-Scooter|Gehweg
+Müllwagen|Gestank
+Wohnmobil|Freiheit
+Panzer|Kette
+Traktor|Langsam
+Kinderwagen|Schieben
+U-Boot|Tauchen
+Einkaufswagen|Schief
+Polizeiauto|Blaulicht
+Rollator|Bremse
+Gondel|Singen
+Heißluftballon|Korb
+Schlitten|Bergab
+Autoscooter|Zusammenstoß
+Bagger|Schaufel
+Porsche|Krise
+Helikopter|Eltern
+Leichenwagen|Letzte Fahrt
+Motorrad|Leder
+Fahrrad|Klauen
+Straßenbahn|Schiene
+Krankenwagen|Liegend
+Stretchlimousine|Lang
+Zug|Verspätung
+Segway|Touristen
+Kreuzfahrtschiff|Schornstein
+Vespa|Italien
+Feuerwehrauto|Leiter
+Tandem|Zu zweit
+Segelboot|Wind
+Kutsche|Pferd
+Dreirad|Drei
+Privatjet|Klimawandel
+Zeppelin|Gas
+Bobbycar|Plastik
+SUV|Bordstein
+Rakete|Countdown
+Skateboard|Rollen
+Seilbahn|Schaukeln
+
+# laender | Länder & Städte | unterwegs
+Paris|Turm
+Mallorca|17. Bundesland
+Amsterdam|Fenster
+Italien|Hände
+Schweiz|Konto
+Österreich|Schmäh
+England|Tee
+Australien|Giftig
+Japan|Verbeugung
+Berlin|Flughafen
+Köln|Dom
+München|Miete
+Hamburg|Reeperbahn
+Bielefeld|Gibt's nicht
+New York|Taxi
+Ägypten|Mumie
+Brasilien|Karneval
+Schweden|Regal
+Russland|Bär
+Spanien|Siesta
+Niederlande|Wohnwagen
+Griechenland|Insel
+Thailand|Massage
+Dubai|Gold
+Rom|Alle Wege
+Island|Vulkan
+Nordpol|Bart
+Texas|Hut
+Indien|Kuh
+China|Mauer
+Ibiza|Video
+Sylt|Champagner
+Transsilvanien|Zähne
+Finnland|Aufguss
+Mexiko|Totenkopf
+Saarland|Jeder kennt jeden
+Kuba|Zigarre
+
+# reisen | Reisen & Hotels | unterwegs
+Zimmerservice|Klopfen
+Minibar|Teuer
+Reisepass|Foto
+Bitte nicht stören|Türklinke
+Handgepäck|Quetschen
+Zollkontrolle|Schwitzen
+Stewardess|Tomatensaft
+Fensterplatz|Aufstehen
+Hotelbett|Mitte
+Reiserücktritt|Kleingedrucktes
+Kofferband|Rundherum
+Sicherheitskontrolle|Gürtel
+Jugendherberge|Stockbett
+Rucksack|Rücken
+Sprachführer|Zeigen
+Visum|Stempel
+Reiseübelkeit|Tüte
+Turbulenzen|Anschnallen
+Hotelbademantel|Mitnehmen
+Frühstücksbuffet|Brötchen schmieren
+Notausgang|Beinfreiheit
+Schlafwagen|Rattern
+Trinkgeld|Münzen
+Wellnesshotel|Bademantel
+Airbnb|Schlüsselkasten
+Stadtrundfahrt|Oben offen
+Schiffskabine|Innen
+Reiseapotheke|Durchfall
+Reisegruppe|Fähnchen
+Duty-Free|Parfüm
+Seekrankheit|Reling
+Stundenhotel|Kurz
+
+# strasse | Straße & Bahn | unterwegs
+Blitzer|Foto
+Stau|Rettungsgasse
+Führerschein|Lappen
+Zebrastreifen|Streifen
+Parkkralle|Gelb
+Ampel|Grün
+Kreisverkehr|Runde
+Autobahn|Linke Spur
+Drängler|Lichthupe
+Schaffner|Zange
+Speisewagen|Kaputt
+Schienenersatzverkehr|Bus
+U-Bahn|Untergrund
+Radweg|Klingel
+Falschparker|Zettel
+Pannendienst|Gelber Engel
+Verkehrskontrolle|Fenster runter
+TÜV|Plakette
+Duftbaum|Spiegel
+Geisterfahrer|Hunderte
+Navi|Bitte wenden
+Sitzheizung|Warm
+Fahrschule|Abwürgen
+Kreuzung|Rechts vor links
+Tunnel|Licht
+Zugtoilette|Defekt
+Tempolimit|Streit
+Punkte in Flensburg|Sammeln
+Bushaltestelle|Regen
+Rückspiegel|Hinten
+Ruheabteil|Telefonieren
+Bahncard|Rabatt
+
+# restaurant | Restaurant & Imbiss | unterwegs
+Speisekarte|Laminiert
+Reservierung|Schildchen
+Rechnung|Getrennt
+Serviette|Schoß
+Stäbchen|Fallen lassen
+All you can eat|Schmerzgrenze
+Drive-in|Fenster
+Kindermenü|Spielzeug
+Salatbar|Schaufel
+Sommelier|Schwenken
+Hummer|Scheren
+Imbissbude|Stehtisch
+Zahnstocher|Danach
+Weinbergschnecken|Zange
+Running Sushi|Vorbei
+Tagesgericht|Tafel
+Hotdog|Rutschen
+Biergarten|Kastanie
+Spareribs|Finger
+Knoblauchsoße|Mit alles
+Eisbecher|Schirmchen
+Michelin-Stern|Kleine Portion
+Lieferdienst|Kalt
+Buffet|Teller
+Fritteuse|Fett
+Haar in der Suppe|Zurückgeben
+Bratwurst|Drehen
+Gruß aus der Küche|Winzig
+Stammplatz|Ecke
+Doggybag|Reste
+
+# aengste | Ängste | kopfkino
+Zahnarzt|Bohren
+Spinne|Badewanne
+Höhenangst|Knie
+Clown|Schminke
+Dunkelheit|Schalter
+Prüfung|Leeres Blatt
+Schwiegereltern|Besuch
+Fahrstuhl steckt fest|Eng
+Verlassen werden|Allein
+Rede halten|Stimme
+Haarausfall|Bürste
+Akku leer|Rot
+Kontostand|Monatsende
+Älter werden|Kerzen
+Nackt im Traum|Schule
+Lebendig begraben|Klopfen
+Klingeln an der Tür|Verstecken
+Frauenarzt|Beine
+Schlangen|Zischen
+Spritze|Piks
+Flugangst|Turbulenzen
+Alleinsein|Stille
+Gewitter|Zählen
+Tiefes Wasser|Unten
+Ratten|Schwanz
+Ungewollt schwanger|Streifen
+Nachts im Keller|Glühbirne
+Einbrecher|Geräusch
+Blackout|Bühne
+Vater werden|Neun Monate
+Falscher Chat|Gesendet
+Elternabend|Kleine Stühle
+Beim Lügen erwischt|Rot
+Montag|Wecker
+Vergessen werden|Name
+Freitag der 13.|Kalender
+Keime|Türklinke
+Heiraten|Für immer
+
+# mythen | Mythen & Fabelwesen | kopfkino
+Meerjungfrau|Unten rum
+Einhorn|Regenbogen
+Yeti|Fußabdruck
+Zahnfee|Münze
+Teufel|Vertrag
+Engel|Flügel
+Bermudadreieck|Verschwinden
+Ufo|Lichter
+Drache|Mundgeruch
+Medusa|Haare
+Zeus|Seitensprünge
+Atlantis|Untergang
+Nessie|See
+Kobold|Gold
+Sirene|Lied
+Poltergeist|Möbel
+Illuminati|Auge
+Klapperstorch|Lieferung
+Zentaur|Halb und halb
+Hexenhaus|Lebkuchen
+Phönix|Asche
+Dschinn|Drei Wünsche
+Troll|Brücke
+Vampirjäger|Pflock
+Fluch|Puppe
+Heiliger Gral|Becher
+Riese|Klein
+Schutzengel|Überstunden
+Hades|Unten
+Elfe|Ohren
+Zyklop|Einäugig
+Minotaurus|Labyrinth
+Marsmännchen|Grün
+Kristallkugel|Sehen
+Jungbrunnen|Falten
+Werwolf|Vollmond
+Wahrsagerin|Hand
+Paradies|Apfel
+
+# geschichte | Geschichte & Welt | kopfkino
+Titanic|Kapelle
+Mondlandung|Studio
+Berliner Mauer|Hammer
+Steinzeit|Keule
+Pest|Schnabel
+Ritter|Rüstung
+Pyramide|Ecken
+Trojanisches Pferd|Überraschung
+Eiffelturm|Heiratsantrag
+Wikinger|Helm
+Hexenverbrennung|Warm
+Napoleon|Größe
+Olympiade|Ringe
+Gladiator|Daumen
+Schiefer Turm von Pisa|Foto
+Freiheitsstatue|Fackel
+Venedig|Nasse Füße
+Wilder Westen|Zwölf Uhr
+Kolumbus|Falsch abgebogen
+Julius Cäsar|Rücken
+Dinosaurier|Komet
+Kalter Krieg|Knopf
+Französische Revolution|Kuchen
+Buchdruck|Blei
+Kreuzzug|Weit
+Dschingis Khan|Nachfahren
+Höhlenmalerei|Wand
+Pompeji|Asche
+Rosinenbomber|Berlin
+Woodstock|Schlamm
+Mona Lisa|Lächeln
+Stonehenge|Steine
+Alchemist|Gold
+Mittelalter|Gestank
+Ritterturnier|Lanze
+Pranger|Marktplatz
+Kolosseum|Löwen
+Hofnarr|Glöckchen
+
+# gefuehle | Gefühle & Zustände | kopfkino
+Schadenfreude|Grinsen
+Heimweh|Bett
+Lampenfieber|Bühne
+Langeweile|Decke
+Müdigkeit|Augen
+Muskelkater|Treppe
+Hunger|Laune
+Geilheit|Unruhe
+Fernweh|Karte
+Neid|Nachbar
+Reue|Morgen danach
+Schluckauf|Erschrecken
+Wut|Teller
+Verliebtheit|Appetitlos
+Peinlichkeit|Boden
+Trauer|Taschentuch
+Größenwahn|Spiegel
+Midlife-Crisis|Cabrio
+Paranoia|Umdrehen
+Déjà-vu|Nochmal
+Schwindel|Karussell
+Rachegelüste|Kalt
+Scham|Hände
+Nervosität|Nägel
+Panik|Papiertüte
+Glück|Vier Blätter
+Winterblues|Vitamin D
+Einsamkeit|Katzen
+Sehnsucht|Fenster
+Schlaflosigkeit|Schafe
+Lachanfall|Beerdigung
+Pubertät|Türen
+
+# wissen | Weltall & Wissenschaft | kopfkino
+Mond|Käse
+Schwarzes Loch|Sog
+Mars|Einzug
+Teleskop|Rohr
+Mikroskop|Winzig
+Atombombe|Pilz
+Klonen|Schaf
+Labor|Kittel
+Schwerkraft|Apfel
+Raumstation|Schweben
+Außerirdische|Entführung
+Sonnenfinsternis|Brille
+Urknall|Anfang
+Evolution|Affe
+DNA|Spucke
+Magnet|Anziehung
+Roboter|Arbeitsplatz
+Künstliche Intelligenz|Weltherrschaft
+Dynamit|Lunte
+Vulkan|Ausbruch
+Erdbeben|Wackeln
+Thermometer|Hintern
+Periodensystem|Tabelle
+Zeitmaschine|Hebel
+Saturn|Ringe
+Satellit|Kreisen
+Quecksilber|Giftig
+Impfung|Oberarm
+Laborratte|Irrgarten
+Röntgen|Durchblick
+Flache Erde|Rand
+Komet|Schweif
+
+# geburtstag | Geburtstag | feste
+Torte|Anschneiden
+Kerze|Pusten
+Luftballon|Platzen
+Geschenkpapier|Rolle
+Überraschungsparty|Dunkel
+Gutschein|Umschlag
+Geburtstagslied|Mitsingen
+Falten|Glatt
+Einladung|Termin
+Sekt|Kribbeln
+Geburtstagskarte|Geldschein
+Partyhut|Gummiband
+Altersflecken|Punkte
+Geschenk|Schütteln
+Runder Geburtstag|Null
+Kaffee und Kuchen|Verwandte
+Girlande|Aufhängen
+Kindergeburtstag|Zucker
+Wunschliste|Socken
+Volljährigkeit|Ausweis
+Helium|Stimme
+Ständchen|Peinlich
+Reinfeiern|Mitternacht
+Altersheim|Bingo
+Stripper aus der Torte|Überraschung
+Seniorenrabatt|Kasse
+Geburtsurkunde|Stempel
+Sternzeichen|Datum
+Topflappen|Selbst gemacht
+
+# valentin | Valentinstag | feste
+Rose|Strauß
+Liebesbrief|Anonym
+Pralinen|Schachtel
+Amor|Pfeil
+Candle-Light-Dinner|Kerzen
+Heiratsantrag|Knie
+Schaumbad|Schaum
+Parfüm|Duft
+Herz|Organ
+Kuss|Lippen
+Blumenladen|Schlange
+Teddybär|Herzchen
+Rote Unterwäsche|Signal
+Champagner|Eiskübel
+Erdbeeren|Schokolade
+Rosenverkäufer|Restaurant
+Schmuck|Schachtel
+Pärchenfoto|Partnerlook
+Singlebörse|Suche
+Austern|Schlürfen
+Wochenende in Paris|Klischee
+Handkuss|Alt
+Herzluftballon|Schweben
+Liebesgedicht|Reimen
+Hotelzimmer|Spiegel
+Tankstellenrose|Plastikfolie
+Duftkerze|Vanille
+Trennung|Falscher Tag
+Poesiealbum|Verse
+
+# karneval | Karneval | feste
+Konfetti|Fegen
+Perücke|Kopf
+Clown|Witzig
+Kamelle|Von oben
+Rosenmontag|Straße
+Pappnase|Gesicht
+Prinz|Orden
+Büttenrede|Reim
+Pirat|Schiff
+Krawatte abschneiden|Schere
+Kölsch|Klein
+Narrenkappe|Glocke
+Umzugswagen|Oben
+Funkenmariechen|Beine
+Bützchen|Wange
+Alaaf|Rufen
+Aschermittwoch|Vorbei
+Cowboy|Pistole
+Krapfen|Füllung
+Weiberfastnacht|Donnerstag
+Matrosenkostüm|Streifen
+Polonaise|Schultern
+Guggenmusik|Schief
+Schminke|Abwaschen
+Prinzenpaar|Winken
+Elferrat|Reihe
+Teufelskostüm|Hörner
+Wildpinkler|Hauswand
+Tusch|Pointe
+Bananenkostüm|Gelb
+
+# ostern | Ostern | feste
+Osterhase|Lieferant
+Eierlikör|Gelb
+Osternest|Gras
+Schokohase|Folie
+Osterfeuer|Holz
+Eierfärben|Farbe
+Osterlamm|Fleisch
+Karfreitag|Ruhe
+Möhre|Knackig
+Eierlauf|Balance
+Hefezopf|Flechten
+Küken|Flauschig
+Gekochtes Ei|Klopfen
+Ostergottesdienst|Voll
+Auferstehung|Stein
+Narzissen|Gelb
+Hasenohren|Kostüm
+Fastenzeit|Verzicht
+Eiersuche|Garten
+Lammkeule|Rosmarin
+Überraschungsei|Zusammenbauen
+Rammler|Tempo
+Osterspaziergang|Pflicht
+Tanzverbot|Karfreitag
+Schokoladenüberdosis|Bauch
+Letztes Abendmahl|Zwölf
+Ostergras|Überall
+Kaninchenstall|Heu
+Osterfeuerwehr|Wasser
+Faules Ei|Gestank
+
+# oktoberfest | Oktoberfest | feste
+Dirndl|Schleife
+Lederhose|Leder
+Maßkrug|Schwer
+Brezel|Salz
+Lebkuchenherz|Hals
+Achterbahn|Magen
+Blasmusik|Laut
+Bierzelt|Bänke
+Weißwurst|Pelle
+Riesenrad|Ausblick
+Hendl|Knochen
+Karussell|Kreis
+Trachtenstrümpfe|Wade
+Trachtenhut|Pinsel
+Schießbude|Rose
+Tischreservierung|Beziehungen
+Gebrannte Mandeln|Tüte
+Hau den Lukas|Angeben
+Kotzhügel|Wiese
+Wiesn-Bedienung|Zehn Krüge
+Ein Prosit|Aufstehen
+Schuhplattler|Klatschen
+Dekolleté|Ausblick
+Fassanstich|Bürgermeister
+Schnupftabak|Nase
+Bierbauch|Lederhose
+Obatzda|Käse
+Jodeln|Berg
+Bierleiche|Gras
+Weißbier|Zitrone
+
+# halloween | Halloween | feste
+Kürbis|Aushöhlen
+Vampir|Zähne
+Hexe|Besen
+Mumie|Wickeln
+Friedhof|Steine
+Fledermaus|Nacht
+Skelett|Dünn
+Geisterbahn|Tunnel
+Kettensäge|Motor
+Werwolf|Mond
+Spinnennetz|Ecke
+Süßes oder Saures|Tür
+Horrorclown|Ballon
+Gruselfilm|Kissen
+Hexenkessel|Blubbern
+Grabstein|Deko
+Zombie|Schlurfen
+Gespenst|Laken
+Vogelscheuche|Feld
+Sarg|Deckel
+Kunstblut|Fleck
+Schwarze Katze|Links
+Axtmörder|Tür
+Kürbissuppe|Orange
+Spukhaus|Dielen
+Teufel|Dreizack
+Scream-Maske|Telefon
+Mörderpuppe|Messer
+Vollmond|Heulen
+Gummispinne|Bett
+
+# weihnachten | Weihnachten | feste
+Weihnachtsmann|Lieferung
+Glühwein|Heiß
+Weihnachtsbaum|Nadeln
+Adventskalender|Türchen
+Lebkuchen|Gewürz
+Schneemann|Draußen
+Lametta|Glänzend
+Rentier|Geweih
+Mistelzweig|Drunter
+Wichteln|Tauschen
+Krippe|Stroh
+Gänsebraten|Ofen
+Christkind|Fenster
+Weihnachtsmarkt|Gedränge
+Elf|Werkstatt
+Schrottwichteln|Loswerden
+Kartoffelsalat|Heiligabend
+Plätzchen|Ausstechen
+Kirchgang|Einmal im Jahr
+Rute|Hintern
+Geschenkband|Schleife
+Christstollen|Rosinen
+Last-Minute-Geschenk|Tankstelle
+Räuchermännchen|Mund
+Rudolf|Nase
+Zimtstern|Zacken
+Familienstreit|Tradition
+Nussknacker|Kiefer
+Schlitten|Dach
+Betriebsweihnachtsfeier|Kollegen
+Hässlicher Pulli|Blinken
+Nikolaus|Stiefel
+
+# silvester | Silvester | feste
+Feuerwerk|Himmel
+Böller|Knall
+Raclette|Tisch
+Countdown|Zahlen
+Vorsatz|Brechen
+Sektkorken|Auge
+Dinner for One|Stolpern
+Glückskeks|Zukunft
+Mitternachtskuss|Pünktlich
+Bleigießen|Deuten
+Wunderkerze|Funken
+Bowle|Obst
+Luftschlangen|Pusten
+Glücksschwein|Marzipan
+Neujahrsansprache|Kanzler
+Volles Fitnessstudio|Januar
+Rakete|Flasche
+Berliner mit Senf|Reinfall
+Notaufnahme|Finger
+Käsefondue|Faden
+Katerfrühstück|Neujahr
+Schornsteinfeger|Anfassen
+Tischfeuerwerk|Decke
+Kleeblatt|Vier
+Guter Rutsch|Glatt
+Brandenburger Tor|Bühne
+Neujahrsschwimmen|Eis
+Wiener Walzer|Drei
+Konfettikanone|Drehen
+Mitternachtssuppe|Löffel
+
+# hochzeit | Hochzeit & JGA | feste
+Brautkleid|Weiß
+Ehering|Verbindung
+Schwiegermutter|Kritik
+Brautstrauß|Werfen
+Trauzeuge|Aussage
+Stripper|Oberkörper
+Hochzeitsnacht|Erwartung
+Scheidung|Anwalt
+Hochzeitstorte|Stockwerke
+Bauchladen|Verkaufen
+Schleier|Gesicht
+Junggesellenabschied|T-Shirts
+Las Vegas|Elvis
+Hochzeitstanz|Üben
+Strumpfband|Zähne
+Standesbeamter|Vorlesen
+Blumenmädchen|Streuen
+Ehevertrag|Sicher ist sicher
+Flitterwochen|Strand
+Jawort|Zwei Buchstaben
+Reis|Werfen
+Hochzeits-DJ|Schlager
+Sitzordnung|Diplomatie
+Polterabend|Scherben
+Bräutigam|Kalte Füße
+Weddingplanner|Klemmbrett
+Freudentränen|Mutter
+Goldene Hochzeit|50
+Heiratsschwindler|Konto
+Dosen am Auto|Scheppern
+Brautentführung|Kneipe
