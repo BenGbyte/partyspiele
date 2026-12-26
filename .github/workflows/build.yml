@@ -1,0 +1,79 @@
+# Prüft jede Änderung, baut die Android-App und stellt sie bei einem Stand auf „main“ unter „Releases“ bereit.
+# Braucht das Secret PARTYSPIELE_KEYSTORE (eine Zeile „Passwort:Schlüssel“). Ohne Schlüssel wird nur getestet, nie veröffentlicht.
+name: App bauen
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: write
+concurrency:
+  group: app-${{ github.ref }}
+env:
+  # Öffentlicher Fingerabdruck des App-Schlüssels: Nur damit signierte APKs können die installierte App aktualisieren
+  ZERT: 230580b59033c8159443dbeaddfffc355df3f4f4c8d9c106fd2ee634354bda53
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ist index.html aus den Quellen gebaut?
+        run: |
+          python3 quellen/build.py
+          git diff --exit-code --stat -- index.html sw.js || { echo "::error::index.html oder sw.js passt nicht zu quellen/. Bitte python3 quellen/build.py ausführen."; exit 1; }
+      - name: Ist der Schlüssel da?
+        id: key
+        env:
+          K: ${{ secrets.PARTYSPIELE_KEYSTORE }}
+        run: |
+          if [ -n "$K" ]; then echo "da=1" >> "$GITHUB_OUTPUT"
+          elif [ "$GITHUB_REF" = refs/heads/main ]; then echo "::error::Das Secret PARTYSPIELE_KEYSTORE fehlt. Es wird keine App veröffentlicht."; exit 1
+          else echo "da=0" >> "$GITHUB_OUTPUT"; echo "::warning::Das Secret PARTYSPIELE_KEYSTORE fehlt noch. Hier entsteht nur eine Test-APK."; fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ hashFiles('package.json', 'build-android.sh') }}
+          restore-keys: gradle-
+      - name: APK bauen
+        env:
+          PARTYSPIELE_KEYSTORE: ${{ secrets.PARTYSPIELE_KEYSTORE }}
+        run: |
+          # Der Paket-Server lehnt manchmal kurz ab („429 Too Many Requests“): dann nach einer Pause noch einmal
+          for i in 1 2 3; do
+            if ./build-android.sh; then exit 0; fi
+            [ "$i" = 3 ] || { echo "::warning::Versuch $i hat nicht geklappt, neuer Versuch in $((i * 60)) Sekunden"; sleep $((i * 60)); }
+          done
+          exit 1
+      - name: Inhalt und Signatur prüfen
+        env:
+          DA: ${{ steps.key.outputs.da }}
+        run: |
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)
+          "${BT}aapt2" dump badging out/Partyspiele.apk > info.txt
+          grep -E "^package|^application-label:|dkVersion" info.txt
+          grep -q "package: name='de.partyspiele.app'" info.txt
+          unzip -p out/Partyspiele.apk assets/public/index.html | cmp - index.html
+          [ "$DA" = 1 ] || exit 0
+          "${BT}apksigner" verify --print-certs out/Partyspiele.apk | grep -i 'certificate SHA-256' | grep -qi "$ZERT" || { echo "::error::Die APK ist nicht mit dem App-Schlüssel signiert. Stimmt das Secret PARTYSPIELE_KEYSTORE? Es wird nichts veröffentlicht."; exit 1; }
+          echo "Richtig signiert"
+      - name: Als Download bereitstellen (Releases)
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N="Neueste Version von Partyspiele für Android. Datei Partyspiele.apk herunterladen und installieren."
+          # Vorhandenen Download nur austauschen: so gibt es ihn auch dann noch, wenn hier etwas schiefgeht
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest out/Partyspiele.apk --clobber
+            gh release edit latest --title "Partyspiele (aktuell)" --notes "$N" --latest
+          else gh release create latest out/Partyspiele.apk --title "Partyspiele (aktuell)" --notes "$N" --latest; fi
