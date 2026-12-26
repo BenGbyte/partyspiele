@@ -1,0 +1,67 @@
+# Vorgaben des Auftraggebers
+
+Gesammelt aus allen Rückmeldungen bis 26.12.2026. Wo sich Aussagen widersprechen, gilt die spätere.
+
+## Fragen
+
+**Ziel:** Die Antworten sollen in der Runde Lachen und Diskussionen auslösen.
+
+- Für Erwachsene, frech und ohne Hemmungen. Keine braven oder peinlichen Kinderfragen, keine Altersabfrage.
+- Beim ersten Lesen sofort verständlich. Witz oder Schock müssen schon in der Frage erkennbar sein.
+- Jedem fällt sofort eine **eigene, ehrliche, kurze** Antwort ein: ein Wort, wenige Wörter, eine Zahl oder ein Name. Niemand soll lügen müssen.
+- Viel Freiheit bei der Antwort. Keine Entweder-oder-Fragen.
+- Der Witz darf nicht nur in der Frage stecken, sodass keiner weiß, was er antworten soll.
+- Keine Fragen der Art „Was sagst/denkst du, wenn …“.
+- Jede Frage passt erkennbar zu ihrer Kategorie.
+- **Schwarzer Humor:** so krass, dass man beim Lesen direkt stutzt. Es geht um Tod, Mord und Böses. Sex- oder Körperfragen ohne diesen Bezug gehören nicht hinein.
+- **Spicy:** konkret, ohne Hemmungen, mit vielen Anspielungen. Zu offene, harmlose Fragen hat er bemängelt.
+- Natürliches Deutsch mit deutschem Humor, nichts, was übersetzt klingt.
+
+Bewährte Anfänge: „Für wie viel Euro würdest du …“, „Wen hier …“, „Wie viele … hast du“, „Wer in dieser Gruppe …“.
+
+### Fragenpaare
+
+Die Gruppe bekommt eine Frage, der Imposter die andere. Welche Seite an wen geht, ist Zufall. Der Imposter soll **auffällig und zugleich unauffällig** sein: Seine Antwort wirkt etwas daneben, mit der richtigen Ausrede kommt er aber durch.
+
+- Gleiche Antwortart auf beiden Seiten: beide ein Getränk, beide ein Ort, beide eine Zahl in ähnlicher Größe. Sonst fliegt der Imposter sofort auf.
+- Nicht zu ähnlich: Führen beide Fragen zu denselben Antworten, fällt der Imposter nie auf.
+- Jede Seite ist ohne die andere verständlich, denn jeder sieht nur eine. Kein „es“, „davon“ oder „ihm“ mit Bezug auf die andere Seite.
+
+### Beispiele
+
+| Frage | Urteil |
+|---|---|
+| „Welche Soße passt am besten zu Schwiegermutter?“ | schlecht: „Was soll man da denn antworten?“ |
+| „Was ist beim Sex wichtiger: Arme oder Beine?“ in Schwarzer Humor | schlecht: kaum Antwortfreiheit, falsche Kategorie, Witz nicht erkennbar |
+| „Welches Organ ist bei dir am kaputtesten?“ in Schwarzer Humor | schlecht: aus denselben Gründen |
+| „Wie viele Minuten würdest du um deinen Chef trauern?“ mit „Wie viele Minuten würde dein Chef um dich trauern?“ | so gedacht: klarer Witz, eigene Zahl, vergleichbare Antworten (Auswahl von Claude) |
+
+## Wörter und Hinweise (Imposter)
+
+- Derselbe Humor wie bei den Fragen: frech, zweideutig, schwarz, viele Anspielungen.
+- Das Wort kennt jeder und es fällt einem viel dazu ein.
+- Der Hinweis hilft beim Bluffen, verrät das Wort aber nicht und enthält es nicht. Ein bis vier Wörter, höchstens etwa 30 Zeichen.
+
+## Umfang
+
+- Viele Überthemen, auch für Jugendliche und Boomer, mit großem Vorrat, damit sich selten etwas wiederholt.
+- **Neu, noch nicht umgesetzt:** jede Kategorie bekommt gleich viele Fragenpaare und gleich viele Wörter, siehe `offen.md`.
+
+## Selbst gesetzte Grenzen
+
+Von Claude festgelegt: keine Pointen über den Holocaust, sexuelle Inhalte mit Minderjährigen oder Homosexualität als Witz. Bei echten Personen nichts Ehrenrühriges erfinden.
+
+## Bedienung und Aussehen
+
+- Vorbild waren Bildschirmfotos einer bestehenden App. Aufbau eng daran, aber neutral statt weihnachtlich. Die Überschrift heißt nur „Partyspiele“.
+- Schlicht, einheitlich, flüssige Animationen beim Tippen und Halten, keine harten Schnitte, nichts abgeschnitten.
+- Alle Kategorien sind frei. Alle Kacheln sind gleich groß. Auswahl: 1 bis 5 Kategorien über fünf Plätze.
+- Eigene Decks legt man über das Plus in der Kategorienauswahl an. Import und Export sitzen im eigenen Deck.
+- Das Fragezeichen erklärt nur das gewählte Spiel. Beide Erklärungen zusammen gibt es nur in den Einstellungen.
+- Die Reihenfolge bestimmt die Gruppe. Überspringen fragt immer nach. Nach der letzten Antwort öffnet sich die Auswertung von selbst.
+- **Fragenspiel:** Antwortzeit ist einstellbar und normalerweise aus.
+- **Imposter:** keine Diskussionszeit, dafür Antwortzeit pro Wort bis 2 Minuten. Tippen aufs Display = der Nächste. Feste Rundenzahl oder beliebig viele, danach Voting.
+- **Voting in beiden Spielen:** Handy herumgeben, oben steht, wer wählt. Jeder wählt 2 Personen. Vorher keine Angabe, wie viele Imposter es gibt. Abschaltbar, gibt Punkte.
+- Updates: Knopf und automatisch.
+- App-Icon: Figur mit Kapuze (`symbole/app-icon.jpg`), fürs iPhone bewusst mit mehr Rand.
+- Für das iPhone gibt es nur die Web-App, keine eigene iPhone-App.
