@@ -75,7 +75,7 @@ Bei Änderungen am Aussehen zusätzlich selbst Bilder ansehen: 359×802, 390×84
 
 Zu beachten auf Geräten:
 - Sichere Ränder (`env(safe-area-inset-…)`) bei festen Leisten einrechnen. Statt `100vh` zählt der sichtbare Bereich.
-- Android meldet die Höhe der Tastatur über `window.__kb(px)`, im Web dient `visualViewport`.
+- Android meldet die Höhe der Tastatur über `window.__kb(px)`, im Web dient `visualViewport`. iOS lässt die Seite gleich groß und schiebt sie nur hoch, deshalb bei `resize` und `scroll` messen, und zwar am `body` statt an `innerHeight`. `tests/spiel.js` stellt das nach.
 - Die Zurück-Geste schließt erst das Fenster, dann geht sie zurück, auf der Startseite minimiert sie.
 
 ## Einrichtung auf GitHub

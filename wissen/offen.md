@@ -19,4 +19,5 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 
 ## 3. Noch ungetestet
 
+- 1.4.1: Eingabefelder über der iPhone-Tastatur. Nur mit nachgestellter Tastatur geprüft, Bestätigung vom echten iPhone steht aus.
 - Der Auftraggeber hat bestätigt, dass 1.3 auf seinem Handy klappt. Die neuen Funktionen einzeln, das iPhone und das Update mit einer neuen Android-Datei (`NATV` höher) sind auf echten Geräten noch nicht geprüft.

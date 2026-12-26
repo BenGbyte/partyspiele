@@ -400,7 +400,6 @@ function dragBar(b,ev){const i=+b.dataset.bar,box=$('.t',b);b.setPointerCapture(
  b.addEventListener('pointermove',mv);const up=()=>{b.removeEventListener('pointermove',mv);save()};b.addEventListener('pointerup',up,{once:true});b.addEventListener('pointercancel',up,{once:true})}
 document.addEventListener('input',e=>{const t=e.target;if(t.dataset.name){const p=S.players.find(x=>x.id==t.dataset.name);if(p){p.name=t.value.slice(0,18);save()}}else if(t.id=='ans'){U.ans=t.value;$('.ans').classList.toggle('ok',!!t.value.trim())}else if(t.id=='dname'){U.own.name=t.value;save()}});
 document.addEventListener('focusout',e=>{if(e.target.dataset&&e.target.dataset.name&&V=='setup')setTimeout(()=>{if(V=='setup'&&!document.activeElement.dataset.name)refresh()},260)});
-document.addEventListener('focusin',e=>{if(e.target.id=='add'||e.target.dataset.name)setTimeout(()=>e.target.scrollIntoView({block:'nearest',behavior:'smooth'}),320)});
 document.addEventListener('keydown',e=>{const t=e.target;
  if(e.key=='Escape')return back();
  if((e.key==' '||e.key=='Enter')&&t.dataset&&t.dataset.hold){e.preventDefault();if(!e.repeat)startHold(t,t.dataset.hold);return}
@@ -410,7 +409,14 @@ document.addEventListener('keydown',e=>{const t=e.target;
 document.addEventListener('keyup',endHold);
 /* Tastatur: Pocket-Prinzip, sichtbarer Bereich statt 100vh */
 const kb=px=>document.documentElement.style.setProperty('--kb',(px>60?px:0)+'px');window.__kb=kb;
-if(window.visualViewport){const f=()=>{kb(Math.round(innerHeight-visualViewport.height-visualViewport.offsetTop));if(visualViewport.scale==1)scrollTo(0,0)};visualViewport.addEventListener('resize',f)}
+/* iOS lässt die Seite gleich groß und schiebt sie nur hoch. Nach dem Zurückschieben kommt kein resize mehr, nur scroll: deshalb bei beidem
+   und nach dem Antippen neu messen. Gemessen wird am body, weil innerHeight in der iPhone-Web-App mit der Tastatur schrumpfen kann. */
+const feld=()=>{const t=document.activeElement;if(t&&t.tagName=='INPUT')t.scrollIntoView({block:'nearest',behavior:'smooth'})};
+if(window.visualViewport){const vv=visualViewport;let alt=0;
+ const f=()=>{if(vv.scale>1.01)return;scrollTo(0,0);const h=Math.round(document.body.getBoundingClientRect().bottom-vv.height-vv.offsetTop);kb(h);if(h!=alt){alt=h;if(h>60)requestAnimationFrame(feld)}};
+ vv.addEventListener('resize',f);vv.addEventListener('scroll',()=>{if(!APK())f()});
+ for(const n of ['focusin','focusout'])document.addEventListener(n,()=>{if(!APK())[120,400,800].forEach(t=>setTimeout(f,t))})}
+document.addEventListener('focusin',()=>setTimeout(feld,320));
 /* Wischen zwischen den Themen */
 let sw=null;document.addEventListener('touchstart',e=>{const t=e.touches[0];sw=V=='decks'&&!sheets.length&&!e.target.closest('.tabs')?[t.clientX,t.clientY]:null},{passive:true});
 document.addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],x=t.clientX-sw[0],y=t.clientY-sw[1];sw=null;if(Math.abs(x)<55||Math.abs(x)<Math.abs(y)*1.8)return;const l=secsOf().map(s=>s[0]),n=l[l.indexOf(U.tab[G])-Math.sign(x)];if(n){skipClick=true;setTimeout(()=>skipClick=false,60);A.tab(n)}});
