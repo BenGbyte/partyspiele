@@ -6,6 +6,7 @@ DATEI = {'F': Q / 'fragen.txt', 'W': Q / 'woerter.txt'}
 TRENNER = {'F': ' | ', 'W': '|'}
 BEREICHE = {'klassiker', 'party', 'liebe', 'ab18', 'jung', 'boomer', 'popkultur', 'unterwegs', 'kopfkino', 'feste'}
 WER = 'Wer in dieser Gruppe'
+JE = {'F': 30, 'W': 40}  # Einträge je Kategorie, Vorgabe: überall gleich viele
 teile = lambda z: [s.strip() for s in z.split('|')]
 
 
@@ -28,6 +29,8 @@ def pruefen():
         for k, (kopf, zeilen) in d.items():
             if len(kopf) != 3 or kopf[2] not in BEREICHE:
                 fehler.append(f'[{art}] {k}: Kopfzeile oder Bereich stimmt nicht')
+            if len(zeilen) != JE[art]:
+                fehler.append(f'[{art}] {k}: {len(zeilen)} statt {JE[art]} Einträge')
             for t in zeilen:
                 wo = f'[{art}] {k}: {" | ".join(t)}'
                 if len(t) != 2 or not all(t):
