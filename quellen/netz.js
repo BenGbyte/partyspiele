@@ -88,7 +88,7 @@ function vonHost(m){
   if(gleich){const me=alt.players[alt.cur];r.cur=me?r.players.findIndex(p=>p.id==me.id):0;r.aend=alt.aend;r.open=alt.open;r.bew=alt.bew}}
  if(m.st=='lobby'){N.want='';if(V=='lobby')return refresh();closeAll();return go('lobby','up')}
  if(m.st.startsWith('l:')){
-  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll();N.want='';U.ans='';U.pick=null;U.sel=[];go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());return}
+  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll();N.want='';U.ans='';U.pick=null;U.sel=[];go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());if(r.phase=='vote'&&!Object.keys(r.votes).length)titel('Tippe auf deinen Namen');return}
   if(V=='pass'){const p=N.want&&r.players.find(x=>x.id==N.want);
    if(p&&p.lock==N.me&&!fertig(p)){N.want='';r.cur=r.players.indexOf(p);return go('hold','up')}
    if(p&&(p.lock||fertig(p))){N.want='';toast(`${p.label} ist schon vergeben`)}return refresh()}
