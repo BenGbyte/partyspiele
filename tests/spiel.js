@@ -31,6 +31,18 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   assert.deepStrictEqual(await page.evaluate(() => [S.players.map(p => p.name).join(), S.scores.p0, S.own[0].name, S.turn, S.timer]), ['Ada,Ben,Cem,Dia', 3, 'Mein Deck', 90, 3]);
   ok('Alter Spielstand bleibt');
 
+  // Zufall und Chaos: nie mehr als die halbe Gruppe Imposter, im Chaos auch mal niemand
+  const anzahl = await page.evaluate(() => {
+    const alt = S.players, g = G, r = [];
+    for (G of ['q', 'w']) for (const m of ['zufall', 'chaos']) for (const n of [3, 4, 5, 8, 9]) {
+      const modus = C().mode; C().mode = m; S.players = Array.from({ length: n }, (_, i) => ({ id: 'x' + i, name: '', hat: 0 }));
+      const l = Array.from({ length: 2000 }, howMany); r.push([m, n, Math.min(...l), Math.max(...l)]); C().mode = modus;
+    }
+    S.players = alt; G = g; return r;
+  });
+  for (const [m, n, min, max] of anzahl) assert.deepStrictEqual([min, max], [m == 'chaos' ? 0 : 1, Math.floor(n / 2)], `${m} mit ${n} Spielern`);
+  ok('Höchstens die halbe Gruppe Imposter');
+
   for (const spiel of ['q', 'w']) {
     await tippe(A + `[data-act=game][data-arg=${spiel}]`);
     if (spiel == 'q') await page.evaluate(() => { S.q.read = true });

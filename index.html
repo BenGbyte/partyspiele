@@ -478,7 +478,7 @@ const togs=()=>{const c=C(),ch=c.mode=='chaos',off='Im Chaos-Modus aus';return G
  :tog('know',knows(),'mask','Imposter kennt die eigene Rolle',ch?off:'',ch)+tog('each',mates(),'users','Imposter kennen sich',ch?off:c.know?'':'Erfordert „Imposter kennt die eigene Rolle“',!knows())+tog('read',c.read,'eye','Erst alle lesen, dann antworten','Eine Runde nur zum Lesen, damit jeder überlegen kann')+tog('skip',c.skip,'useroff','Fragen über Mitspieler überspringen')};
 SH.rules=()=>{const c=C(),m=c.mode,ch=m=='chaos',w=weights(),p=pct();
  return top_('Imposter-Regeln','Fertig',`<button class="ib tap" data-act="info" aria-label="Erklärung">${ic('info')}</button>`)+`<div class="body"><div class="g2">${[['fest','Fest'],['zufall','Zufällig'],['chaos','Chaos'],['eigen','Benutzerdefiniert']].map(([k,t])=>`<button class="mode tap${m==k?' on':''}" data-act="mode" data-arg="${k}">${t}</button>`).join('')}</div>
-<div class="exp${U.info?' on':''}"><div><p>${{fest:'Jede Runde gibt es genau so viele Imposter, wie du einstellst.',zufall:'Mindestens einer, höchstens die halbe Gruppe. Wie viele, weiß keiner.',chaos:'Alles ist möglich, von niemandem bis zu allen.',eigen:'Du bestimmst, wie wahrscheinlich welche Anzahl ist. Tippe auf „Bearbeiten“ und zieh die Balken.'}[m]}</p></div></div>
+<div class="exp${U.info?' on':''}"><div><p>${{fest:'Jede Runde gibt es genau so viele Imposter, wie du einstellst.',zufall:'Mindestens einer, höchstens die halbe Gruppe. Wie viele, weiß keiner.',chaos:'Von niemandem bis zur halben Gruppe ist alles möglich.',eigen:'Du bestimmst, wie wahrscheinlich welche Anzahl ist. Tippe auf „Bearbeiten“ und zieh die Balken.'}[m]}</p></div></div>
 ${m=='fest'?`<div class="cnt" data-key="cnt"><span>Imposter${count()==best()?'<small>Empfohlen</small>':''}</span><button class="sq tap" data-act="num" data-arg="-1" ${count()<2?'disabled':''} aria-label="Weniger">${ic('minus')}</button><b>${count()}</b><button class="sq tap" data-act="num" data-arg="1" ${count()>=nP()-1?'disabled':''} aria-label="Mehr">${ic('plus')}</button></div>`:''}
 ${m=='eigen'?`<div class="cnt" data-key="bh"><span>Imposter</span><button class="sq tap" style="width:auto;padding:0 14px;display:flex;align-items:center;gap:8px;font-size:15px;color:var(--s)" data-act="bars">${U.editBars?'Übernehmen':'Bearbeiten'}${ic(U.editBars?'check':'next')}</button></div><div class="bars${U.editBars?' ed':''}" data-key="bars">${w.map((x,i)=>`<div class="bar" data-bar="${i}"><small>${w.length<8?Math.round(p[i]*100)+' %':w.length<12?Math.round(p[i]*100):''}</small><div class="t"><i style="height:${Math.round(x*100)}%"></i></div>${i}</div>`).join('')}</div>`:''}
 ${m=='zufall'||m=='eigen'?`<div data-key="sh" style="${m=='zufall'?'padding-top:12px':''}">${tog('show',c.show,'hash','Imposter-Anzahl anzeigen')}</div>`:''}<hr style="${ch?'':'margin-top:16px'}">${togs()}</div>`};
@@ -546,7 +546,8 @@ function pickItem(){const g=G,id=x=>g+hash(x[0]),skip=x=>S.ban[id(x)]||g=='q'&&C
  if(!ds.length)return null;let f=ds.map(([d,l])=>[d,l.filter(x=>!S.seen[id(x)])]).filter(x=>x[1].length);
  if(!f.length){ds.forEach(x=>x[1].forEach(y=>delete S.seen[id(y)]));f=ds.map(([d,l])=>[d,l.length>1&&R?l.filter(y=>y[0]!==R.crew&&y[0]!==R.imp):l]).filter(x=>x[1].length);if(!f.length)f=ds}
  const[d,l]=f[rnd(f.length)],x=l[rnd(l.length)];S.seen[id(x)]=1;return[d,x]}
-function howMany(){const n=nP(),m=C().mode;if(m=='fest')return count();if(m=='zufall')return 1+rnd(Math.max(1,Math.floor(n/2)));if(m=='chaos')return rnd(n+1);
+/* Zufall und Chaos: höchstens die halbe Gruppe, sonst wäre die Imposter-Frage die häufigere. Chaos kann auch niemanden treffen. */
+function howMany(){const n=nP(),m=C().mode;if(m=='fest')return count();if(m=='chaos'&&!rnd(n+1))return 0;if(m=='zufall'||m=='chaos')return 1+rnd(Math.max(1,Math.floor(n/2)));
  let r=Math.random();const p=pct();for(let i=0;i<p.length;i++){r-=p[i];if(r<0)return i}return p.findLastIndex?Math.max(0,p.findLastIndex(x=>x>0)):0}
 function deal(){const x=pickItem();if(!x)return false;let[a,b='']=x[1];const q=G=='q',who=q&&isWho(a)&&isWho(b);
  if(q&&Math.random()<.5)[a,b]=[b,a];
@@ -936,7 +937,7 @@ function qrSvg(t){const n=29,b=[...new TextEncoder().encode(t)],bits=[],put=(v,l
 /* ===== Gerät: Version, Updates, Installation, Android-App =====
    Kennungen: Schreibweise genau so lassen, App und GitHub lesen die Zahlen per Textsuche.
    APPV bei jeder Auslieferung + 1. NATV (= NAT in LiveUpdatePlugin.java) nur bei Änderungen am Android-Teil. */
-const APPV=18,NATV=1,VN='1.8.7',BETA=0;
+const APPV=19,NATV=1,VN='1.8.8',BETA=0;
 const SITE='https://bengbyte.github.io/partyspiele/',RAW='https://raw.githubusercontent.com/BenGbyte/partyspiele/main/',APKU='https://github.com/BenGbyte/partyspiele/releases/download/latest/Partyspiele.apk';
 const CAP=window.Capacitor,APK=()=>!!(CAP&&CAP.getPlatform&&CAP.getPlatform()=='android'),plug=n=>CAP&&CAP.Plugins&&CAP.Plugins[n];
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1;
