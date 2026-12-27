@@ -239,6 +239,9 @@ hr{border:0;height:1px;background:var(--line);margin:21px 0}
 .qrb{display:flex;align-items:center;gap:18px;margin-bottom:14px}.qr{width:150px;flex:none;background:#fff;border-radius:16px;overflow:hidden}.qr svg{display:block;width:100%}.qr path{fill:#000}.qrb small,.qrb span{display:block;color:var(--mut);font-size:14px}.qrb b{display:block;white-space:nowrap;font-size:34px;font-weight:800;letter-spacing:.06em;line-height:1.2}
 @media (max-width:345px){.joinc b{white-space:normal}.qrb{gap:14px}.qr{width:132px}.qrb b{font-size:28px}}
 #netz{position:fixed;left:50%;translate:-50% 0;top:calc(env(safe-area-inset-top) + 10px);z-index:60;background:var(--redbg);color:var(--redtx);border:1px solid var(--redline);border-radius:14px;padding:8px 14px;font-weight:600;font-size:14px;white-space:nowrap}
+.topr .bare,.clock+.bare{position:relative}.bare u{position:absolute;top:2px;right:0;min-width:18px;height:18px;border-radius:9px;background:var(--a);color:var(--on);font-size:12px;font-weight:800;line-height:18px;text-align:center;text-decoration:none;padding:0 4px}
+.hy{display:flex;align-items:center;gap:13px;background:var(--tile);border-radius:18px;padding:10px 14px;margin-bottom:8px}.hy>svg{color:var(--a);flex:none}.hy div{min-width:0}.hy b{display:block;overflow-wrap:anywhere}.hy small{color:var(--mut);font-size:14px}.hy.weg{opacity:.6}.hy.weg>svg{color:var(--red)}
+.wer .chip{height:44px;border-radius:22px;padding:0 16px 0 13px}.wer .on{background:var(--a);color:var(--on)}.wer .on svg{color:inherit}.wer .weg{color:var(--dim);background:none;text-decoration:line-through}.wer .weg svg{visibility:hidden;width:0;margin-right:-8px}
 </style>
 </head>
 <body>
@@ -618,7 +621,7 @@ const A={
   ask('Abgeschickt?','Tippe auf GitHub unten auf „Create“. Hat das geklappt, verschwinden diese Bewertungen hier aus der Liste.','Ja',()=>{S.rate=S.rate.filter(x=>!l.includes(x));save();refresh();toast(S.rate.length?`Danke! ${S.rate.length} sind noch offen`:'Danke! Alles abgeschickt')},true,'Noch nicht')},
  pick(a){U.pick=U.pick==a?null:a;buzz(6);refresh()},
  answer(){const p=R.players[R.cur];if(G=='q'){if(R.who){if(!U.pick)return;p.ans=U.pick}else{const v=($('#ans').value||'').trim();if(!v){shake($('.ans'));return}p.ans=v}}A.done()},
- done(){const p=R.players[R.cur];p[R.phase=='read'?'read':'done']=true;p.lock='';R.aend=0;U.ans='';U.pick=null;buzz(12);if(gast())sende(p.id,{t:'ans',ans:p.ans});if(gast()||!vorbei())go('pass','up')},
+ done(){const p=R.players[R.cur];p[R.phase=='read'?'read':'done']=true;p.lock='';spielt(p.id,'h');R.aend=0;U.ans='';U.pick=null;buzz(12);if(gast())sende(p.id,{t:'ans',ans:p.ans});if(gast()||!vorbei())go('pass','up')},
  timeup(){closeAll();R.players[R.cur].ans=R.who?U.pick||'':U.ans.trim();buzz([120,60,120]);toast('Zeit ist um');A.done()},
  turn(a){const p=R.players[+a];if(gast()){if(p.lock==N.me){R.cur=+a;return go('hold','up')}N.want=p.id;return melde('nimm',{id:p.id})}
   if(netz())for(const x of R.players)if(x.lock==N.me)x.lock='';p.lock=netz()?N.me:'';R.cur=+a;go('hold','up')},
@@ -629,7 +632,7 @@ const A={
  undo(){if(R.fin)R.fin=false;R.t=Math.max(0,R.t-1);R.go=!R.tsec;R.tend=0;refresh();A.hop()},
  toVote(){R.votes={};R.phase='vote';U.sel=[];R.tend=0;go('pass','up')},
  sel(a){U.sel=U.sel.includes(a)?U.sel.filter(x=>x!=a):[...U.sel,a].slice(-picks());buzz(8);refresh()},
- cast(){if(U.sel.length!=picks())return;const p=R.players[R.cur],sel=U.sel;R.votes[p.id]=sel;p.lock='';U.sel=[];buzz(12);if(gast())sende(p.id,{t:'cast',sel});if(gast()||!vorbei())go('pass','up')},
+ cast(){if(U.sel.length!=picks())return;const p=R.players[R.cur],sel=U.sel;R.votes[p.id]=sel;p.lock='';spielt(p.id,'h');U.sel=[];buzz(12);if(gast())sende(p.id,{t:'cast',sel});if(gast()||!vorbei())go('pass','up')},
  guess(){const v=$('#tipp').value.trim();if(!v)return shake($('.ans'));if(gast()){buzz(12);return melde('tipp',{v})}tippe(v)},
  noGuess(){go('reveal','burst');setTimeout(confetti,D(420))},judge(){urteil(!R.hit);buzz(8);refresh()},
  pause(){if(R.pause!=null){R.end=Date.now()+R.pause;R.pause=null}else R.pause=Math.max(0,R.end-Date.now());push();const c=$('.clock');c.style.opacity=R.pause!=null?.5:1;c.dataset.live=1}};
@@ -774,28 +777,34 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)endHold();e
    was sie antippen. PeerJS bringt die Handys über das Internet zusammen, danach reden sie direkt miteinander (WebRTC).
    N.role: '' aus, 'h' Host, 'g' Gast. N.st: 'verb' verbindet, 'da' verbunden, 'weg' unterbrochen. NV bei unverträglichen Änderungen erhöhen. */
 const NV=1,NKEY=KEY+'n',PRE='partyspiele-wlan-',ICE={iceServers:[{urls:'stun:stun.l.google.com:19302'}]};
-const N={role:'',st:'',code:'',me:'h',peer:null,conn:null,devs:new Map,pl:[],sc:{},stage:'',last:0,since:0,try:0,want:'',sent:new Map,raw:'',neu:false};
+const N={role:'',st:'',code:'',me:'h',peer:null,conn:null,devs:new Map,pl:[],sc:{},stage:'',last:0,since:0,try:0,want:'',sent:new Map,raw:'',neu:false,wer:{},pi:[]};
 const netz=()=>!!N.role,gast=()=>N.role=='g',punkte=()=>gast()?N.sc:S.scores;
 const nDevs=()=>[...N.devs.values()].filter(d=>d.c).length;
+/* Wer spielt an welchem Handy? N.wer: Spieler -> Gerät. Kommt vom Antippen in der Lobby und vom Antworten, bindet aber niemanden. */
+const typ=()=>IOS?(/iPhone/.test(navigator.userAgent)?'iPhone':'iPad'):ANDR?'Android-Handy':'Computer';
+const nHandys=()=>nDevs()+1,handyT=()=>nHandys()==1?'Nur dieses Handy':nHandys()+' Handys';
+const spielt=(id,dev)=>{if(netz()&&!gast())N.wer[id]=dev};
+function handys(){const z={},namen=id=>S.players.map((p,i)=>N.wer[p.id]==id?pname(p,i):'').filter(Boolean).join(', ');
+ return[{id:'h',t:'Dieses Handy',da:true,n:namen('h')},...[...N.devs].map(([id,d])=>{const t=d.typ||'Handy';z[t]=(z[t]||0)+1;return{id,t:z[t]>1?t+' '+z[t]:t,da:!!d.c,n:namen(id)}})]}
 const ziffern=()=>String(100000+rnd(900000));
 /* Gemeinsamer Stand: 'lobby', 'l:' + Phase (Namensliste), 'talk', 'voted', 'guess' oder 'reveal' */
 const lage=()=>!R||!inGame()&&V!='reveal'?'lobby':['talk','voted','guess','reveal'].includes(V)?V:'l:'+R.phase;
-const snap=()=>({t:'s',nv:NV,g:G,st:lage(),r:R&&{...R,cur:0,aend:0,open:false,lt:0,bew:false},sc:S.scores,pl:S.players.map(pname),now:Date.now()});
+const snap=()=>({t:'s',nv:NV,g:G,st:lage(),r:R&&{...R,cur:0,aend:0,open:false,lt:0,bew:false},sc:S.scores,pl:S.players.map(pname),pi:S.players.map(p=>p.id),wer:N.wer,now:Date.now()});
 let pt=0;const push=()=>{if(N.role=='h'&&!pt)pt=setTimeout(()=>{pt=0;const s=snap();for(const d of N.devs.values())raus_(d.c,s)},20)};
 const raus_=(c,m)=>{try{if(c&&c.open)c.send(m)}catch(e){}};
 const melde=(t,o={})=>raus_(N.conn,{t,rid:R&&R.rid,ph:R&&R.phase,...o});
 const sende=(id,o)=>{const m={rid:R.rid,ph:R.phase,id,...o,at:Date.now()};N.sent.set(id,m);raus_(N.conn,m)};
-const netUi=()=>{if(sheets.some(s=>s.n=='net')||V=='setup'||V=='join')refresh();
+const netUi=()=>{if(sheets.some(s=>s.n=='net')||['setup','join'].includes(V)||N.role=='h'&&R&&['pass','talk'].includes(V))refresh();
  let b=$('#netz');const an=gast()&&N.st=='weg';if(an&&!b){b=mk('<div id="netz" role="status">Verbindung unterbrochen. Neuer Versuch …</div>');document.body.append(b)}else if(!an&&b)b.remove()};
 function trenne(){const p=N.peer;N.peer=N.conn=null;if(p)try{p.destroy()}catch(e){}}
-function netAus(){trenne();N.role=N.st=N.code=N.want=N.raw=N.stage='';N.devs.clear();N.sent.clear();N.me='h';N.pl=[];try{localStorage.removeItem(NKEY)}catch(e){}netUi()}
+function netAus(){trenne();N.role=N.st=N.code=N.want=N.raw=N.stage='';N.devs.clear();N.sent.clear();N.me='h';N.pl=[];N.pi=[];N.wer={};try{localStorage.removeItem(NKEY)}catch(e){}netUi()}
 /* ----- Host ----- */
 function hoste(code){trenne();N.role='h';N.me='h';N.neu=!code&&!N.code;N.code=code||N.code||ziffern();N.st='verb';N.try=Date.now();
  const p=N.peer=new Peer(PRE+N.code,{config:ICE,debug:0});
  p.on('open',()=>{if(N.peer!==p)return;N.neu=false;N.st='da';netUi()});
  p.on('connection',c=>{const id=str(c.metadata&&c.metadata.d,20);if(!id)return c.close();
   const weg=()=>{const d=N.devs.get(id);if(d&&d.c===c){d.c=null;d.last=Date.now();netUi()}};
-  c.on('open',()=>{const d=N.devs.get(id);if(d&&d.c&&d.c!==c)try{d.c.close()}catch(e){}N.devs.set(id,{c,last:Date.now()});raus_(c,snap());netUi()});
+  c.on('open',()=>{const d=N.devs.get(id);if(d&&d.c&&d.c!==c)try{d.c.close()}catch(e){}const t=str(c.metadata.typ,20);N.devs.set(id,{c,typ:t,last:Date.now()});raus_(c,snap());netUi();if(!d)toast(`${t||'Handy'} ist dabei. Ihr spielt mit ${nHandys()} Handys.`)});
   c.on('data',m=>{const d=N.devs.get(id);if(!d||d.c!==c||!m)return;d.last=Date.now();if(m.t=='tschau'){frei(id);N.devs.delete(id);netUi();return}if(m.t!='p')vonGast(id,m)});
   c.on('close',weg);c.on('error',weg)});
  p.on('disconnected',()=>{if(N.peer===p&&N.st=='da')N.try=Date.now()});
@@ -804,12 +813,13 @@ function hoste(code){trenne();N.role='h';N.me='h';N.neu=!code&&!N.code;N.code=co
 function frei(dev){if(!R)return;let x=false;for(const p of R.players)if(p.lock==dev){p.lock='';x=true}if(x)geaendert()}
 const geaendert=()=>{if(V=='pass')refresh();else push()};
 function vonGast(dev,m){
+ if(m.t=='wer'){if(!S.players.some(p=>p.id==m.id)||N.wer[m.id]&&N.wer[m.id]!=dev)return push();if(m.an)N.wer[m.id]=dev;else delete N.wer[m.id];netUi();return push()}
  if(!R||m.rid!==R.rid||m.ph!==R.phase)return push();
  const p=R.players.find(x=>x.id==m.id),liste=lage().startsWith('l:'),darf=p&&liste&&!fertig(p)&&(!p.lock||p.lock==dev);
  if(m.t=='nimm'){if(darf){for(const x of R.players)if(x.lock==dev)x.lock='';p.lock=dev}return geaendert()}
  if(m.t=='frei')return frei(dev);
- if(m.t=='ans'&&darf&&R.phase!='vote'){if(R.phase=='read')p.read=true;else{p.ans=str(m.ans,140);p.done=true}p.lock='';return vorbei()||geaendert()}
- if(m.t=='cast'&&darf&&R.phase=='vote'){const v=Array.isArray(m.sel)?[...new Set(m.sel)].filter(x=>x!=p.id&&R.players.some(y=>y.id==x)):[];if(v.length!=picks())return push();R.votes[p.id]=v;p.lock='';return vorbei()||geaendert()}
+ if(m.t=='ans'&&darf&&R.phase!='vote'){if(R.phase=='read')p.read=true;else{p.ans=str(m.ans,140);p.done=true}p.lock='';spielt(p.id,dev);return vorbei()||geaendert()}
+ if(m.t=='cast'&&darf&&R.phase=='vote'){const v=Array.isArray(m.sel)?[...new Set(m.sel)].filter(x=>x!=p.id&&R.players.some(y=>y.id==x)):[];if(v.length!=picks())return push();R.votes[p.id]=v;p.lock='';spielt(p.id,dev);return vorbei()||geaendert()}
  if(m.t=='skip'&&liste&&R.phase!='vote'){closeAll();if(deal()){go('pass','back');toast(neuT())}return}
  if(m.t=='next'&&V=='talk'&&G=='w'&&m.k==ringK())return A.next();
  if(m.t=='tipp'&&V=='guess'&&str(m.v,60))return tippe(m.v);
@@ -832,7 +842,7 @@ function mitRein(name){if(nP()>=20)return toast('Mehr als 20 passen nicht um ein
 function beitreten(code,neu=true){trenne();if(neu){let alt;try{alt=JSON.parse(localStorage.getItem(NKEY))}catch(e){}N.role='g';N.me=alt&&/^\w+$/.test(alt.me)?alt.me:uid();N.code=code;N.st='verb';N.since=Date.now();N.raw='';N.stage='';N.sent.clear()}
  N.try=Date.now();const p=N.peer=new Peer(PRE+'g-'+uid()+uid(),{config:ICE,debug:0});
  const nein=t=>{if(N.peer!==p)return;if(N.st=='verb'){netAus();toast(t)}else trenne()};
- p.on('open',()=>{if(N.peer!==p)return;const c=N.conn=p.connect(PRE+N.code,{metadata:{d:N.me},serialization:'json',reliable:true});
+ p.on('open',()=>{if(N.peer!==p)return;const c=N.conn=p.connect(PRE+N.code,{metadata:{d:N.me,typ:typ()},serialization:'json',reliable:true});
   c.on('data',m=>{if(N.conn===c&&m)vonHost(m)});c.on('close',()=>{if(N.conn===c)trenne()})});
  p.on('error',e=>nein(e.type=='peer-unavailable'?'Unter diesem Code läuft gerade keine Runde.':'Keine Verbindung. Seid ihr online?'));netUi()}
 function vonHost(m){
@@ -845,7 +855,7 @@ function vonHost(m){
  if(raw==N.raw)return;N.raw=raw;
  const alt=R,st0=N.stage,r=m.r,d=Date.now()-now,gleich=alt&&r&&alt.rid==r.rid&&alt.phase==r.phase&&st0==m.st;
  if(G!=m.g){G=m.g;document.body.dataset.game=G}
- N.stage=m.st;N.pl=m.pl;N.sc=m.sc;R=r;
+ N.stage=m.st;N.pl=m.pl;N.pi=m.pi||[];N.wer=m.wer||{};N.sc=m.sc;R=r;
  if(r){if(r.end)r.end+=d;if(r.tend)r.tend+=d;
   /* Eigene Antwort ist unterwegs: nicht noch einmal als frei zeigen */
   for(const[id,x]of N.sent){const p=r.players.find(y=>y.id==id);if(x.t=='ans')p[x.ph=='read'?'read':'done']=true;else r.votes[id]=x.sel}
@@ -876,9 +886,9 @@ function netzStart(){const c=(location.hash.match(/^#r=(\d{6})$/)||[])[1];if(c){
  if(o&&CODE.test(o.code)&&Date.now()-o.at<108e5&&!sheets.length)ask('Wieder beitreten?','Du warst gerade bei einer Runde auf mehreren Handys dabei.','Beitreten',()=>{U.jc=o.code;go('join');beitreten(o.code)},true,'Nein')}
 /* ----- Ansichten ----- */
 VIEW.lobby=()=>`<div class="screen two"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button></div><h1 class="pt">Du bist dabei</h1><p class="vp">Der Host startet gleich die nächste Runde ${GAME[G]}.</p>
-<div class="lab"><span>${N.pl.length} Spieler</span></div><div class="chips">${N.pl.map((n,i)=>`<span class="chip" data-key="n${i}">${esc(n)}</span>`).join('')}</div></div></div>`;
-const netRow=()=>`<button class="ln tap netr${netz()?' on':''}" data-key="net" data-act="netz">${ic('wifi')}<b>WLAN-Modus</b><span>${!netz()?'Aus':N.st=='da'?codeT(N.code):N.st=='verb'?'Verbinde …':'Offline'}</span>${ic('next')}</button>`;
-const netB=()=>N.role=='h'?`<button class="bare tap" data-act="sheet" data-arg="net" aria-label="Mitspieler und Code">${ic('users')}</button>`:'';
+<div class="lab"><span>${N.pi.length?'Wer spielt an diesem Handy?':N.pl.length+' Spieler'}</span></div><div class="chips wer">${N.pl.map((n,i)=>{const id=N.pi[i],w=N.wer[id],ich=w==N.me;return id?`<button class="chip tap${ich?' on':w?' weg':''}" data-key="n${id}" data-act="ich" data-arg="${id}" aria-pressed="${ich}" ${w&&!ich?'disabled':''}>${ic(ich?'check':'plus')}${esc(n)}</button>`:`<span class="chip" data-key="n${i}">${esc(n)}</span>`}).join('')}</div>${N.pi.length?'<p class="note" style="margin-top:14px">Tippt alle an, die hier mitspielen. So sieht der Host, wer dabei ist. Ihr könnt das auch weglassen.</p>':''}</div></div>`;
+const netRow=()=>`<button class="ln tap netr${netz()?' on':''}" data-key="net" data-act="netz">${ic('wifi')}<b>WLAN-Modus</b><span>${!netz()?'Aus':N.st=='da'?nDevs()?handyT():codeT(N.code):N.st=='verb'?'Verbinde …':'Offline'}</span>${ic('next')}</button>`;
+const netB=()=>N.role=='h'?`<button class="bare tap" data-act="sheet" data-arg="net" aria-label="Mitspieler und Code">${ic('users')}<u>${nHandys()}</u></button>`:'';
 const warteT=t=>`<p class="empty" style="padding:4px 0 12px">${t}</p>`;
 /* Code: ein unsichtbares Eingabefeld liegt über den sechs Kästchen */
 const CODE=/^\d{6}$/,codeT=c=>c.slice(0,3)+' '+c.slice(3);
@@ -886,14 +896,15 @@ VIEW.join=()=>{const c=U.jc||'',v=N.st=='verb';return`<div class="screen two"><d
 <div class="main"><p class="cl">Code</p><div class="cbx">${[0,1,2,3,4,5].map(i=>`<i class="${i==c.length?'cur':''}${c[i]?' da':''}">${c[i]||''}</i>`).join('')}<input id="ncode" value="${esc(c)}" maxlength="6" inputmode="numeric" pattern="[0-9]*" autocomplete="off" enterkeyhint="go" aria-label="Code mit 6 Ziffern"></div>
 <p class="note">Der Code steht beim Host unter „WLAN-Modus“. Ein Handy kann für mehrere Leute antworten.</p></div>
 <div class="foot"><button class="btn tap" data-keep data-act="join" ${c.length<6||v?'disabled':''}>${v?'Verbinde …':'Beitreten'}</button></div></div>`};
-SH.net=()=>{const n=nDevs(),lauf=R&&inGame();return top_('WLAN-Modus')+`<div class="body">${N.st=='da'?`<div class="qrb" data-key="qr"><div class="qr">${qrSvg(SITE+'#r='+N.code)}</div><div><small>Code</small><b>${codeT(N.code)}</b><span>${n==1?'1 weiteres Handy dabei':n+' weitere Handys dabei'}</span></div></div><p class="note">Die anderen tippen auf der Startseite auf „Beitreten“ und geben den Code ein. Oder sie scannen den QR-Code. Nicht jeder braucht ein eigenes Handy.</p>`:`<p class="note">${N.st=='verb'?'Verbinde …':'Keine Verbindung. Zum Verbinden braucht ihr kurz Internet. Ich versuche es weiter.'}</p>`}
+SH.net=()=>{const lauf=R&&inGame();return top_('WLAN-Modus')+`<div class="body">${N.st=='da'?`<div class="qrb" data-key="qr"><div class="qr">${qrSvg(SITE+'#r='+N.code)}</div><div><small>Code</small><b>${codeT(N.code)}</b></div></div>
+<div class="lab"><span>Wer ist dabei?</span><span>${handyT()}</span></div>${handys().map(h=>`<div class="hy${h.da?'':' weg'}" data-key="h${h.id}">${ic(h.da?'check':'wifi')}<div><b>${esc(h.n||h.t)}</b><small>${h.da?'':'Verbindung weg. '}${h.n?esc(h.t):h.id=='h'?'Host':'Noch keine Namen angetippt'}</small></div></div>`).join('')}<p class="note">Die anderen tippen auf der Startseite auf „Beitreten“ und geben den Code ein. Oder sie scannen den QR-Code. Nicht jeder braucht ein eigenes Handy.</p>`:`<p class="note">${N.st=='verb'?'Verbinde …':'Keine Verbindung. Zum Verbinden braucht ihr kurz Internet. Ich versuche es weiter.'}</p>`}
 ${lauf?`<div class="lab"><span>${nR()} Spieler</span></div>${R.players.map(p=>`<div class="item" data-key="m${p.id}"><b style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis">${esc(p.label)}</b><button class="ib tap" data-act="mitRaus" data-arg="${p.id}" aria-label="${esc(p.label)} entfernen">${ic('x')}</button></div>`).join('')}<div class="add"><input id="nadd" placeholder="Spieler hinzufügen" maxlength="18" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done"><button class="sq tap" data-keep data-act="mitRein" aria-label="Hinzufügen">${ic('plus')}</button></div>`:''}
 <button class="txt tap" style="display:block;margin:12px auto 0;color:var(--red)" data-act="netEnde">WLAN-Modus beenden</button></div>`};
 Object.assign(A,{
  netz(){if(!netz())hoste();refresh();open('net')},
  netEnde(){const f=()=>{for(const d of N.devs.values())raus_(d.c,{t:'ende'});const p=N.peer;N.peer=null;setTimeout(()=>{try{p&&p.destroy()}catch(e){}},400);if(R)for(const x of R.players)x.lock='';netAus();closeAll();refresh();toast('WLAN-Modus beendet')};nDevs()?ask('WLAN-Modus beenden?','Die anderen Handys fliegen aus der Runde.','Beenden',f):f()},
  join(){const c=U.jc||'';if(!CODE.test(c)){shake($('.cbx'));return toast('Der Code hat 6 Ziffern.')}$('#ncode').blur();if(!gast())beitreten(c)},
- gastBew(){bewerten(refresh)},mitRaus,mitRein(){const i=$('#nadd'),v=i.value.trim();if(!v)return shake(i);i.value='';mitRein(v)},
+ ich(a){const an=N.wer[a]!=N.me;if(an)N.wer[a]=N.me;else delete N.wer[a];buzz(8);melde('wer',{id:a,an});refresh()},gastBew(){bewerten(refresh)},mitRaus,mitRein(){const i=$('#nadd'),v=i.value.trim();if(!v)return shake(i);i.value='';mitRein(v)},
  freigeben(a){const p=R.players[+a];ask('Namen freigeben?',`Jemand hat gerade auf ${esc(p.label)} getippt. Gib den Namen nur frei, wenn das ein Versehen war.`,'Freigeben',()=>{if(R&&p.lock){p.lock='';geaendert()}},true)}});
 /* QR-Code, Version 3-L (bis 53 Zeichen), Maske 0 */
 function qrSvg(t){const n=29,b=[...new TextEncoder().encode(t)],bits=[],put=(v,l)=>{for(let i=l-1;i>=0;i--)bits.push(v>>i&1)};
@@ -912,7 +923,7 @@ function qrSvg(t){const n=29,b=[...new TextEncoder().encode(t)],bits=[],put=(v,l
 /* ===== Gerät: Version, Updates, Installation, Android-App =====
    Kennungen: Schreibweise genau so lassen, App und GitHub lesen die Zahlen per Textsuche.
    APPV bei jeder Auslieferung + 1. NATV (= NAT in LiveUpdatePlugin.java) nur bei Änderungen am Android-Teil. */
-const APPV=11,NATV=1,VN='1.8',BETA=0;
+const APPV=12,NATV=1,VN='1.8.1',BETA=0;
 const SITE='https://bengbyte.github.io/partyspiele/',RAW='https://raw.githubusercontent.com/BenGbyte/partyspiele/main/',APKU='https://github.com/BenGbyte/partyspiele/releases/download/latest/Partyspiele.apk';
 const CAP=window.Capacitor,APK=()=>!!(CAP&&CAP.getPlatform&&CAP.getPlatform()=='android'),plug=n=>CAP&&CAP.Plugins&&CAP.Plugins[n];
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1;
