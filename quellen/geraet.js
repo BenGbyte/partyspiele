@@ -66,7 +66,7 @@ if(APK()){
  try{plug('App').addListener('backButton',()=>sheets.length||V!='home'?back():plug('App').minimizeApp())}catch(e){}
 }
 /* Zurück-Geste im Browser */
-else if(!EMB)try{history.replaceState({r:1},'');history.pushState({p:1},'');addEventListener('popstate',()=>{if(sheets.length||V!='home'){back();history.pushState({p:1},'')}else history.back()})}catch(e){}
+else if(!EMB)try{history.replaceState({r:1},'');history.pushState({p:1},'');addEventListener('popstate',()=>{if(location.hash.startsWith('#r='))return netz()||R?0:netzStart();if(sheets.length||V!='home'){back();history.pushState({p:1},'')}else history.back()})}catch(e){}
 if(WEB&&'serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 document.body.dataset.game=G;theme();go('home','up');resume();netzStart();
 /* Erst jetzt ist alles durchgelaufen. Ohne diese Meldung nimmt die App beim nächsten Start wieder die eingebaute Fassung. */

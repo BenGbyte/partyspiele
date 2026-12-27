@@ -57,7 +57,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   ok('Falscher Code wird gemeldet');
   await bild(a, 'beitreten');
   await a.fill('#ncode', code); await tippe(a, A + '[data-act=join]'); await bis(a, 'lobby');
-  await b.goto(SEITE + '#r=' + code); await b.reload(); await bis(b, 'lobby');
+  await b.goto(SEITE + '#r=' + code); await bis(b, 'lobby');
   await host.waitForFunction(() => nDevs() == 2); await warte(400);
   ok('Beitreten mit Code und mit QR-Link');
   await tippe(host, '.sheet [data-act=close]'); await bild(host, 'einrichten'); await bild(a, 'lobby');
