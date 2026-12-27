@@ -1,6 +1,6 @@
 # Vorgaben des Auftraggebers
 
-Gesammelt aus allen Rückmeldungen bis 26.12.2026. Wo sich Aussagen widersprechen, gilt die spätere.
+Gesammelt aus allen Rückmeldungen bis 27.12.2026. Wo sich Aussagen widersprechen, gilt die spätere.
 
 ## Fragen
 
@@ -60,8 +60,11 @@ Von Claude festgelegt: keine Pointen über den Holocaust, sexuelle Inhalte mit M
 - Eigene Decks legt man über das Plus in der Kategorienauswahl an. Import und Export sitzen im eigenen Deck.
 - Das Fragezeichen erklärt nur das gewählte Spiel. Beide Erklärungen zusammen gibt es nur in den Einstellungen.
 - Die Reihenfolge bestimmt die Gruppe. Überspringen fragt immer nach. Nach der letzten Antwort öffnet sich die Auswertung von selbst.
-- **Fragenspiel:** Antwortzeit ist einstellbar und normalerweise aus.
-- **Imposter:** keine Diskussionszeit, dafür Antwortzeit pro Wort bis 2 Minuten. Tippen aufs Display = der Nächste. Feste Rundenzahl oder beliebig viele, danach Voting.
+- Spieler lassen sich durch langes Drücken und Ziehen in der Namensliste umsortieren.
+- **Fragenspiel:** Antwortzeit ist einstellbar (20 bis 90 Sekunden) und normalerweise aus. Diskussionszeit bis 15 Minuten, für große Runden.
+- **Leserunde (Fragenspiel, abschaltbar, normalerweise aus):** Vor der Antwortrunde geht das Handy einmal herum und jeder liest nur seine Frage.
+- **Imposter:** keine Diskussionszeit, dafür Antwortzeit pro Wort mit denselben Stufen wie im Fragenspiel, höchstens 90 Sekunden. Tippen aufs Display = der Nächste. Feste Rundenzahl oder beliebig viele, danach Voting.
+- **Wort erraten (Imposter):** Der Imposter darf das geheime Wort eintippen. Leerzeichen, Bindestriche, Groß- und Kleinschreibung und Rechtschreibfehler werden verziehen.
 - **Voting in beiden Spielen:** Handy herumgeben, oben steht, wer wählt. Jeder wählt 2 Personen. Vorher keine Angabe, wie viele Imposter es gibt. Abschaltbar, gibt Punkte.
 - Updates: Knopf und automatisch.
 - App-Icon: Figur mit Kapuze (`symbole/app-icon.jpg`), fürs iPhone bewusst mit mehr Rand.
