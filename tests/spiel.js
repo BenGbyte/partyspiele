@@ -42,7 +42,10 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     }
     assert.equal(await ansicht(), 'talk');
     await tippe(A + '[data-act=toVote]');
+    assert.equal(await ansicht(), 'pass');
     for (let i = 0; i < 4; i++) {
+      // Reihenfolge egal: von hinten nach vorn
+      await tippe(A + '.ps:not(.done) >> nth=-1'); await halte('.hold:not([inert])');
       await tippe(A + '.pick >> nth=0'); await tippe(A + '.pick >> nth=1'); await tippe(A + '[data-act=cast]');
     }
     assert.equal(await ansicht(), 'voted');
@@ -57,7 +60,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   }
 
   // Runde fortsetzen: mitten beim Weitergeben, in der Diskussion und im Voting
-  for (const [von, nach] of [['card', 'pass'], ['talk', 'talk'], ['vote', 'vote']]) {
+  for (const [von, nach] of [['card', 'pass'], ['talk', 'talk'], ['vote', 'pass']]) {
     await page.evaluate(v => { G = 'q'; deal(); R.players[0].done = true; R.players[0].ans = 'X'; R.cur = 1; go(v) }, von);
     await neuLaden(); await tippe('.sheet [data-act=yes]');
     assert.deepStrictEqual(await page.evaluate(() => [V, R.players[0].ans]), [nach, 'X']);

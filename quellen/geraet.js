@@ -18,7 +18,7 @@ async function upGet(){const q='index.html?u='+Date.now(),good=h=>{if(vOf(h)&&h.
  const r=(await Promise.allSettled([SITE,RAW].map(one))).filter(x=>x.status=='fulfilled').map(x=>x.value);if(!r.length)throw new Error('Keine Verbindung');return r.sort((a,b)=>vOf(b)-vOf(a))[0]}
 const upUi=()=>{if(V=='settings'&&!sheets.length)refresh()};
 /* Nie mitten in einer Runde, bei offenem Fenster oder beim Schreiben eigener Fragen neu laden */
-const upIdle=()=>!sheets.length&&!R&&V!='own'&&!H;
+const upIdle=()=>!sheets.length&&!R&&!netz()&&V!='own'&&!H;
 async function upCheck(man){if(!UPOK||UPD.st=='chk'||UPD.dl!=null)return;UPD.st='chk';upUi();
  try{if(APK()&&!UPD.my)try{UPD.my=(await plug('LiveUpdate').info()).nat||0}catch(e){}
   const h=await upGet(),v=vOf(h);UPD.last=Date.now();
@@ -68,6 +68,6 @@ if(APK()){
 /* Zurück-Geste im Browser */
 else if(!EMB)try{history.replaceState({r:1},'');history.pushState({p:1},'');addEventListener('popstate',()=>{if(sheets.length||V!='home'){back();history.pushState({p:1},'')}else history.back()})}catch(e){}
 if(WEB&&'serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-document.body.dataset.game=G;theme();go('home','up');resume();
+document.body.dataset.game=G;theme();go('home','up');resume();netzStart();
 /* Erst jetzt ist alles durchgelaufen. Ohne diese Meldung nimmt die App beim nächsten Start wieder die eingebaute Fassung. */
 if(APK())try{plug('LiveUpdate').ok()}catch(e){}

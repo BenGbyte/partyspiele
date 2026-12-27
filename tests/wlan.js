@@ -1,0 +1,118 @@
+// WLAN-Modus mit drei Handys im Browser. Der Vermittlungsdienst (PeerJS) wird hier nachgestellt, die Verbindung selbst ist echtes WebRTC.
+// Vorher python3 quellen/build.py ausführen. Aufruf: node tests/wlan.js
+const assert = require('assert'), fs = require('fs'), http = require('http'), path = require('path');
+const { chromium } = require('playwright');
+const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert]) ';
+
+(async () => {
+  const server = http.createServer((q, a) => q.url.startsWith('/sw.js') ? a.writeHead(404).end() : a.setHeader('Content-Type', 'text/html; charset=utf-8').end(fs.readFileSync(HTML)));
+  await new Promise(f => server.listen(0, '127.0.0.1', f));
+  const SEITE = `http://127.0.0.1:${server.address().port}/`;
+  const browser = await chromium.launch({ args: ['--disable-features=WebRtcHideLocalIpsWithMdns'] });
+  const fehler = [], dienst = new Map, warte = t => new Promise(f => setTimeout(f, t)), ok = t => console.log('ok  ' + t);
+  // Vermittlung: reicht Nachrichten zwischen den Kennungen weiter, wie der echte Dienst
+  const vermittle = ws => {
+    const id = new URL(ws.url()).searchParams.get('id');
+    if (dienst.has(id)) { ws.send(JSON.stringify({ type: 'ID-TAKEN', payload: { msg: 'ID is taken' } })); return ws.close() }
+    dienst.set(id, ws); ws.send(JSON.stringify({ type: 'OPEN' }));
+    ws.onMessage(t => {
+      const m = JSON.parse(t); if (m.type == 'HEARTBEAT') return;
+      const z = dienst.get(m.dst); z ? z.send(JSON.stringify({ ...m, src: id })) : ws.send(JSON.stringify({ type: 'EXPIRE', src: m.dst, dst: id }));
+    });
+    ws.onClose(() => { if (dienst.get(id) == ws) dienst.delete(id); ws.close() });
+  };
+  const handy = async (name, w = 390, h = 844) => {
+    const c = await browser.newContext({ viewport: { width: w, height: h }, hasTouch: true, isMobile: true });
+    await c.routeWebSocket(/0\.peerjs\.com/, vermittle);
+    const p = await c.newPage(); p.on('pageerror', e => fehler.push(name + ': ' + e.message)); await p.goto(SEITE); await warte(600); return p;
+  };
+  const tippe = async (p, s) => { await p.click(s); await warte(550) };
+  const halte = async (p, s) => {
+    const b = await p.locator(s).boundingBox();
+    await p.mouse.move(b.x + b.width / 2, b.y + b.height * .7); await p.mouse.down(); await warte(1500); await p.mouse.up(); await warte(800);
+  };
+  const V = p => p.evaluate(() => V), bis = (p, v) => p.waitForFunction(v => V == v, v, { timeout: 25000 });
+  const name = (p, n) => tippe(p, A + `.ps:has-text("${n}")`);
+  const antworte = async (p, n) => {
+    await name(p, n); await bis(p, 'hold'); await warte(500); await halte(p, '.hold:not([inert])'); await bis(p, 'card');
+    if (await p.evaluate(() => G == 'q')) await (await p.evaluate(() => R.who) ? tippe(p, A + '.pick >> nth=0') : p.fill('#ans', 'Antwort ' + n));
+    await tippe(p, A + '[data-act=answer]');
+  };
+  const waehle = async (p, n) => {
+    await name(p, n); await bis(p, 'hold'); await warte(500); await halte(p, '.hold:not([inert])'); await bis(p, 'vote');
+    const k = await p.evaluate(() => picks()); for (let i = 0; i < k; i++) await tippe(p, A + `.pick >> nth=${i}`); await tippe(p, A + '[data-act=cast]');
+  };
+  const bild = (p, n) => process.env.BILDER && p.screenshot({ path: path.join(process.env.BILDER, n + '.png') });
+
+  const host = await handy('Host'), a = await handy('A', 359, 802), b = await handy('B', 320, 568), alle = [host, a, b];
+  await host.evaluate(() => { S.players = ['Ada', 'Ben', 'Cem', 'Dia'].map((name, i) => ({ id: 'p' + i, name, hat: i })); S.q.skip = true; save() });
+  await a.evaluate(() => { S.players[0].name = 'Privat'; save() });
+  await bild(a, 'start');
+  await tippe(host, A + '[data-game=q]'); await tippe(host, A + '[data-act=netz]'); await host.waitForFunction(() => N.st == 'da');
+  await warte(500); await bild(host, 'code');
+  const code = await host.evaluate(() => N.code);
+  await tippe(a, A + '[data-arg=join]'); await a.fill('#ncode', '999999' == code ? '999998' : '999999'); await tippe(a, A + '[data-act=join]');
+  await a.waitForFunction(() => !N.role && document.querySelector('#toast').textContent.includes('läuft gerade keine Runde'));
+  ok('Falscher Code wird gemeldet');
+  await bild(a, 'beitreten');
+  await a.fill('#ncode', code); await tippe(a, A + '[data-act=join]'); await bis(a, 'lobby');
+  await b.goto(SEITE + '#r=' + code); await b.reload(); await bis(b, 'lobby');
+  await host.waitForFunction(() => nDevs() == 2); await warte(400);
+  ok('Beitreten mit Code und mit QR-Link');
+  await tippe(host, '.sheet [data-act=close]'); await bild(host, 'einrichten'); await bild(a, 'lobby');
+
+  for (const spiel of ['q', 'w']) {
+    if (spiel == 'w') { await tippe(host, A + '[data-act=back]'); await tippe(host, A + '[data-act=back]'); await tippe(host, A + '[data-game=w]'); await bis(a, 'lobby') }
+    await tippe(host, A + '[data-act=start]'); for (const p of alle) await bis(p, 'pass'); await warte(500);
+    // Zwei wollen denselben Namen: nur einer bekommt ihn, bei allen anderen ist er durchgestrichen
+    await Promise.all([a.click(A + '.ps:has-text("Ben")'), b.click(A + '.ps:has-text("Ben")')]); await warte(1200);
+    assert.deepStrictEqual([await V(a), await V(b)].sort(), ['hold', 'pass']);
+    assert.equal(await host.locator(A + '.ps.done:has-text("Ben")').count(), 1);
+    await bild(host, 'vergeben-' + spiel);
+    const [erster, zweiter] = await V(a) == 'hold' ? [a, b] : [b, a];
+    assert.equal(await zweiter.locator(A + '.ps.done:has-text("Ben")').count(), 1);
+    await tippe(erster, A + '[data-act=back]'); await warte(400);
+    assert.equal(await zweiter.locator(A + '.ps.done').count(), 0);
+    // Gleichzeitig antworten, ein Handy übernimmt zwei Namen
+    await Promise.all([antworte(host, 'Ada'), antworte(a, 'Ben'), antworte(b, 'Cem')]); await warte(300);
+    await bild(b, 'warten-' + spiel);
+    await antworte(b, 'Dia'); for (const p of alle) await bis(p, 'talk'); await warte(900);
+    if (spiel == 'q') assert.equal(await a.locator(A + '.an').count(), 4), assert(await a.evaluate(() => R.players.every(p => p.ans.startsWith('Antwort'))));
+    ok(spiel + ': gleichzeitig antworten, alle landen zusammen in der Auswertung'); await bild(a, 'diskussion-' + spiel);
+    if (spiel == 'w') {
+      await tippe(a, A + 'h1'); assert.deepStrictEqual(await Promise.all(alle.map(p => p.evaluate(() => R.t))), [1, 1, 1]);
+      ok('w: jedes Handy kann weitertippen');
+    }
+    await tippe(host, A + '[data-act=toVote]'); for (const p of alle) await bis(p, 'pass'); await warte(500);
+    await Promise.all([waehle(host, 'Ada'), waehle(a, 'Ben'), waehle(b, 'Cem')]); await bild(a, 'voting-' + spiel); await waehle(a, 'Dia');
+    for (const p of alle) await bis(p, 'voted'); await warte(700);
+    await halte(host, A + '.red'); for (const p of alle) await bis(p, 'reveal'); await warte(900); await bild(a, 'aufloesung-' + spiel);
+    const texte = await Promise.all(alle.map(p => p.evaluate(() => document.querySelector('.screen:not([inert]) .main').innerText))); assert(texte[0] == texte[1] && texte[1] == texte[2]);
+    ok(spiel + ': Voting und Auflösung auf allen Handys gleich');
+  }
+  // Spieler während der Runde dazu und weg
+  await tippe(host, A + '[data-act=start]'); for (const p of alle) await bis(p, 'pass'); await warte(500);
+  await tippe(host, A + '[data-arg=net]'); await host.fill('#nadd', 'Eva'); await tippe(host, '.sheet [data-act=mitRein]'); await warte(300); await bild(host, 'mitspieler');
+  assert.equal(await a.locator(A + '.ps').count(), 5);
+  await tippe(host, '.sheet .item:has-text("Ada") [data-act=mitRaus]'); await warte(300);
+  assert.deepStrictEqual(await a.evaluate(() => R.players.map(p => p.label)), ['Ben', 'Cem', 'Dia', 'Eva']);
+  await tippe(host, '.sheet [data-act=close]'); ok('Host nimmt Spieler dazu und entfernt sie, auch während der Runde');
+
+  // Verbindung bricht ab: Gast lädt neu, Host lädt neu
+  await name(a, 'Ben'); await bis(a, 'hold'); await a.reload(); await warte(900); await tippe(a, '.sheet [data-act=yes]'); await bis(a, 'pass');
+  await antworte(a, 'Ben'); await host.waitForFunction(() => R.players[0].done); ok('Gast steigt nach Neustart wieder ein');
+  await host.reload(); await warte(900); await tippe(host, '.sheet [data-act=yes]');
+  await a.waitForFunction(() => N.st == 'weg', null, { timeout: 25000 }).catch(() => {}); await bild(a, 'weg');
+  await host.waitForFunction(() => nDevs() == 2, null, { timeout: 40000 }); await a.waitForFunction(() => N.st == 'da');
+  assert.equal(await host.evaluate(() => N.code), code);
+  for (const [p, n] of [[a, 'Cem'], [b, 'Dia'], [host, 'Eva']]) await antworte(p, n);
+  for (const p of alle) await bis(p, 'talk'); ok('Runde geht weiter, nachdem der Host neu gestartet hat');
+
+  // Gast geht, Host beendet
+  await tippe(b, A + '[data-act=back]'); await tippe(b, '.sheet [data-act=yes]'); assert.equal(await V(b), 'home'); await host.waitForFunction(() => nDevs() == 1);
+  await tippe(host, A + '[data-arg=net]'); await tippe(host, '.sheet [data-act=netEnde]'); await tippe(host, '.sheet:last-of-type [data-act=yes]'); await bis(a, 'home');
+  assert.equal(await V(host), 'talk'); assert.equal(await a.evaluate(() => S.players[0].name + N.role), 'Privat');
+  ok('Verlassen und Beenden, eigene Daten der Gäste bleiben unberührt');
+  assert.deepStrictEqual(fehler, []);
+  await browser.close(); server.close(); console.log('Alles bestanden');
+})().catch(e => { console.error('FEHLER', e.stack); process.exit(1) });
