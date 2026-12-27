@@ -1,8 +1,8 @@
 # Partyspiele: Anleitung für Claude
 
-Partyspiele ist eine App mit zwei Spielen, **Imposter** und **Fragenspiel**, zum Herumreichen auf einem Handy. Alles steckt in einer `index.html`, ohne Server, Konto oder Framework. Sie läuft als Website, Web-App und Android-App.
+Partyspiele ist eine App mit zwei Spielen, **Imposter** und **Fragenspiel**, zum Herumreichen auf einem Handy oder im WLAN-Modus auf mehreren. Alles steckt in einer `index.html`, ohne eigenen Server, Konto oder Framework. Sie läuft als Website, Web-App und Android-App.
 
-Dieses Repository enthält das ganze Projektwissen. Ein früherer Chat ist nicht nötig. Stand: Version 1.7.1 (`APPV` 10), 27.12.2026.
+Dieses Repository enthält das ganze Projektwissen. Ein früherer Chat ist nicht nötig. Stand: Version 1.8 (`APPV` 11), 27.12.2026.
 
 ## Zuerst lesen
 
@@ -30,7 +30,7 @@ Dieses Repository enthält das ganze Projektwissen. Ein früherer Chat ist nicht
 - Android-Kennung `de.partyspiele.app`, von ihm gewählt. Sonst ist es für Android eine andere App.
 - Den Signaturschlüssel. Er liegt nur als Secret `PARTYSPIELE_KEYSTORE` auf GitHub und als Sicherung beim Auftraggeber. Inhalt und Passwort nie ausgeben, speichern oder in Logs schreiben. Den Schlüssel einer anderen App nicht verwenden.
 - Den Speicherschlüssel `partyspiele1` und die Bedeutung vorhandener Felder. Neue Felder nur ergänzen und in `load()` absichern. Spielernamen, Punkte und eigene Decks dürfen durch ein Update nie verloren gehen.
-- Die Schreibweise `const APPV=10,NATV=1,VN='1.7.1',BETA=0;`. App und Bauskripte suchen genau danach.
+- Die Schreibweise `const APPV=11,NATV=1,VN='1.8',BETA=0;`. App und Bauskripte suchen genau danach.
 - Die Halte-Animation beim Aufdecken. Sie gefällt ihm.
 
 Das Repository ist öffentlich: keine Zugangsdaten und nichts Persönliches hineinschreiben.
@@ -45,6 +45,7 @@ Das Repository ist öffentlich: keine Zugangsdaten und nichts Persönliches hine
    python3 quellen/texte.py pruefen
    python3 quellen/build.py
    node tests/spiel.js
+   node tests/wlan.js
    ```
 5. Pull Request auf `main`, auf den grünen Check „android“ warten, zusammenführen.
 6. Prüfen, ob auf `main` „App bauen“ und die Pages-Auslieferung grün sind.

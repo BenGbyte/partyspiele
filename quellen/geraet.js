@@ -1,7 +1,7 @@
 /* ===== Gerät: Version, Updates, Installation, Android-App =====
    Kennungen: Schreibweise genau so lassen, App und GitHub lesen die Zahlen per Textsuche.
    APPV bei jeder Auslieferung + 1. NATV (= NAT in LiveUpdatePlugin.java) nur bei Änderungen am Android-Teil. */
-const APPV=10,NATV=1,VN='1.7.1',BETA=0;
+const APPV=11,NATV=1,VN='1.8',BETA=0;
 const SITE='https://bengbyte.github.io/partyspiele/',RAW='https://raw.githubusercontent.com/BenGbyte/partyspiele/main/',APKU='https://github.com/BenGbyte/partyspiele/releases/download/latest/Partyspiele.apk';
 const CAP=window.Capacitor,APK=()=>!!(CAP&&CAP.getPlatform&&CAP.getPlatform()=='android'),plug=n=>CAP&&CAP.Plugins&&CAP.Plugins[n];
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1;
@@ -18,7 +18,7 @@ async function upGet(){const q='index.html?u='+Date.now(),good=h=>{if(vOf(h)&&h.
  const r=(await Promise.allSettled([SITE,RAW].map(one))).filter(x=>x.status=='fulfilled').map(x=>x.value);if(!r.length)throw new Error('Keine Verbindung');return r.sort((a,b)=>vOf(b)-vOf(a))[0]}
 const upUi=()=>{if(V=='settings'&&!sheets.length)refresh()};
 /* Nie mitten in einer Runde, bei offenem Fenster oder beim Schreiben eigener Fragen neu laden */
-const upIdle=()=>!sheets.length&&!R&&V!='own'&&!H;
+const upIdle=()=>!sheets.length&&!R&&!netz()&&V!='own'&&!H;
 async function upCheck(man){if(!UPOK||UPD.st=='chk'||UPD.dl!=null)return;UPD.st='chk';upUi();
  try{if(APK()&&!UPD.my)try{UPD.my=(await plug('LiveUpdate').info()).nat||0}catch(e){}
   const h=await upGet(),v=vOf(h);UPD.last=Date.now();
@@ -66,8 +66,8 @@ if(APK()){
  try{plug('App').addListener('backButton',()=>sheets.length||V!='home'?back():plug('App').minimizeApp())}catch(e){}
 }
 /* Zurück-Geste im Browser */
-else if(!EMB)try{history.replaceState({r:1},'');history.pushState({p:1},'');addEventListener('popstate',()=>{if(sheets.length||V!='home'){back();history.pushState({p:1},'')}else history.back()})}catch(e){}
+else if(!EMB)try{history.replaceState({r:1},'');history.pushState({p:1},'');addEventListener('popstate',()=>{if(location.hash.startsWith('#r='))return netz()||R?0:netzStart();if(sheets.length||V!='home'){back();history.pushState({p:1},'')}else history.back()})}catch(e){}
 if(WEB&&'serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-document.body.dataset.game=G;theme();go('home','up');resume();
+document.body.dataset.game=G;theme();go('home','up');resume();netzStart();
 /* Erst jetzt ist alles durchgelaufen. Ohne diese Meldung nimmt die App beim nächsten Start wieder die eingebaute Fassung. */
 if(APK())try{plug('LiveUpdate').ok()}catch(e){}

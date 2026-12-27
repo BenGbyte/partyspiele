@@ -54,7 +54,10 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     }
     assert.equal(await ansicht(), 'talk');
     await tippe(A + '[data-act=toVote]');
+    assert.equal(await ansicht(), 'pass');
     for (let i = 0; i < 4; i++) {
+      // Reihenfolge egal: von hinten nach vorn
+      await tippe(A + '.ps:not(.done) >> nth=-1'); await halte('.hold:not([inert])');
       await tippe(A + '.pick >> nth=0'); await tippe(A + '.pick >> nth=1'); await tippe(A + '[data-act=cast]');
     }
     assert.equal(await ansicht(), 'voted');
@@ -138,7 +141,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   ok('Spieler lassen sich verschieben');
 
   // Runde fortsetzen: mitten beim Weitergeben, in der Diskussion und im Voting
-  for (const [von, nach] of [['card', 'pass'], ['talk', 'talk'], ['vote', 'vote']]) {
+  for (const [von, nach] of [['card', 'pass'], ['talk', 'talk'], ['vote', 'pass']]) {
     await page.evaluate(v => { G = 'q'; deal(); R.players[0].done = true; R.players[0].ans = 'X'; R.cur = 1; go(v) }, von);
     await neuLaden(); await tippe('.sheet [data-act=yes]');
     assert.deepStrictEqual(await page.evaluate(() => [V, R.players[0].ans]), [nach, 'X']);
@@ -157,7 +160,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     const raus = await page.evaluate(async t => {
       S.theme = t; theme(); const o = [], ruhe = () => new Promise(r => setTimeout(r, 700));
       G = 'q'; S.q.decks = ['q:schwarz'];
-      for (const v of ['home', 'settings', 'setup', 'decks']) { go(v); await ruhe(); if (document.querySelector('.screen:not([inert])').scrollWidth > innerWidth + 1) o.push(v) }
+      for (const v of ['home', 'join', 'lobby', 'settings', 'setup', 'decks']) { go(v); await ruhe(); if (document.querySelector('.screen:not([inert])').scrollWidth > innerWidth + 1) o.push(v) }
       deal(); const lang = DECKS.q.flatMap(d => d.items).sort((a, b) => b[0].length - a[0].length)[0]; [R.crew, R.imp] = lang; R.who = false;
       for (const v of ['pass', 'card', 'talk', 'guess', 'reveal']) { go(v); await ruhe(); if (document.querySelector('.screen:not([inert])').scrollWidth > innerWidth + 1) o.push(v) }
       R = null; go('home'); return o;
@@ -182,6 +185,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
       tipp: () => { G = 'w'; deal(); go('guess') },
       add: () => { S.players = Array.from({ length: 9 }, (_, i) => ({ id: 'x' + i, name: 'Spieler ' + i, hat: i })); go('setup') },
       f1: () => { S.own = [{ id: 'own:t', type: 'q', name: 'Test', items: [] }]; U.own = S.own[0]; go('own') },
+      ncode: () => { U.jc = ''; go('join') },
       code: () => open('code'),
       why: () => { G = 'q'; deal(); U.rate = { q: R.txt, k: '', s: 3, w: '', f: 0 }; open('rate') },
     };

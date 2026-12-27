@@ -10,7 +10,7 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 
 ## 2. Von Claude entschieden, noch nicht bestätigt
 
-- Kein Online-Spiel, weil es einen Server bräuchte.
+- Seit 1.8: Im WLAN-Modus startet nur der Host das Voting, die Auflösung und die nächste Runde. Weitertippen beim Imposter, Überspringen und Worterraten geht an jedem Handy. Der Host kann einen vergebenen Namen wieder freigeben.
 - Zeit abgelaufen: Handy vibriert, der Nächste ist dran, keine Strafe.
 - Punkte: 1 für jeden richtig getippten Imposter, 2 für einen nicht gewählten Imposter.
 - Zu dritt hat jeder nur 1 Stimme. Sich selbst kann man nicht wählen. Bei Gleichstand gilt niemand als gewählt.
@@ -24,6 +24,7 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 
 ## 3. Noch ungetestet
 
+- 1.8: WLAN-Modus nur mit drei Browserfenstern geprüft, das Beitreten auch über den echten Dienst PeerJS. Offen: echte Handys, vor allem iPhone mit Android gemischt, und WLANs, die Geräte voneinander trennen (Gäste-WLAN).
 - 1.7: „Auf GitHub abschicken“ auf echten Handys, vor allem in der Android-App, als iPhone-Web-App und wenn die GitHub-App installiert ist. Klappt es nicht, bleibt „Kopieren“.
 - 1.6: Verschieben der Spieler nur mit nachgestelltem Finger in Chromium geprüft, nicht auf echten Handys, vor allem nicht auf dem iPhone.
 - 1.4.1: Eingabefelder über der iPhone-Tastatur. Nur mit nachgestellter Tastatur geprüft, Bestätigung vom echten iPhone steht aus.

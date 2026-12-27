@@ -5,8 +5,9 @@ Q = pathlib.Path(__file__).resolve().parent
 ROOT = Q.parent
 r = lambda f: (Q / f).read_text(encoding='utf8')
 text = lambda f: json.dumps(r(f), ensure_ascii=False)
-js = r('app.js').replace('%%ICONS%%', r('icons.json')).replace('%%FRAGEN%%', text('fragen.txt')).replace('%%WOERTER%%', text('woerter.txt')) + r('geraet.js')
-assert '</script' not in js.lower()
+js = r('app.js').replace('%%ICONS%%', r('icons.json')).replace('%%FRAGEN%%', text('fragen.txt')).replace('%%WOERTER%%', text('woerter.txt')) + r('netz.js') + r('geraet.js')
+peer = r('peerjs.min.js')
+assert '</script' not in (js + peer).lower()
 css = r('app.css').replace('%%FONT%%', base64.b64encode((Q / 'figtree-latin-wght-normal.woff2').read_bytes()).decode())
 appv = re.search(r'const APPV=(\d+),NATV=(\d+),', js)
 assert re.search(r'NAT = %s;' % appv[2], (ROOT / 'android-teil/LiveUpdatePlugin.java').read_text(encoding='utf8')), 'NATV und NAT müssen gleich sein'
@@ -33,6 +34,9 @@ assert re.search(r'NAT = %s;' % appv[2], (ROOT / 'android-teil/LiveUpdatePlugin.
 <canvas id="fx"></canvas>
 <div id="stage"></div>
 <div id="toast" role="status"></div>
+<!-- PeerJS 1.5.5 (MIT), Copyright (c) 2015 Michelle Bu and Eric Zhang, http://peerjs.com -->
+<script>
+{peer}</script>
 <script>
 {js}</script>
 </body>

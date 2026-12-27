@@ -12,6 +12,8 @@
 |---|---|
 | `quellen/app.js` | Spiel: Daten, Speicher, Ansichten, Fenster, Ablauf, Eingaben |
 | `quellen/geraet.js` | Version, Updates, Installieren, Teilen, Android, Start |
+| `quellen/netz.js` | WLAN-Modus: Host, Gäste, Beitreten, QR-Code |
+| `quellen/peerjs.min.js` | PeerJS 1.5.5 (MIT), unverändert bis auf die entfernte Zeile `sourceMappingURL` |
 | `quellen/app.css` | Aussehen, hell und dunkel, Querformat |
 | `quellen/fragen.txt`, `quellen/woerter.txt` | alle Inhalte |
 | `quellen/texte.py` | Inhalte prüfen, exportieren, importieren |
@@ -20,6 +22,7 @@
 | `android-teil/`, `build-android.sh` | Java-Teil und Bauskript der Android-App |
 | `symbole/` | App-Icon, `python3 symbole/build.py` erzeugt alle Größen (braucht Pillow) |
 | `tests/spiel.js` | Durchlauf beider Spiele im Browser |
+| `tests/wlan.js` | WLAN-Modus mit drei Handys im Browser |
 | `.github/workflows/build.yml` | prüft Pull Requests, baut und veröffentlicht die Android-App |
 
 Alles Nötige muss in der `index.html` stecken, weil nur diese Datei in die Android-App und in das Selbst-Update kommt.
@@ -55,6 +58,15 @@ Wort|Hinweis                 (woerter.txt)
 - Die laufende Runde liegt getrennt unter `partyspiele1r` und wird bis zu 3 Stunden später angeboten.
 - Browser, Web-App und Android-App haben getrennte Speicher. Dafür gibt es die Sicherung.
 
+## WLAN-Modus
+
+- Eine Webseite kann im WLAN weder Host-Server sein noch Geräte finden. Deshalb stellt der kostenlose Dienst PeerJS (`0.peerjs.com`) über den sechsstelligen Code die Verbindung her, Google STUN hilft dabei. Danach laufen alle Daten direkt und verschlüsselt über WebRTC. Kein Relais (TURN), also nur dort, wo sich die Handys direkt erreichen.
+- Der Host führt `R` und schickt nach jeder Änderung den ganzen Stand (`snap()`), zusätzlich alle 2,5 Sekunden. Gäste zeigen ihn mit denselben Ansichten (`vonHost`) und melden nur Aktionen (`vonGast`): `nimm`, `frei`, `ans`, `cast`, `skip`, `next`, `tipp`.
+- `p.lock` ist das Gerät, das den Namen gerade hat. `R.phase` ist `read`, `ans` oder `vote`, `fertig(p)` prüft je Phase, `vorbei()` schaltet weiter, wenn alle fertig sind.
+- Neue Ansichten mit gemeinsamem Stand in `lage()` eintragen. Einstellungen, die Gäste brauchen, gehören nach `R` (`R.o`), denn `S` ist bei Gästen ihr eigener Speicher und bleibt unberührt.
+- Unverträgliche Änderungen am Austausch: `NV` in `netz.js` erhöhen, dann bitten beide Seiten um ein Update.
+- Abbrüche: Gäste verbinden sich 3 Minuten lang selbst neu. Nach 20 Sekunden ohne Verbindung gibt der Host ihre angetippten Namen frei. Lädt der Host neu, behält die fortgesetzte Runde den Code.
+
 ## Bewertungen
 
 - `S.bew` schaltet das Fenster an und aus, `S.rate` enthält die noch nicht abgeschickten Bewertungen: `q` Paar, `k` Kategorie, `s` Sterne, `w` Begründung, `f` 0 oder die beim Überspringen gesehene Seite (1 oder 2). Höchstens 500.
@@ -79,6 +91,10 @@ Wort|Hinweis                 (woerter.txt)
 - Der Cache-Name im Service Worker enthält App und Ordner, weil unter derselben Adresse weitere Apps liegen.
 
 ## Prüfen
+
+`node tests/wlan.js` spielt den WLAN-Modus mit drei Geräten durch. Der Dienst PeerJS ist dort nachgestellt, WebRTC ist echt. `BILDER=ordner` legt Bildschirmfotos ab.
+
+`node tests/spiel.js` braucht Node, Playwright und Chromium. Der Test spielt beide Spiele durch, setzt unterbrochene Runden fort, sortiert Fragen aus und sucht bei 320×568, 359×802, 802×359 nach abgeschnittenem Inhalt.
 
 `node tests/spiel.js` braucht Node, Playwright und Chromium. Der Test spielt beide Spiele durch, setzt unterbrochene Runden fort, sortiert Fragen aus, bewertet, schickt Bewertungen ab und sucht bei 320×568, 359×802, 802×359 nach abgeschnittenem Inhalt.
 
