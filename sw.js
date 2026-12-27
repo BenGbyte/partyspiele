@@ -1,6 +1,6 @@
 // Seite zuerst aus dem Netz laden (Updates sofort), ohne Netz oder bei sehr langsamem Netz aus dem Speicher.
 // Unter bengbyte.github.io liegen mehrere Apps: Der Cache-Name trägt deshalb App und Ordner.
-const P=new URL('./',self.location).pathname,C='partyspiele-v9'+P,FILES=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-192.png','icon-maskable-512.png','apple-touch-icon.png'];
+const P=new URL('./',self.location).pathname,C='partyspiele-v10'+P,FILES=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-192.png','icon-maskable-512.png','apple-touch-icon.png'];
 const alt=x=>x!=C&&x.startsWith('partyspiele-')&&x.endsWith(P);
 // Safari zeigt offline eine weiße Seite, wenn die gespeicherte Antwort über eine Umleitung kam
 const clean=r=>r&&r.redirected?r.blob().then(b=>new Response(b,{status:r.status,statusText:r.statusText,headers:r.headers})):Promise.resolve(r);

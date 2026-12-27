@@ -176,7 +176,7 @@ Wie viele Portionen zwingt Oma dir auf? | Wie viele Kilo nimmst du nach einer Wo
 Für wie viel Euro würdest du ein Jahr wieder in dein Kinderzimmer ziehen? | Für wie viel Euro würdest du deinen Eltern alles beichten?
 Für wie viel Euro würdest du mit der ganzen Familie in einem Zimmer schlafen? | Für wie viel Euro würdest du eine Woche auf fremde Drillinge aufpassen?
 Wer in dieser Gruppe wäre die coolste Oma oder der coolste Opa? | Wer in dieser Gruppe würde die eigenen Enkel beim Kartenspielen abzocken?
-Wer in dieser Gruppe hat als Kind immer alles abbekommen? | Wer in dieser Gruppe hat es als Kind immer den Geschwistern angehängt?
+Welche Macke hast du eindeutig von deiner Mutter? | Mit welcher Macke treibst du deine Mutter in den Wahnsinn?
 Wer in dieser Gruppe streitet an jeder Familienfeier über Politik? | Wer in dieser Gruppe sitzt auf Familienfeiern freiwillig am Kindertisch?
 Wer in dieser Gruppe hat der Mutter schon mal das Auto zerbeult? | Wer in dieser Gruppe leiht sich bei den Eltern Geld und vergisst es?
 Wen hier würdest du als Geschwister adoptieren? | Wen hier würdest du als Schwiegersohn oder Schwiegertochter ablehnen?
@@ -397,7 +397,7 @@ Wie sexy tanzt du laut dir selbst, von 1 bis 10? | Wie sexy tanzt du laut den an
 Was würde der Taxifahrer am nächsten Tag über dich erzählen? | Was würde der Dönermann am nächsten Tag über dich erzählen?
 Was hast du nach einer Party schon in deinem Bett gefunden? | Was hast du nach einer Party schon in deinem Einkaufsverlauf gefunden?
 Was tust du, um nüchtern zu wirken? | Was tust du, um früh genug betrunken zu sein?
-Auf wessen Geburtstagsparty würdest du nur wegen des Essens gehen? | Auf wessen Geburtstagsparty würdest du sogar mit Fieber gehen?
+Wo willst du sturzbetrunken auf keinen Fall deine Eltern treffen? | Wo willst du nach einer Party auf keinen Fall aufwachen?
 Wer in dieser Gruppe wird morgen früh in einer fremden Badewanne wach? | Wer in dieser Gruppe wird morgen früh neben einem Verkehrsschild wach?
 Wer in dieser Gruppe erklärt um vier Uhr morgens den Kapitalismus? | Wer in dieser Gruppe erklärt um vier Uhr morgens allen seine Liebe?
 Wer in dieser Gruppe tanzt oben ohne auf dem Tisch? | Wer in dieser Gruppe hält den Tisch fest und filmt?
@@ -672,7 +672,7 @@ Was hast du schon mal für ein Zeichen vom Schicksal gehalten? | Was hast du sch
 Nach wie vielen Tagen Verliebtsein suchst du die ersten Fehler? | Nach wie vielen Tagen Verliebtsein nervst du alle Freunde damit?
 Was tust du, um Liebeskummer möglichst dramatisch aussehen zu lassen? | Was isst du bei Liebeskummer direkt aus der Packung?
 Mit welchem Haushaltsgerät führst du die stabilste Beziehung? | Mit welchem Lebensmittel führst du eine toxische Beziehung?
-Welchen Film würdest du über dein Liebesleben drehen: Titel? | Welches Schild sollte vor deinem Herzen hängen?
+Nach wie vielen Dates ist man offiziell zusammen? | Nach wie vielen Dates darf man vor dem anderen pupsen?
 
 # dating | Dating & alte Flammen | liebe
 Was sieht man auf jedem zweiten Tinder-Foto? | Welches Tinder-Foto ist ein sofortiges Nein?
@@ -713,7 +713,7 @@ Wer in dieser Gruppe verliebt sich in ein Fake-Profil? | Wer in dieser Gruppe ha
 Wer in dieser Gruppe hat ein Profilbild mit Fisch? | Wer in dieser Gruppe hat im Profil nur Gruppenfotos, damit keiner Bescheid weiß?
 Wer in dieser Gruppe nimmt zum Date heimlich einen Rabattgutschein mit? | Wer in dieser Gruppe nimmt vom Date heimlich die Reste mit?
 Wer in dieser Gruppe schreibt „Bin schon unterwegs“ und wischt noch auf Tinder? | Wer in dieser Gruppe wird beim Date vom nächsten Date angerufen?
-Welche Sternebewertung mit Text bekämst du nach einem Date? | Welche Sternebewertung mit Text bekäme dein schlimmstes Date?
+Welcher Ort ist fürs erste Date besser, als er klingt? | Welcher Ort macht jedes erste Date garantiert kaputt?
 Bei welchem Hobby im Profil denkst du sofort an einen Keller? | Bei welchem Hobby im Profil denkst du sofort an Mamas Sofa?
 Was wäre dein Codewort für „Ruf mich an und rette mich“? | Was wäre dein Codewort für „Komm bloß nicht nach Hause“?
 Mit welchem Tier auf dem Profilfoto kriegt man dich? | Mit welchem Gegenstand auf dem Profilfoto vertreibt man dich?
@@ -857,7 +857,7 @@ Welche Porno-Kategorie schaust du am liebsten? | Welche Porno-Kategorie verstehs
 Wer in dieser Gruppe ist im Bett eindeutig oben? | Wer in dieser Gruppe lässt im Bett andere die Arbeit machen?
 Wer in dieser Gruppe hätte auf OnlyFans den größten Erfolg? | Wer in dieser Gruppe hat heimlich ein OnlyFans-Abo?
 Mit welchem Promi würdest du sofort schlafen? | Mit welchem Promi würdest du nicht mal für Geld schlafen?
-Was hast du schon mal im Bett kaputt gemacht? | Was hast du schon mal beim Sex umgeworfen?
+Wie gut küsst du, von 1 bis 10? | Wie versaut denkst du, von 1 bis 10?
 Wer in dieser Gruppe hat heute schon Hand angelegt? | Wer in dieser Gruppe legt heute Nacht noch Hand an?
 Wie heißt dein bestes Stück oder deine Brüste mit Vornamen? | Wie heißt dein Hintern mit Vornamen?
 Wie gut bläst oder leckst du, von 1 bis 10? | Wie laut bist du beim Kommen, von 1 bis 10?
@@ -922,7 +922,7 @@ Was machst du mit Omas Leiche, damit ihre Rente weiterläuft? | Was machst du mi
 Welchen Rabatt würdest du beim Bestatter aushandeln? | Welchen Rabatt würdest du beim Auftragskiller aushandeln?
 Wie überrascht wäre deine Familie, wenn du ein Mörder wärst, von 1 bis 10? | Wie traurig wäre dein Chef, wenn du tot wärst, von 1 bis 10?
 Welches Spiel spielt man am besten auf dem Friedhof? | Welches Spiel spielt man am besten im Todestrakt?
-Welches Tier hat bessere Überlebenschancen als du im Pflegeheim? | Welches Tier würdest du im Pflegeheim als Betreuung einstellen?
+Welche historische Figur wäre in deiner WG ein Fall für die Polizei? | Welche historische Figur willst du nachts nicht im Keller treffen?
 Welche Beschwerde hättest du als Leiche über deinen Sarg? | Welche Beschwerde hätte ein Wurm über deine Leiche?
 Wer in dieser Gruppe postet das Krankenhausfoto vom sterbenden Opa mit Herzchen? | Wer in dieser Gruppe markiert den Toten auf dem Beerdigungsfoto?
 Wer in dieser Gruppe verkauft Eintrittskarten für die Beerdigung? | Wer in dieser Gruppe stellt am offenen Grab eine Trinkgeldkasse auf?
@@ -1277,7 +1277,7 @@ Was stand über dich garantiert im Lehrerzimmer an der Pinnwand? | Was stand üb
 Wie nervig warst du als Schüler, von 1 bis 10? | Wie peinlich war dein Jugendstyle, von 1 bis 10?
 Welche Formel hast du gelernt und nie wieder gebraucht? | Welche Vokabel aus der Schule wirst du bis zum Tod nicht vergessen?
 Welchen Spruch hätte dein Lehrer beim Klassentreffen für dich? | Welchen Spruch hättest du beim Klassentreffen für deinen Lehrer?
-Womit hast du dich vom Schwimmunterricht befreit? | Womit hast du dich vom Bockspringen befreit?
+Welches Schulfach würde einen Höhlenmenschen zum Weinen bringen? | In welchem Schulfach wäre ein Höhlenmensch besser als du?
 Welche Antwort hast du in eine Klausur geschrieben, als du nichts wusstest? | Welche Antwort hast du gegeben, als du beim Schlafen drangenommen wurdest?
 Was roch in der Umkleide so, dass es heute noch da ist? | Was wohnte in deiner vergessenen Brotdose?
 Welches Schulfach würdest du heute nur mit Schnaps überstehen? | Welches Schulfach hättest du gern erfunden?
@@ -1840,7 +1840,7 @@ Für wie viel Euro würdest du einen Monat lang nur Volksmusik hören? | Für wi
 Für wie viel Euro würdest du in der Fußgängerzone singen? | Für wie viel Euro würdest du bei einer Castingshow vorsingen?
 Wer in dieser Gruppe wäre Leadsänger der Band? | Wer in dieser Gruppe würde in der Band nur die Triangel spielen?
 Wer in dieser Gruppe kennt nur den Refrain? | Wer in dieser Gruppe kennt sogar die zweite Strophe der Nationalhymne?
-Wer in dieser Gruppe pfeift den ganzen Tag? | Wer in dieser Gruppe summt, ohne es zu merken?
+Welches Instrument würdest du gern können, nur um damit anzugeben? | Mit welchem Instrument würdest du jeden Nachbarn zum Umzug bringen?
 Wer in dieser Gruppe würde ein Groupie werden? | Wer in dieser Gruppe hätte selbst die meisten Groupies?
 Wer in dieser Gruppe klatscht immer im falschen Takt? | Wer in dieser Gruppe trifft auf der Tanzfläche jeden Takt?
 Wen hier würdest du ein Lied widmen? | Wen hier würdest du das Mikrofon abnehmen?
@@ -1894,7 +1894,7 @@ Welche Farbe hat dein Rücken nach dem Urlaub? | Welche Farbe hat deine Badehose
 Für wie viel Euro würdest du einen Tag als Eisverkäufer im Pinguinkostüm arbeiten? | Für wie viel Euro würdest du einen Tag lang Handtücher am Strand verteilen?
 Wer in dieser Gruppe baut die beste Sandburg? | Wer in dieser Gruppe tritt aus Versehen in fremde Sandburgen?
 Wer in dieser Gruppe spricht im Urlaub nur Deutsch? | Wer in dieser Gruppe lernt vor dem Urlaub die Sprache?
-Wer in dieser Gruppe ruft aus dem Urlaub jeden Tag zu Hause an? | Wer in dieser Gruppe schickt aus dem Urlaub kein Lebenszeichen?
+Was ist das Beste am Sommer, auch wenn man dabei stinkt? | Was ist das Schlimmste am Sommer, vor allem in der vollen Bahn?
 Wer in dieser Gruppe verhandelt mit jedem Strandverkäufer? | Wer in dieser Gruppe kauft jedem Strandverkäufer etwas ab?
 Wer in dieser Gruppe bleibt bis Sonnenaufgang an der Poolbar? | Wer in dieser Gruppe steht für den Sonnenaufgang auf?
 Wen hier würdest du im Sand vergraben? | Wen hier würdest du in den Pool schubsen?
@@ -2126,7 +2126,7 @@ Wer in dieser Gruppe wird von Außerirdischen freiwillig zurückgegeben? | Wer i
 Mit welchem Tier könntest du es im Zweikampf aufnehmen? | Welches Tier würde dich trotz seiner Größe vermöbeln?
 Welche Fähigkeit steht bei dir auf dem Heldenumhang? | Welche Schwäche besiegt dich als Superheld sofort?
 Welchen Preis würdest du bei einer Gala fürs Schlechtsein gewinnen? | Welche olympische Disziplin müsste es für dich geben?
-Was würdest du tun, wenn du für einen Tag das Geschlecht wechselst und Chef bist? | Was würdest du tun, wenn alle Menschen außer dir für einen Tag schlafen?
+Welcher Gegenstand wäre auf einer einsamen Insel dein bester Freund? | Welcher Gegenstand aus deiner Wohnung wäre auf einer Insel völlig nutzlos?
 Was steht im Beipackzettel, wenn man dich als Medikament verschreibt? | Was steht in der Bedienungsanleitung, wenn man dich im Laden kauft?
 Für wie viel Euro würdest du dein Leben lang Clownsschuhe tragen? | Für wie viel Euro würdest du dein Leben lang bei jedem Schritt quietschen?
 
