@@ -120,6 +120,17 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   assert.deepStrictEqual(await page.evaluate(() => [['döner', 'Döner'], ['Doener', 'Döner'], ['fux', 'Fuchs'], ['t shirt', 'T-Shirt'], ['Weinachts-makt', 'Weihnachtsmarkt'], ['Ritmus', 'Rhythmus'], ['Pizza', 'Döner'], ['Butter', 'Mutter'], ['Koffer', 'Käfer']].map(x => erraten(...x))), [true, true, true, true, true, true, false, false, false]);
   ok('Worterraten verzeiht Schreibfehler');
 
+  // Fragen nach Mitspielern bekommen immer die Namensauswahl, andere nie, und beide Seiten eines Paars passen zusammen
+  assert.deepStrictEqual(await page.evaluate(() => ['Wer in dieser Gruppe lügt?', 'Wer von euch lügt?', 'Wer hier lügt?', 'Wen hier würdest du klonen?', 'Mit wem hier würdest du tauschen?', 'Hinter wem von uns stehst du?', 'Wessen Hand hier hältst du?', 'wer aus der Runde lügt?', 'Welcher Mitspieler lügt?', 'Welche von euch lügt?'].filter(x => !isWho(x))), []);
+  assert.deepStrictEqual(await page.evaluate(() => ['Wer oder was ruiniert jede Party?', 'Wen ruft man betrunken an?', 'Wer dürfte euch beim Sex nicht erwischen?', 'Wie viele Leute hier sind Aliens?', 'Worin bist du besser als alle hier?', 'Welche Mitspieler-Nachricht hat dich verletzt?'].filter(isWho)), []);
+  assert.deepStrictEqual(await page.evaluate(() => DECKS.q.flatMap(d => d.items).filter(x => isWho(x[0]) != isWho(x[1]))), []);
+  for (const [paar, wahl] of [[['Wen hier magst du?', 'Mit wem von euch streitest du?'], 1], [['Wen hier magst du?', 'Wen ruft man betrunken an?'], 0]]) {
+    await page.evaluate(paar => { G = 'q'; S.own = [{ id: 'own:t', type: 'q', name: 'T', items: [paar] }]; const d = S.q.decks; S.q.decks = ['own:t']; S.q.skip = S.q.read = false; deal(); S.q.decks = d; S.own = []; go('card') }, paar); await warte(600);
+    assert.deepStrictEqual([await page.locator(A + '.pick').count(), await page.locator(A + '#ans').count()], wahl ? [4, 0] : [0, 1]);
+  }
+  await page.evaluate(() => { R = null; go('home') }); await warte(600);
+  ok('Namensauswahl bei Fragen nach Mitspielern');
+
   // Spieler verschieben: Finger liegen lassen, dann ziehen. Kurzes Tippen wählt weiter das Namensfeld aus
   await tippe(A + '[data-act=game][data-arg=q]');
   const cdp = await page.context().newCDPSession(page), finger = (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type == 'touchEnd' ? [] : [{ x, y }] });

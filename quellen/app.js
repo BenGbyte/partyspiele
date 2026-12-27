@@ -7,7 +7,7 @@ const parse=(t,g)=>{const o=[];let d;for(const z of t.split('\n')){const l=z.tri
 const DECKS={q:parse(RAWQ,'q'),w:parse(RAWW,'w')};
 const SECS=[['klassiker','Klassiker'],['party','Party'],['liebe','Liebe'],['ab18','Ab 18'],['jung','Jung & Online'],['boomer','Boomer'],['popkultur','Popkultur'],['unterwegs','Unterwegs'],['kopfkino','Kopfkino'],['feste','Feste']];
 const MAX=5,START={q:['q:alltag','q:kennenlernen','q:party'],w:['w:essen','w:alltag','w:orte']};
-const GAME={q:'Fragenspiel',w:'Imposter'},WHO='Wer in dieser Gruppe',KEY='partyspiele1';
+const GAME={q:'Fragenspiel',w:'Imposter'},KEY='partyspiele1';
 /* ===== Speicher ===== */
 const uid=()=>Math.random().toString(36).slice(2,9);
 const cfg=know=>({mode:'fest',n:1,w:{},show:false,know,each:false,skip:false,cat:false,hint:false,nofirst:false,read:false,guess:true,decks:[...START[know?'w':'q']]});
@@ -67,7 +67,10 @@ let G='q',V='',R=null,U={info:false,editChips:false,editBars:false,own:null,edit
 const C=()=>S[G],nP=()=>S.players.length;
 const allDecks=g=>[...S.own.filter(d=>d.type==g),...DECKS[g]];
 const chosen=()=>{const a=allDecks(G);return a.filter(d=>C().decks.includes(d.id)&&d.items.length)};
-const isWho=i=>i[0].startsWith(WHO);
+/* Fragt die Frage nach jemandem aus der Runde („Wer von euch“, „Mit wem hier“, „Welcher Mitspieler“)? Dann wählt man einen Namen,
+   aber nur, wenn beide Seiten so fragen. Sonst verriete das Eingabefeld den Imposter. Dieselbe Regel steht in texte.py. */
+const WER=/^(?:(?:an|auf|bei|für|gegen|hinter|mit|nach|neben|über|um|von|vor|zu)\s+)?(?:(?:wer|wen|wem|wessen)(?!\s+oder\s+was)\s.*?(?:\bhier\b|\b(?:von|unter)\s+(?:euch|uns)\b|\b(?:dieser|der|eurer|unserer)\s+(?:gruppe|runde)\b|\bam\s+tisch\b|\bim\s+raum\b)|welche[rmns]?\s+(?:von\s+(?:euch|uns)|mitspieler(?:in|n)?\s|(?:gegner|person)\s+(?:hier|von\s+euch|in\s+dieser)))/i;
+const isWho=t=>WER.test(t.trim());
 const count=()=>Math.min(C().n,nP()-1);
 const weights=()=>{const n=nP();return Array.from({length:n+1},(_,i)=>{const w=C().w[i];return Number.isFinite(w)?Math.min(1,Math.max(0,w)):1})};
 const pct=()=>{const w=weights(),s=w.reduce((a,b)=>a+b,0);return w.map(x=>s?x/s:1/w.length)};
@@ -206,7 +209,7 @@ const top_=(t,r='Fertig',i='')=>`<div class="grab"><div><h1>${t}</h1>${i}${r?`<b
 const tog=(act,on,icon,t,sub='',dis=false)=>`<button class="tg2 tap${on?' on':''}" data-act="tog" data-arg="${act}" role="switch" aria-checked="${!!on}" ${dis?'disabled':''}><i class="ic">${ic(icon)}</i><div>${t}${sub?`<small>${sub}</small>`:''}</div><i class="sw2"></i></button>`;
 const togs=()=>{const c=C(),ch=c.mode=='chaos',off='Im Chaos-Modus aus';return G=='w'
  ?tog('cat',c.cat,'tag','Kategorie anzeigen')+tog('hint',c.hint,'bulb','Hinweis anzeigen')+tog('each',mates(),'users','Imposter kennen sich',ch?off:'',ch)+tog('nofirst',c.nofirst&&!ch,'flag','Imposter beginnt nie',ch?off:'',ch)+tog('guess',c.guess,'pen','Imposter darf das Wort erraten','Ein Versuch nach der Auflösung'+(S.vote?', richtig gibt 1 Punkt':''))
- :tog('know',knows(),'mask','Imposter kennt die eigene Rolle',ch?off:'',ch)+tog('each',mates(),'users','Imposter kennen sich',ch?off:c.know?'':'Erfordert „Imposter kennt die eigene Rolle“',!knows())+tog('read',c.read,'eye','Erst alle lesen, dann antworten','Eine Runde nur zum Lesen, damit jeder überlegen kann')+tog('skip',c.skip,'useroff','„Wer in dieser Gruppe“-Fragen überspringen')};
+ :tog('know',knows(),'mask','Imposter kennt die eigene Rolle',ch?off:'',ch)+tog('each',mates(),'users','Imposter kennen sich',ch?off:c.know?'':'Erfordert „Imposter kennt die eigene Rolle“',!knows())+tog('read',c.read,'eye','Erst alle lesen, dann antworten','Eine Runde nur zum Lesen, damit jeder überlegen kann')+tog('skip',c.skip,'useroff','Fragen über Mitspieler überspringen')};
 SH.rules=()=>{const c=C(),m=c.mode,ch=m=='chaos',w=weights(),p=pct();
  return top_('Imposter-Regeln','Fertig',`<button class="ib tap" data-act="info" aria-label="Erklärung">${ic('info')}</button>`)+`<div class="body"><div class="g2">${[['fest','Fest'],['zufall','Zufällig'],['chaos','Chaos'],['eigen','Benutzerdefiniert']].map(([k,t])=>`<button class="mode tap${m==k?' on':''}" data-act="mode" data-arg="${k}">${t}</button>`).join('')}</div>
 <div class="exp${U.info?' on':''}"><div><p>${{fest:'Jede Runde gibt es genau so viele Imposter, wie du einstellst.',zufall:'Mindestens einer, höchstens die halbe Gruppe. Wie viele, weiß keiner.',chaos:'Alles ist möglich, von niemandem bis zu allen.',eigen:'Du bestimmst, wie wahrscheinlich welche Anzahl ist. Tippe auf „Bearbeiten“ und zieh die Balken.'}[m]}</p></div></div>
@@ -267,13 +270,13 @@ function rateUrl(){const u=l=>`${HUB}?title=${encodeURIComponent(`Bewertungen ($
 /* Je Runde einmal fragen. Wer das Fenster wegwischt, wird nicht nochmal gefragt. */
 function bewerten(then){if(G!='q'||!S.bew||R.own||R.bew)return then();R.bew=true;U.rate={q:R.txt,k:R.deck,s:0,w:'',f:0,then};open('rate')}
 /* ===== Spielablauf ===== */
-function pickItem(){const g=G,id=x=>g+hash(x[0]),skip=x=>S.ban[id(x)]||g=='q'&&C().skip&&(isWho(x)||x[1].startsWith(WHO)),ds=chosen().map(d=>[d,d.items.filter(x=>!skip(x))]).filter(x=>x[1].length);
+function pickItem(){const g=G,id=x=>g+hash(x[0]),skip=x=>S.ban[id(x)]||g=='q'&&C().skip&&x.some(isWho),ds=chosen().map(d=>[d,d.items.filter(x=>!skip(x))]).filter(x=>x[1].length);
  if(!ds.length)return null;let f=ds.map(([d,l])=>[d,l.filter(x=>!S.seen[id(x)])]).filter(x=>x[1].length);
  if(!f.length){ds.forEach(x=>x[1].forEach(y=>delete S.seen[id(y)]));f=ds.map(([d,l])=>[d,l.length>1&&R?l.filter(y=>y[0]!==R.crew&&y[0]!==R.imp):l]).filter(x=>x[1].length);if(!f.length)f=ds}
  const[d,l]=f[rnd(f.length)],x=l[rnd(l.length)];S.seen[id(x)]=1;return[d,x]}
 function howMany(){const n=nP(),m=C().mode;if(m=='fest')return count();if(m=='zufall')return 1+rnd(Math.max(1,Math.floor(n/2)));if(m=='chaos')return rnd(n+1);
  let r=Math.random();const p=pct();for(let i=0;i<p.length;i++){r-=p[i];if(r<0)return i}return p.findLastIndex?Math.max(0,p.findLastIndex(x=>x>0)):0}
-function deal(){const x=pickItem();if(!x)return false;let[a,b='']=x[1];const q=G=='q',who=q&&a.startsWith(WHO)&&b.startsWith(WHO);
+function deal(){const x=pickItem();if(!x)return false;let[a,b='']=x[1];const q=G=='q',who=q&&isWho(a)&&isWho(b);
  if(q&&Math.random()<.5)[a,b]=[b,a];
  const n=howMany(),im=new Set(shuf(S.players.map(p=>p.id)).slice(0,n)),c=C(),m=c.mode;
  R={rid:uid(),o:{vote:S.vote,answer:S.answer},read:q&&c.read,phase:q&&c.read?'read':'ans',guess:!q&&c.guess,id:G+hash(x[1][0]),txt:x[1].join(' | '),mode:m,crew:a,imp:b,hint:!q&&c.hint?b:'',cat:!q&&c.cat?x[0].name:'',deck:x[0].name,own:x[0].id.startsWith('own:'),who,know:knows(),each:mates(),show:c.show&&(m=='zufall'||m=='eigen'),cur:0,t:0,go:!S.turn,fin:false,tsec:q?0:S.turn,rounds:S.rounds,votes:{},first:rnd(nP()),players:S.players.map((p,i)=>({id:p.id,label:pname(p,i),hat:p.hat,imp:im.has(p.id),read:false,done:false,ans:'',lock:''}))};
@@ -329,7 +332,7 @@ const A={
  editItem(a){U.edit=U.edit==+a?-1:+a;if(document.activeElement)document.activeElement.blur();refresh()},
  delItem(a){U.own.items.splice(+a,1);U.edit=-1;save();refresh()},
  saveItem(){const f=$$('#f0,#f1'),v=f.map(x=>x.value.trim());const d=U.own;if(!v[0]||!v[1]&&d.type=='q')return shake(f[v[0]?1:0]);
-  if(d.type=='q'&&v[0].startsWith(WHO)!=v[1].startsWith(WHO))return toast('Entweder beide Fragen mit „Wer in dieser Gruppe“ oder keine.');
+  if(d.type=='q'&&isWho(v[0])!=isWho(v[1]))return toast('Fragt entweder in beiden nach jemandem aus der Runde oder in keiner.');
   if(U.edit>=0)d.items[U.edit]=v;else d.items.push(v);U.edit=-1;f.forEach(x=>x.value='');save();const k=f.includes(document.activeElement);refresh();if(k)f[0].focus();const m=$('.main');requestAnimationFrame(()=>m.scrollTo({top:m.scrollHeight,behavior:'smooth'}))},
  askDelDeck(){ask('Deck löschen?','Alle Einträge darin sind dann weg.','Löschen',()=>{const id=U.own.id;U.own.items=[];S.own=S.own.filter(d=>d.id!=id);back()})},
  shareDeck(){if(!U.own.items.length)return toast('Erst etwas hinzufügen, dann exportieren.');U.code=enc(U.own);open('share')},

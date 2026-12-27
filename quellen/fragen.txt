@@ -2451,7 +2451,7 @@ Wie viele Schokohasen schaffst du an einem Tag? | Wie viele gekochte Eier schaff
 Wer in dieser Gruppe beißt dem Schokohasen zuerst den Kopf ab? | Wer in dieser Gruppe hat noch Schokolade vom letzten Jahr?
 Wer in dieser Gruppe vermehrt sich als Nächstes wie die Karnickel? | Wer in dieser Gruppe hat die dicksten Eier?
 Was findet man statt Ostereiern im Garten? | Was findet man bei der Eiersuche hinterm Sofa?
-Mit wem würdest du gern Eier suchen? | Wem hier würdest du faule Eier ins Nest legen?
+Mit wem hier würdest du gern Eier suchen? | Wem hier würdest du faule Eier ins Nest legen?
 Wer in dieser Gruppe hat bei der Eiersuche andere geschubst? | Wer in dieser Gruppe versteckt Eier so gut, dass man sie nie findet?
 Wer in dieser Gruppe trinkt den Eierlikör allein aus? | Wer in dieser Gruppe färbt beim Eierfärben vor allem sich selbst?
 Welches Tier könnte statt des Hasen die Eier bringen? | Welches Tier vermehrt sich noch schneller als Hasen?

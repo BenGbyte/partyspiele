@@ -65,6 +65,7 @@ Von Claude festgelegt: keine Pointen über den Holocaust, sexuelle Inhalte mit M
 - Die Reihenfolge bestimmt die Gruppe. Überspringen fragt immer nach. Nach der letzten Antwort öffnet sich die Auswertung von selbst.
 - Spieler lassen sich durch langes Drücken und Ziehen in der Namensliste umsortieren.
 - **Fragenspiel:** Antwortzeit ist einstellbar (20 bis 90 Sekunden) und normalerweise aus. Diskussionszeit bis 15 Minuten, für große Runden.
+- **Namensauswahl (Fragenspiel):** Jede Frage nach jemandem aus der Runde bekommt die Namen der Mitspieler zum Antippen, nie ein Textfeld. Das gilt auch für eigene Decks.
 - **Leserunde (Fragenspiel, abschaltbar, normalerweise aus):** Vor der Antwortrunde geht das Handy einmal herum und jeder liest nur seine Frage.
 - **Bewerten (Fragenspiel):** Nach jeder Frage und beim Überspringen 1 bis 5 Sterne in einem Fenster, danach freiwillig eine Begründung. Die Bewertungen landen auf GitHub, damit Claude daraus lernt.
 - **Imposter:** keine Diskussionszeit, dafür Antwortzeit pro Wort mit denselben Stufen wie im Fragenspiel, höchstens 90 Sekunden. Tippen aufs Display = der Nächste. Feste Rundenzahl oder beliebig viele, danach Voting.
