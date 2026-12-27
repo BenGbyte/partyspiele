@@ -25,15 +25,27 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
 
   // Ein alter Spielstand muss jedes Update überstehen
   await page.addInitScript(() => {
-    if (!localStorage.partyspiele1) localStorage.partyspiele1 = JSON.stringify({ v: 2, players: ['Ada', 'Ben', 'Cem', 'Dia'].map((name, i) => ({ id: 'p' + i, name, hat: i })), scores: { p0: 3 }, own: [{ id: 'own:abc', type: 'q', name: 'Mein Deck', items: [['A?', 'B?']] }] });
+    if (!localStorage.partyspiele1) localStorage.partyspiele1 = JSON.stringify({ v: 2, players: ['Ada', 'Ben', 'Cem', 'Dia'].map((name, i) => ({ id: 'p' + i, name, hat: i })), scores: { p0: 3 }, turn: 120, timer: 3, own: [{ id: 'own:abc', type: 'q', name: 'Mein Deck', items: [['A?', 'B?']] }] });
   });
   await page.goto(SEITE); await warte(700);
-  assert.deepStrictEqual(await page.evaluate(() => [S.players.map(p => p.name).join(), S.scores.p0, S.own[0].name]), ['Ada,Ben,Cem,Dia', 3, 'Mein Deck']);
+  assert.deepStrictEqual(await page.evaluate(() => [S.players.map(p => p.name).join(), S.scores.p0, S.own[0].name, S.turn, S.timer]), ['Ada,Ben,Cem,Dia', 3, 'Mein Deck', 90, 3]);
   ok('Alter Spielstand bleibt');
 
   for (const spiel of ['q', 'w']) {
     await tippe(A + `[data-act=game][data-arg=${spiel}]`);
+    if (spiel == 'q') await page.evaluate(() => { S.q.read = true });
     await tippe(A + '[data-act=start]');
+    if (spiel == 'q') {
+      for (let i = 0; i < 4; i++) {
+        assert.equal(await page.evaluate(() => R.phase), 'read');
+        await tippe(A + '.ps:not(.done) >> nth=0');
+        await halte('.hold:not([inert])');
+        assert.equal(await page.locator(A + '#ans, ' + A + '.pick').count(), 0);
+        await tippe(A + '[data-act=done]');
+      }
+      assert.deepStrictEqual(await page.evaluate(() => [V, R.phase, R.players.some(p => p.done)]), ['pass', 'ans', false]);
+      ok('Leserunde vor der Antwortrunde');
+    }
     for (let i = 0; i < 4; i++) {
       await tippe(A + '.ps:not(.done) >> nth=0');
       await halte('.hold:not([inert])');
@@ -50,6 +62,15 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     }
     assert.equal(await ansicht(), 'voted');
     await halte(A + '.red');
+    if (spiel == 'w') {
+      assert.equal(await ansicht(), 'guess');
+      const vorher = await page.evaluate(() => { const p = R.players.find(p => p.imp); return S.scores[p.id] || 0 });
+      await page.fill('#tipp', await page.evaluate(() => ' ' + R.crew.toUpperCase() + ' ')); await tippe(A + '[data-act=guess]');
+      const stand = () => page.evaluate(() => { const p = R.players.find(p => p.imp); return [R.hit, S.scores[p.id] || 0] });
+      assert.deepStrictEqual(await stand(), [true, vorher + 1]);
+      await tippe(A + '[data-act=judge]'); assert.deepStrictEqual(await stand(), [false, vorher]);
+      ok('Imposter errät das Wort');
+    }
     assert.equal(await ansicht(), 'reveal');
     ok((spiel == 'q' ? 'Fragenspiel' : 'Imposter') + ' von Start bis Auflösung');
 
@@ -58,6 +79,30 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     ok('Aussortiertes kommt nicht wieder');
     await tippe(A + '[data-act=back]'); await tippe(A + '[data-act=back]');
   }
+
+  // Tippfehler gelten, andere Wörter nicht
+  assert.deepStrictEqual(await page.evaluate(() => [['döner', 'Döner'], ['Doener', 'Döner'], ['fux', 'Fuchs'], ['t shirt', 'T-Shirt'], ['Weinachts-makt', 'Weihnachtsmarkt'], ['Ritmus', 'Rhythmus'], ['Pizza', 'Döner'], ['Butter', 'Mutter'], ['Koffer', 'Käfer']].map(x => erraten(...x))), [true, true, true, true, true, true, false, false, false]);
+  ok('Worterraten verzeiht Schreibfehler');
+
+  // Spieler verschieben: Finger liegen lassen, dann ziehen. Kurzes Tippen wählt weiter das Namensfeld aus
+  await tippe(A + '[data-act=game][data-arg=q]');
+  const cdp = await page.context().newCDPSession(page), finger = (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type == 'touchEnd' ? [] : [{ x, y }] });
+  const mitte = async i => { const b = await page.locator(A + '.pl').nth(i).boundingBox(); return [b.x + b.width * .35, b.y + b.height / 2] };
+  const namen = () => page.evaluate(() => S.players.map(p => p.name).join());
+  const zieh = async (von, nach, warten) => {
+    const [x, y] = await mitte(von), [u, v] = await mitte(nach);
+    await finger('touchStart', x, y); await warte(warten);
+    for (let i = 1; i <= 8; i++) { await finger('touchMove', x + (u - x) * i / 8, y + (v - y) * i / 8); await warte(30) }
+    await finger('touchEnd'); await warte(600);
+  };
+  await zieh(0, 3, 600); assert.equal(await namen(), 'Ben,Cem,Dia,Ada');
+  await zieh(3, 1, 600); assert.equal(await namen(), 'Ben,Ada,Cem,Dia');
+  await zieh(0, 3, 60); assert.equal(await namen(), 'Ben,Ada,Cem,Dia');
+  assert.deepStrictEqual(await page.evaluate(() => [...document.querySelectorAll('.screen:not([inert]) .pl input')].map(i => i.value).join()), 'Ben,Ada,Cem,Dia');
+  await page.touchscreen.tap(...await mitte(2)); await warte(500);
+  assert.equal(await page.evaluate(() => document.activeElement.value), 'Cem');
+  await tippe(A + '[data-act=back]');
+  ok('Spieler lassen sich verschieben');
 
   // Runde fortsetzen: mitten beim Weitergeben, in der Diskussion und im Voting
   for (const [von, nach] of [['card', 'pass'], ['talk', 'talk'], ['vote', 'pass']]) {
@@ -79,9 +124,9 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     const raus = await page.evaluate(async t => {
       S.theme = t; theme(); const o = [], ruhe = () => new Promise(r => setTimeout(r, 700));
       G = 'q'; S.q.decks = ['q:schwarz'];
-      for (const v of ['home', 'settings', 'setup', 'decks']) { go(v); await ruhe(); if (document.querySelector('.screen:not([inert])').scrollWidth > innerWidth + 1) o.push(v) }
+      for (const v of ['home', 'join', 'lobby', 'settings', 'setup', 'decks']) { go(v); await ruhe(); if (document.querySelector('.screen:not([inert])').scrollWidth > innerWidth + 1) o.push(v) }
       deal(); const lang = DECKS.q.flatMap(d => d.items).sort((a, b) => b[0].length - a[0].length)[0]; [R.crew, R.imp] = lang; R.who = false;
-      for (const v of ['pass', 'card', 'talk', 'reveal']) { go(v); await ruhe(); if (document.querySelector('.screen:not([inert])').scrollWidth > innerWidth + 1) o.push(v) }
+      for (const v of ['pass', 'card', 'talk', 'guess', 'reveal']) { go(v); await ruhe(); if (document.querySelector('.screen:not([inert])').scrollWidth > innerWidth + 1) o.push(v) }
       R = null; go('home'); return o;
     }, theme);
     assert.deepStrictEqual(raus, [], `${width}x${height} ${theme}`);
@@ -101,8 +146,10 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     await ios.goto(SEITE); await ios.waitForTimeout(700);
     const stellen = {
       ans: () => { G = 'q'; deal(); R.who = false; R.cur = 0; go('card') },
+      tipp: () => { G = 'w'; deal(); go('guess') },
       add: () => { S.players = Array.from({ length: 9 }, (_, i) => ({ id: 'x' + i, name: 'Spieler ' + i, hat: i })); go('setup') },
       f1: () => { S.own = [{ id: 'own:t', type: 'q', name: 'Test', items: [] }]; U.own = S.own[0]; go('own') },
+      ncode: () => { U.jc = ''; go('join') },
       code: () => open('code'),
     };
     for (const [id, hin] of Object.entries(stellen)) for (const schub of [0, taste - 40, taste]) {

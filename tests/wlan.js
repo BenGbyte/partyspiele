@@ -38,6 +38,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     if (await p.evaluate(() => G == 'q')) await (await p.evaluate(() => R.who) ? tippe(p, A + '.pick >> nth=0') : p.fill('#ans', 'Antwort ' + n));
     await tippe(p, A + '[data-act=answer]');
   };
+  const lese = async (p, n) => { await name(p, n); await bis(p, 'hold'); await warte(500); await halte(p, '.hold:not([inert])'); await bis(p, 'card'); await tippe(p, A + '[data-act=done]') };
   const waehle = async (p, n) => {
     await name(p, n); await bis(p, 'hold'); await warte(500); await halte(p, '.hold:not([inert])'); await bis(p, 'vote');
     const k = await p.evaluate(() => picks()); for (let i = 0; i < k; i++) await tippe(p, A + `.pick >> nth=${i}`); await tippe(p, A + '[data-act=cast]');
@@ -45,7 +46,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   const bild = (p, n) => process.env.BILDER && p.screenshot({ path: path.join(process.env.BILDER, n + '.png') });
 
   const host = await handy('Host'), a = await handy('A', 359, 802), b = await handy('B', 320, 568), alle = [host, a, b];
-  await host.evaluate(() => { S.players = ['Ada', 'Ben', 'Cem', 'Dia'].map((name, i) => ({ id: 'p' + i, name, hat: i })); S.q.skip = true; save() });
+  await host.evaluate(() => { S.players = ['Ada', 'Ben', 'Cem', 'Dia'].map((name, i) => ({ id: 'p' + i, name, hat: i })); S.q.skip = S.q.read = true; save() });
   await a.evaluate(() => { S.players[0].name = 'Privat'; save() });
   await bild(a, 'start');
   await tippe(host, A + '[data-game=q]'); await tippe(host, A + '[data-act=netz]'); await host.waitForFunction(() => N.st == 'da');
@@ -73,6 +74,11 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     assert.equal(await zweiter.locator(A + '.ps.done:has-text("Ben")').count(), 1);
     await tippe(erster, A + '[data-act=back]'); await warte(400);
     assert.equal(await zweiter.locator(A + '.ps.done').count(), 0);
+    if (spiel == 'q') {
+      await Promise.all([lese(host, 'Dia'), lese(a, 'Cem'), lese(b, 'Ben')]); await lese(a, 'Ada');
+      for (const p of alle) await p.waitForFunction(() => R.phase == 'ans' && V == 'pass'); await warte(700); await bild(a, 'antwortrunde');
+      ok('q: Leserunde auf mehreren Handys');
+    }
     // Gleichzeitig antworten, ein Handy übernimmt zwei Namen
     await Promise.all([antworte(host, 'Ada'), antworte(a, 'Ben'), antworte(b, 'Cem')]); await warte(300);
     await bild(b, 'warten-' + spiel);
@@ -86,11 +92,18 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     await tippe(host, A + '[data-act=toVote]'); for (const p of alle) await bis(p, 'pass'); await warte(500);
     await Promise.all([waehle(host, 'Ada'), waehle(a, 'Ben'), waehle(b, 'Cem')]); await bild(a, 'voting-' + spiel); await waehle(a, 'Dia');
     for (const p of alle) await bis(p, 'voted'); await warte(700);
-    await halte(host, A + '.red'); for (const p of alle) await bis(p, 'reveal'); await warte(900); await bild(a, 'aufloesung-' + spiel);
-    const texte = await Promise.all(alle.map(p => p.evaluate(() => document.querySelector('.screen:not([inert]) .main').innerText))); assert(texte[0] == texte[1] && texte[1] == texte[2]);
+    await halte(host, A + '.red');
+    if (spiel == 'w') {
+      for (const p of alle) await bis(p, 'guess'); await warte(700); await bild(b, 'erraten');
+      await b.fill('#tipp', await host.evaluate(() => R.crew.toLowerCase())); await tippe(b, A + '[data-act=guess]');
+      assert(await host.evaluate(() => R.hit)); ok('w: Imposter errät das Wort auf dem eigenen Handy');
+    }
+    for (const p of alle) await bis(p, 'reveal'); await warte(900); await bild(a, 'aufloesung-' + spiel);
+    const texte = await Promise.all(alle.map(p => p.evaluate(() => document.querySelector('.screen:not([inert]) .main').innerText.replace(/Doch (falsch|richtig)/, '').replace(/\s+/g, ' ')))); assert(texte[0] == texte[1] && texte[1] == texte[2]);
     ok(spiel + ': Voting und Auflösung auf allen Handys gleich');
   }
   // Spieler während der Runde dazu und weg
+  await host.evaluate(() => { S.q.read = false; save() });
   await tippe(host, A + '[data-act=start]'); for (const p of alle) await bis(p, 'pass'); await warte(500);
   await tippe(host, A + '[data-arg=net]'); await host.fill('#nadd', 'Eva'); await tippe(host, '.sheet [data-act=mitRein]'); await warte(300); await bild(host, 'mitspieler');
   assert.equal(await a.locator(A + '.ps').count(), 5);

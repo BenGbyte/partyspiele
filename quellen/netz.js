@@ -7,13 +7,13 @@ const N={role:'',st:'',code:'',me:'h',peer:null,conn:null,devs:new Map,pl:[],sc:
 const netz=()=>!!N.role,gast=()=>N.role=='g',punkte=()=>gast()?N.sc:S.scores;
 const nDevs=()=>[...N.devs.values()].filter(d=>d.c).length;
 const ziffern=()=>String(100000+rnd(900000));
-/* Gemeinsamer Stand: 'lobby', 'l:' + Phase (Namensliste), 'talk', 'voted' oder 'reveal' */
-const lage=()=>!R||!inGame()&&V!='reveal'?'lobby':['talk','voted','reveal'].includes(V)?V:'l:'+R.ph;
+/* Gemeinsamer Stand: 'lobby', 'l:' + Phase (Namensliste), 'talk', 'voted', 'guess' oder 'reveal' */
+const lage=()=>!R||!inGame()&&V!='reveal'?'lobby':['talk','voted','guess','reveal'].includes(V)?V:'l:'+R.phase;
 const snap=()=>({t:'s',nv:NV,g:G,st:lage(),r:R&&{...R,cur:0,aend:0,open:false,lt:0},sc:S.scores,pl:S.players.map(pname),now:Date.now()});
 let pt=0;const push=()=>{if(N.role=='h'&&!pt)pt=setTimeout(()=>{pt=0;const s=snap();for(const d of N.devs.values())raus_(d.c,s)},20)};
 const raus_=(c,m)=>{try{if(c&&c.open)c.send(m)}catch(e){}};
-const melde=(t,o={})=>raus_(N.conn,{t,rid:R&&R.rid,ph:R&&R.ph,...o});
-const sende=(id,o)=>{const m={rid:R.rid,ph:R.ph,id,...o,at:Date.now()};N.sent.set(id,m);raus_(N.conn,m)};
+const melde=(t,o={})=>raus_(N.conn,{t,rid:R&&R.rid,ph:R&&R.phase,...o});
+const sende=(id,o)=>{const m={rid:R.rid,ph:R.phase,id,...o,at:Date.now()};N.sent.set(id,m);raus_(N.conn,m)};
 const netUi=()=>{if(sheets.some(s=>s.n=='net')||V=='setup'||V=='join')refresh();
  let b=$('#netz');const an=gast()&&N.st=='weg';if(an&&!b){b=mk('<div id="netz" role="status">Verbindung unterbrochen. Neuer Versuch …</div>');document.body.append(b)}else if(!an&&b)b.remove()};
 function trenne(){const p=N.peer;N.peer=N.conn=null;if(p)try{p.destroy()}catch(e){}}
@@ -33,18 +33,19 @@ function hoste(code){trenne();N.role='h';N.me='h';N.neu=!code&&!N.code;N.code=co
 function frei(dev){if(!R)return;let x=false;for(const p of R.players)if(p.lock==dev){p.lock='';x=true}if(x)geaendert()}
 const geaendert=()=>{if(V=='pass')refresh();else push()};
 function vonGast(dev,m){
- if(!R||m.rid!==R.rid||m.ph!==R.ph)return push();
+ if(!R||m.rid!==R.rid||m.ph!==R.phase)return push();
  const p=R.players.find(x=>x.id==m.id),liste=lage().startsWith('l:'),darf=p&&liste&&!fertig(p)&&(!p.lock||p.lock==dev);
  if(m.t=='nimm'){if(darf){for(const x of R.players)if(x.lock==dev)x.lock='';p.lock=dev}return geaendert()}
  if(m.t=='frei')return frei(dev);
- if(m.t=='ans'&&darf&&!R.ph){p.ans=str(m.ans,140);p.done=true;p.lock='';return vorbei()||geaendert()}
- if(m.t=='cast'&&darf&&R.ph=='vote'){const v=Array.isArray(m.sel)?[...new Set(m.sel)].filter(x=>x!=p.id&&R.players.some(y=>y.id==x)):[];if(v.length!=picks())return push();R.votes[p.id]=v;p.lock='';return vorbei()||geaendert()}
- if(m.t=='skip'&&liste&&!R.ph){closeAll();if(deal()){go('pass','back');toast(neuT())}return}
+ if(m.t=='ans'&&darf&&R.phase!='vote'){if(R.phase=='read')p.read=true;else{p.ans=str(m.ans,140);p.done=true}p.lock='';return vorbei()||geaendert()}
+ if(m.t=='cast'&&darf&&R.phase=='vote'){const v=Array.isArray(m.sel)?[...new Set(m.sel)].filter(x=>x!=p.id&&R.players.some(y=>y.id==x)):[];if(v.length!=picks())return push();R.votes[p.id]=v;p.lock='';return vorbei()||geaendert()}
+ if(m.t=='skip'&&liste&&R.phase!='vote'){closeAll();if(deal()){go('pass','back');toast(neuT())}return}
  if(m.t=='next'&&V=='talk'&&G=='w'&&m.k==ringK())return A.next();
+ if(m.t=='tipp'&&V=='guess'&&str(m.v,60))return tippe(m.v);
  push()}
 const ringK=()=>R.t+'/'+R.go,neuT=()=>G=='q'?'Neue Frage für alle':'Neues Wort für alle';
 /* Sind alle fertig, geht es auf jedem Handy gleichzeitig weiter */
-function vorbei(){if(!R.players.every(fertig))return false;closeAll();if(R.ph=='vote')go('voted','burst');else{if(S.timer)R.end=Date.now()+S.timer*6e4;go('talk','burst')}return true}
+function vorbei(){if(!R.players.every(fertig))return false;closeAll();if(R.phase=='vote')go('voted','burst');else if(R.phase=='read'){R.phase='ans';go('pass','burst')}else{if(S.timer)R.end=Date.now()+S.timer*6e4;go('talk','burst')}return true}
 /* Mitspieler während der Runde entfernen oder dazunehmen */
 function mitRaus(id){if(nR()<=3)return toast('Mindestens 3 Spieler braucht ihr.');
  const j=R.players.findIndex(p=>p.id==id);if(j<0)return;const p=R.players[j],k=nR(),pos=R.t%k,rd=Math.floor(R.t/k),pj=(j-R.first+k)%k,zwei=picks();
@@ -55,7 +56,7 @@ function mitRaus(id){if(nR()<=3)return toast('Mindestens 3 Spieler braucht ihr.'
  save();if(!(V=='pass'&&vorbei()))refresh()}
 function mitRein(name){if(nP()>=20)return toast('Mehr als 20 passen nicht um ein Handy.');
  const h=S.players.map(p=>p.hat);let i=0;while(h.includes(i)&&i<23)i++;const p={id:uid(),name:str(name,18),hat:i};S.players.push(p);save();
- if(V=='pass'&&!R.ph)R.players.push({id:p.id,label:pname(p,nP()-1),hat:i,imp:false,done:false,ans:''});else toast(`${p.name} ist ab der nächsten Runde dabei`);refresh()}
+ if(V=='pass'&&R.phase!='vote')R.players.push({id:p.id,label:pname(p,nP()-1),hat:i,imp:false,read:false,done:false,ans:'',lock:''});else toast(`${p.name} ist ab der nächsten Runde dabei`);refresh()}
 /* ----- Gast ----- */
 function beitreten(code,neu=true){trenne();if(neu){let alt;try{alt=JSON.parse(localStorage.getItem(NKEY))}catch(e){}N.role='g';N.me=alt&&/^\w+$/.test(alt.me)?alt.me:uid();N.code=code;N.st='verb';N.since=Date.now();N.raw='';N.stage='';N.sent.clear()}
  N.try=Date.now();const p=N.peer=new Peer(PRE+'g-'+uid()+uid(),{config:ICE,debug:0});
@@ -69,23 +70,23 @@ function vonHost(m){
  if(m.nv!==NV){netAus();R=null;closeAll();if(V!='home')go('home','back');return toast('Bitte aktualisiert die App auf beiden Handys.')}
  N.last=Date.now();if(N.st!='da'){N.st='da';N.since=0;awake(true);try{localStorage.setItem(NKEY,JSON.stringify({code:N.code,me:N.me,at:Date.now()}))}catch(e){}netUi()}
  const{now,...rest}=m,raw=JSON.stringify(rest);
- if(m.r)for(const[id,x]of N.sent){const p=m.r.players.find(y=>y.id==id);if(x.rid!==m.r.rid||x.ph!==m.r.ph||!p)N.sent.delete(id);else if(!(x.ph=='vote'?m.r.votes[id]:p.done)&&Date.now()-x.at>1500){x.at=Date.now();raus_(N.conn,x)}}
+ if(m.r)for(const[id,x]of N.sent){const p=m.r.players.find(y=>y.id==id);if(x.rid!==m.r.rid||x.ph!==m.r.phase||!p)N.sent.delete(id);else if(!(x.ph=='vote'?m.r.votes[id]:x.ph=='read'?p.read:p.done)&&Date.now()-x.at>1500){x.at=Date.now();raus_(N.conn,x)}}
  if(raw==N.raw)return;N.raw=raw;
- const alt=R,st0=N.stage,r=m.r,d=Date.now()-now,gleich=alt&&r&&alt.rid==r.rid&&alt.ph==r.ph&&st0==m.st;
+ const alt=R,st0=N.stage,r=m.r,d=Date.now()-now,gleich=alt&&r&&alt.rid==r.rid&&alt.phase==r.phase&&st0==m.st;
  if(G!=m.g){G=m.g;document.body.dataset.game=G}
  N.stage=m.st;N.pl=m.pl;N.sc=m.sc;R=r;
  if(r){if(r.end)r.end+=d;if(r.tend)r.tend+=d;
   /* Eigene Antwort ist unterwegs: nicht noch einmal als frei zeigen */
-  for(const[id,x]of N.sent){const p=r.players.find(y=>y.id==id);if(x.t=='ans')p.done=true;else r.votes[id]=x.sel}
+  for(const[id,x]of N.sent){const p=r.players.find(y=>y.id==id);if(x.t=='ans')p[x.ph=='read'?'read':'done']=true;else r.votes[id]=x.sel}
   if(gleich){const me=alt.players[alt.cur];r.cur=me?r.players.findIndex(p=>p.id==me.id):0;r.aend=alt.aend;r.open=alt.open}}
  if(m.st=='lobby'){N.want='';if(V=='lobby')return refresh();closeAll();return go('lobby','up')}
  if(m.st.startsWith('l:')){
-  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll();N.want='';U.ans='';U.pick=null;U.sel=[];go('pass','up');if(neu)toast(neuT());return}
+  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll();N.want='';U.ans='';U.pick=null;U.sel=[];go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());return}
   if(V=='pass'){const p=N.want&&r.players.find(x=>x.id==N.want);
    if(p&&p.lock==N.me&&!fertig(p)){N.want='';r.cur=r.players.indexOf(p);return go('hold','up')}
    if(p&&(p.lock||fertig(p))){N.want='';toast(`${p.label} ist schon vergeben`)}return refresh()}
   const p=r.players[r.cur];if(!p||fertig(p)||p.lock!=N.me){closeAll();r.cur=0;go('pass','back')}return}
- if(!gleich||V!=m.st){closeAll();go(m.st,'burst');if(m.st=='reveal')setTimeout(confetti,D(420));return}
+ if(!gleich||V!=m.st){closeAll();U.ans='';go(m.st,'burst');if(m.st=='reveal')setTimeout(confetti,D(420));return}
  refresh();if(V=='talk'&&G=='w'&&alt.t!=r.t)A.hop()}
 /* Lebenszeichen und neue Versuche, auch nach gesperrtem Bildschirm */
 setInterval(()=>{const t=Date.now();

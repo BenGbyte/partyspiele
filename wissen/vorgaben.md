@@ -1,6 +1,6 @@
 # Vorgaben des Auftraggebers
 
-Gesammelt aus allen Rückmeldungen bis 26.12.2026. Wo sich Aussagen widersprechen, gilt die spätere.
+Gesammelt aus allen Rückmeldungen bis 27.12.2026. Wo sich Aussagen widersprechen, gilt die spätere.
 
 ## Fragen
 
@@ -60,9 +60,15 @@ Von Claude festgelegt: keine Pointen über den Holocaust, sexuelle Inhalte mit M
 - Eigene Decks legt man über das Plus in der Kategorienauswahl an. Import und Export sitzen im eigenen Deck.
 - Das Fragezeichen erklärt nur das gewählte Spiel. Beide Erklärungen zusammen gibt es nur in den Einstellungen.
 - Die Reihenfolge bestimmt die Gruppe. Überspringen fragt immer nach. Nach der letzten Antwort öffnet sich die Auswertung von selbst.
-- **Fragenspiel:** Antwortzeit ist einstellbar und normalerweise aus.
-- **Imposter:** keine Diskussionszeit, dafür Antwortzeit pro Wort bis 2 Minuten. Tippen aufs Display = der Nächste. Feste Rundenzahl oder beliebig viele, danach Voting.
-- **Voting in beiden Spielen:** Handy herumgeben, oben steht, wer wählt. Jeder wählt 2 Personen. Vorher keine Angabe, wie viele Imposter es gibt. Abschaltbar, gibt Punkte.
+- Spieler lassen sich durch langes Drücken und Ziehen in der Namensliste umsortieren.
+- **Fragenspiel:** Antwortzeit ist einstellbar (20 bis 90 Sekunden) und normalerweise aus. Diskussionszeit bis 15 Minuten, für große Runden.
+- **Leserunde (Fragenspiel, abschaltbar, normalerweise aus):** Vor der Antwortrunde geht das Handy einmal herum und jeder liest nur seine Frage.
+- **Imposter:** keine Diskussionszeit, dafür Antwortzeit pro Wort mit denselben Stufen wie im Fragenspiel, höchstens 90 Sekunden. Tippen aufs Display = der Nächste. Feste Rundenzahl oder beliebig viele, danach Voting.
+- **Wort erraten (Imposter):** Der Imposter darf das geheime Wort eintippen. Leerzeichen, Bindestriche, Groß- und Kleinschreibung und Rechtschreibfehler werden verziehen.
+- **WLAN-Modus:** Eine Runde auf mehreren Handys. Genau ein Host erstellt sie, trägt die Namen ein und kann jederzeit Namen entfernen oder hinzufügen. Ein Handy gehört nicht zu einem Namen: 9 Leute können auch mit 3 Handys spielen. Hat ein Gerät einen Namen angetippt, ist er auf allen anderen durchgestrichen. Sind alle Namen fertig, gehen alle Handys zusammen mit einer Animation weiter.
+- **Beitreten:** nach seinen Bildern vom 27.12.2026. Karte „Code von einem Freund?“ oben auf der Startseite, dann sechs Kästchen für den Code. Kein Namensfeld.
+- **Verbindung:** Er hat am 27.12.2026 den Weg über das Internet gewählt, damit auch iPhones Host sein können.
+- **Voting in beiden Spielen:** läuft wie das Antworten. Namen in beliebiger Reihenfolge antippen, halten, geheim wählen. Jeder wählt 2 Personen. Vorher keine Angabe, wie viele Imposter es gibt. Abschaltbar, gibt Punkte.
 - Updates: Knopf und automatisch.
 - App-Icon: Figur mit Kapuze (`symbole/app-icon.jpg`), fürs iPhone bewusst mit mehr Rand.
 - Für das iPhone gibt es nur die Web-App, keine eigene iPhone-App.
