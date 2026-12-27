@@ -17,6 +17,7 @@ Gesammelt aus allen Rückmeldungen bis 27.12.2026. Wo sich Aussagen widerspreche
 - **Spicy:** konkret, ohne Hemmungen, mit vielen Anspielungen. Zu offene, harmlose Fragen hat er bemängelt.
 - **Wirklich lustig und menschlich.** Seit 1.7 gilt: lieber weniger Fragen als eine lahme. „Wie viele Plätzchen isst du am Tag?“ ist sein Beispiel für eine Frage, die keiner beantworten kann und über die keiner lacht.
 - **Möglichst viele sollen sich angesprochen fühlen.** Nicht jeder hatte schon eine Beziehung, deshalb nie „Ex“, sondern „alte Flamme“.
+- **Stil wie bei „Finde den Imposter“** (gewünscht am 27.12.2026): kurze, direkte Fragen über einen selbst, ohne erfundene Szene, die man erst verstehen muss. Öffentlich gibt es von dort nur 13 Beispiele auf imposter-app.com, in allen Sprachen dieselben. Eine erneute Suche in Store-Texten, Rezensionen und Artikeln (27.12.2026) brachte keine weiteren. TikTok-Videos und Store-Bilder ließen sich nicht öffnen.
 - Zu jeder öffentlich sichtbaren Beispielfrage von „Finde den Imposter“ soll es ein eigenes Paar mit derselben Idee geben (seit 1.7.1 so). Nie wörtlich übernehmen.
 - Natürliches Deutsch mit deutschem Humor, nichts, was übersetzt klingt.
 - **Richtig Schwarzes, Ekliges und Explizites nur in den Kategorien ab 18** (am 26.12.2026 von ihm bestätigt, gilt auch für Wörter und Hinweise). Überall sonst frech und zweideutig.
