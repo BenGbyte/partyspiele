@@ -5,7 +5,8 @@ Q = pathlib.Path(__file__).resolve().parent
 DATEI = {'F': Q / 'fragen.txt', 'W': Q / 'woerter.txt'}
 TRENNER = {'F': ' | ', 'W': '|'}
 BEREICHE = {'klassiker', 'party', 'liebe', 'ab18', 'jung', 'boomer', 'popkultur', 'unterwegs', 'kopfkino', 'feste'}
-WER = 'Wer in dieser Gruppe'
+# Fragt nach jemandem aus der Runde, dann wählt man einen Namen. Dieselbe Regel steht in app.js (WER)
+WER = re.compile(r'''^(?:(?:an|auf|bei|für|gegen|hinter|mit|nach|neben|über|um|von|vor|zu)\s+)?(?:(?:wer|wen|wem|wessen)(?!\s+oder\s+was)\s.*?(?:\bhier\b|\b(?:von|unter)\s+(?:euch|uns)\b|\b(?:dieser|der|eurer|unserer)\s+(?:gruppe|runde)\b|\bam\s+tisch\b|\bim\s+raum\b)|welche[rmns]?\s+(?:von\s+(?:euch|uns)|mitspieler(?:in|n)?\s|(?:gegner|person)\s+(?:hier|von\s+euch|in\s+dieser)))''', re.I)
 JE = {'F': 50, 'W': 80}  # Einträge je Kategorie, Vorgabe: überall gleich viele
 teile = lambda z: [s.strip() for s in z.split('|')]
 
@@ -37,8 +38,8 @@ def pruefen():
                     fehler.append(wo + '  (braucht genau zwei Teile)')
                     continue
                 if art == 'F':
-                    if t[0].startswith(WER) != t[1].startswith(WER):
-                        fehler.append(wo + f'  (nur eine Seite beginnt mit „{WER}“)')
+                    if bool(WER.match(t[0].strip())) != bool(WER.match(t[1].strip())):
+                        fehler.append(wo + f'  (nur eine Seite fragt nach jemandem aus der Runde)')
                     for s in t:
                         if not s.endswith(('?', '“')):
                             fehler.append(wo + '  (Fragezeichen fehlt)')

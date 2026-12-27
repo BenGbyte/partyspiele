@@ -38,7 +38,7 @@ Wort|Hinweis                 (woerter.txt)
 - Bereiche: klassiker, party, liebe, ab18, jung, boomer, popkultur, unterwegs, kopfkino, feste.
 - Kennungen nicht ändern, sonst geht die gespeicherte Auswahl der Nutzer verloren.
 - Fragen enden mit `?` oder `“`, höchstens etwa 88 Zeichen, keine doppelt.
-- „Wer in dieser Gruppe“ steht am Anfang beider Seiten oder keiner. Dann wählt man einen Spieler, statt zu tippen.
+- Fragt eine Seite nach jemandem aus der Runde („Wer in dieser Gruppe“, „Wen hier“, „Mit wem von euch“ und Ähnliches), muss die andere das auch tun. Dann wählt man einen Spieler, statt zu tippen. Die Regel dafür heißt `WER` und steht gleich in `app.js` und `texte.py`.
 
 `python3 quellen/texte.py`:
 - `pruefen` meldet Fehler und zählt je Kategorie.
