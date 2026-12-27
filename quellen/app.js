@@ -11,7 +11,7 @@ const GAME={q:'Fragenspiel',w:'Imposter'},WHO='Wer in dieser Gruppe',KEY='partys
 /* ===== Speicher ===== */
 const uid=()=>Math.random().toString(36).slice(2,9);
 const cfg=know=>({mode:'fest',n:1,w:{},show:false,know,each:false,skip:false,cat:false,hint:false,nofirst:false,read:false,guess:true,decks:[...START[know?'w':'q']]});
-const fresh=()=>({v:2,players:[0,1,2].map(i=>({id:uid(),name:'',hat:i})),recent:[],groups:[],q:cfg(false),w:cfg(true),timer:0,answer:0,turn:0,rounds:2,vote:true,calm:false,upd:true,scores:{},theme:'dark',vib:true,seen:{},ban:{},own:[]});
+const fresh=()=>({v:2,players:[0,1,2].map(i=>({id:uid(),name:'',hat:i})),recent:[],groups:[],q:cfg(false),w:cfg(true),timer:0,answer:0,turn:0,rounds:2,vote:true,calm:false,upd:true,scores:{},theme:'dark',vib:true,seen:{},ban:{},own:[],bew:true,rate:[]});
 /* Auswahl für die Zeiten. Ältere Werte rutschen beim Laden auf den nächstliegenden, bei Gleichstand auf den längeren. */
 const ZEIT={answer:[0,20,40,60,90],turn:[0,20,40,60,90],timer:[0,2,3,5,10,15]};
 const nah=(l,x)=>x>0?l.slice(1).reduce((a,b)=>Math.abs(b-x)<=Math.abs(a-x)?b:a):0;
@@ -19,7 +19,7 @@ const str=(x,n)=>typeof x=='string'?x.trim().slice(0,n):'';
 function cleanDeck(d){if(!d||(d.type!='q'&&d.type!='w')||!Array.isArray(d.items))return null;
  return{id:/^own:\w+$/.test(d.id)?d.id:'own:'+uid(),type:d.type,name:str(d.name,30)||'Eigenes Deck',items:d.items.filter(Array.isArray).map(i=>{const a=i.slice(0,3).map(x=>str(x,200));return d.type=='w'?[a[0],(a.length>2?a[2]:a[1])||'']:[a[0],a[1]]}).filter(i=>i[0]&&(i[1]||d.type=='w')).slice(0,500)}}
 function load(o){const s=fresh();if(!o||typeof o!='object')return s;
- for(const k of['timer','answer','turn','rounds','vote','theme','vib','calm','upd'])if(typeof o[k]==typeof s[k])s[k]=o[k];
+ for(const k of['timer','answer','turn','rounds','vote','theme','vib','calm','upd','bew'])if(typeof o[k]==typeof s[k])s[k]=o[k];
  for(const k in ZEIT)s[k]=nah(ZEIT[k],s[k]);
  if(!['dark','light','auto'].includes(s.theme))s.theme='dark';
  for(const g of['q','w'])if(o[g]&&typeof o[g]=='object'){for(const k in s[g])if(typeof o[g][k]==typeof s[g][k]&&o[g][k]!==null)s[g][k]=o[g][k];s[g].decks=Array.isArray(s[g].decks)?s[g].decks.filter(x=>typeof x=='string'):[];s[g].n=Math.max(1,Math.round(s[g].n)||1);if(!['fest','zufall','chaos','eigen'].includes(s[g].mode))s[g].mode='fest'}
@@ -27,6 +27,7 @@ function load(o){const s=fresh();if(!o||typeof o!='object')return s;
  if(Array.isArray(o.recent))s.recent=o.recent.map(x=>str(x,18)).filter(Boolean).slice(0,14);
  if(Array.isArray(o.groups))s.groups=o.groups.filter(x=>x&&Array.isArray(x.players)).map(x=>({id:uid(),players:x.players.map(y=>str(y,18)).slice(0,20)})).filter(x=>x.players.length>2);
  if(Array.isArray(o.own))s.own=o.own.map(cleanDeck).filter(Boolean);
+ if(Array.isArray(o.rate))s.rate=o.rate.filter(x=>x&&typeof x=='object'&&str(x.q,410)&&x.s>=1&&x.s<=5).map(x=>({q:str(x.q,410),k:str(x.k,30),s:Math.round(x.s),w:str(x.w,200),f:x.f==1||x.f==2?x.f:0})).slice(-500);
  if(o.v!==2){s.w.hint=false;s.w.know=true}
  if(o.scores&&typeof o.scores=='object')for(const k in o.scores)if(Number.isFinite(o.scores[k]))s.scores[k]=o.scores[k];
  for(const g of['q','w']){const all=[...s.own.filter(d=>d.type==g),...DECKS[g]].map(d=>d.id),d=[...new Set(s[g].decks)].filter(x=>all.includes(x)).slice(0,MAX);s[g].decks=d.length?d:[...START[g]]}
@@ -104,7 +105,7 @@ VIEW.home=()=>`<div class="screen"><div class="homehead"><h1>Partyspiele</h1><bu
 const row=(act,arg,t,v='',cls='')=>`<button class="ln tap ${cls}" data-act="${act}" data-arg="${arg}"><b>${t}</b>${v?`<span>${v}</span>`:''}${cls=='red2'?'':ic('next')}</button>`;
 const rowT=(k,on,t,sub)=>`<button class="ln tap${on?' on':''}" data-act="tog" data-arg="${k}" role="switch" aria-checked="${!!on}"><div><b>${t}</b>${sub?`<small>${sub}</small>`:''}</div><i class="sw2"></i></button>`;
 VIEW.settings=()=>{const T=[['dark','Dunkel'],['light','Hell'],['auto','System']],n=S.own.length;return`<div class="screen"><div class="head"><button class="round tap" data-act="back" aria-label="Zurück">${ic('back')}</button><h1>Einstellungen</h1></div><div class="main">
-<div class="lab" style="margin-top:0"><span>Spiel</span></div><div class="grp">${row('how','','So wird gespielt')}${row('sheet','mine','Deine eigenen Fragen und Wörter',n?String(n):'')}${row('sheet','code','Deck von Freunden importieren')}</div>
+<div class="lab" style="margin-top:0"><span>Spiel</span></div><div class="grp">${row('how','','So wird gespielt')}${row('sheet','mine','Deine eigenen Fragen und Wörter',n?String(n):'')}${row('sheet','code','Deck von Freunden importieren')}${rowT('bew',S.bew,'Fragen bewerten','1 bis 5 Sterne nach jeder Frage')}${S.rate.length?row('sheet','rates','Bewertungen abschicken',String(S.rate.length)):''}</div>
 <div class="lab"><span>Aussehen</span></div><div class="grp"><div class="ln col"><b>Design</b><div class="seg in"><i style="width:calc((100% - 8px)/3);transform:translateX(${T.findIndex(x=>x[0]==S.theme)*100}%)"></i>${T.map(([k,t])=>`<button class="tap${S.theme==k?' on':''}" data-act="theme" data-arg="${k}">${t}</button>`).join('')}</div></div>${rowT('calm',S.calm,'Bewegung reduzieren','Weniger Animationen in der ganzen App')}${navigator.vibrate?rowT('vib',S.vib,'Vibration','Beim Halten und Antippen'):''}</div>
 <div class="lab"><span>Daten</span></div><div class="grp">${row('export','','Sicherung speichern')}${row('import','','Sicherung einspielen')}${row('unseen','','Gespielte Fragen zurücksetzen')}${Object.keys(S.ban).length?row('sheet','bans','Aussortiert',String(Object.keys(S.ban).length)):''}${row('sheet','stored','Was gespeichert wird')}${row('wipe','','Meine Daten löschen','','red2')}</div>${appRows()}</div></div>`};
 const HOW={q:['Einer von euch hat eine andere Frage bekommen.','Die Crew bekommt eine Frage. Der Imposter eine andere.','Alle schreiben heimlich eine Antwort.','Erklärt eure Antworten und stimmt dann ab.'],w:['Alle kennen das Wort. Außer einem.','Alle sehen dasselbe Wort. Der Imposter nicht.','Nennt reihum ein Wort, das zum geheimen Wort passt.','Stimmt gemeinsam ab. Liegt ihr falsch, gewinnt der Imposter.','Zum Schluss darf der Imposter das Wort erraten.']};
@@ -214,8 +215,13 @@ SH.extra=()=>top_('Spielregeln')+`<div class="body">${G=='q'?`<div class="lab" s
 ${tog('vote',S.vote,'vote','Voting mit Punkten',S.vote?'Crew: 1 Punkt für jeden richtig getippten Imposter. Imposter: 2 Punkte, wenn er nicht gewählt wird.':'Aus: Ihr diskutiert nur, das Handy zählt nichts.')}
 ${S.vote&&Object.values(S.scores).some(Boolean)?`<div data-key="sc">${[...S.players].map((p,i)=>[pname(p,i),S.scores[p.id]||0]).sort((a,b)=>b[1]-a[1]).map(([n,v])=>`<div class="rw"><b>${esc(n)}</b><i>${v}</i></div>`).join('')}<button class="txt tap" style="display:block;margin:4px auto 10px" data-act="zero">Punkte zurücksetzen</button></div>`:''}
 <hr style="margin:10px 0 20px">${togs()}</div>`;
-SH.stored=()=>top_('Was gespeichert wird')+`<div class="body"><p class="note" style="margin:0">Spielernamen, Gruppen, Punkte, deine Einstellungen, eigene Decks und welche Fragen ihr schon hattet oder aussortiert habt. Eine laufende Runde wird nur gemerkt, bis sie vorbei ist. Alles bleibt nur auf diesem Gerät, nichts davon geht ins Internet. Die App fragt nur auf GitHub nach, ob es eine neue Version gibt.</p></div>`;
+SH.stored=()=>top_('Was gespeichert wird')+`<div class="body"><p class="note" style="margin:0">Spielernamen, Gruppen, Punkte, deine Einstellungen, eigene Decks, eure Bewertungen und welche Fragen ihr schon hattet oder aussortiert habt. Eine laufende Runde wird nur gemerkt, bis sie vorbei ist. Alles bleibt auf diesem Gerät. Nur Bewertungen kannst du selbst abschicken, die sind dann öffentlich. Sonst fragt die App nur auf GitHub nach, ob es eine neue Version gibt.</p></div>`;
 SH.bans=()=>top_('Aussortiert')+`<div class="body"><p class="note">Das kommt nicht mehr dran. Tippe auf das X, um etwas zurückzuholen.</p>${Object.entries(S.ban).map(([k,t])=>{const[a,b]=t.split(' | ');return`<div class="pair" data-key="b${k}"><div style="flex:1;min-width:0"><b>${esc(a)}</b>${b?`<span>${esc(b)}</span>`:''}</div><button class="ib tap" data-act="unban" data-arg="${k}" aria-label="Zurückholen">${ic('x')}</button></div>`}).join('')}${Object.keys(S.ban).length?`<button class="btn sm pl2 tap" data-act="copyBans">${ic('copy')}Liste kopieren</button>`:''}</div>`;
+/* Bewerten: U.rate gehört zum offenen Fenster. Beim Überspringen steht das Paar absichtlich nicht da, sonst wäre es verraten. */
+SH.rate=()=>{const r=U.rate;return top_(r.skip?'Frage überspringen?':'Wie war die Frage?','')+`<div class="body">${r.skip?`<p class="note">Alle bekommen eine neue Frage, und ihr fangt wieder von vorn an.${r.own?'':' Wie fandest du diese?'}</p>`:`<div class="qs cr">${r.q.split(' | ').map(esc).join('<hr>')}</div>`}
+${r.own?'':`<div class="stars" role="group" aria-label="Sterne">${[1,2,3,4,5].map(i=>`<button class="tap${i<=r.s?' on':''}" data-act="star" data-arg="${i}" aria-pressed="${i==r.s}" aria-label="${i} ${i>1?'Sterne':'Stern'}">${ic('star')}</button>`).join('')}</div>${r.s?`<input class="field" data-key="why" id="why" value="${esc(r.w)}" placeholder="Warum? (freiwillig)" maxlength="200" autocomplete="off" enterkeyhint="done">`:''}`}
+<div class="rowb">${r.skip?'<button class="btn sm pl2 tap" data-act="close">Abbrechen</button>':''}<button class="btn sm tap${r.s||r.skip?'':' pl2'}" data-keep data-act="rated">${r.skip?'Überspringen':r.s?'Speichern und weiter':'Ohne Bewertung weiter'}</button></div></div>`};
+SH.rates=()=>top_('Bewertungen')+`<div class="body"><p class="note">Schick sie an GitHub, damit die Fragen besser werden. Dafür brauchst du dort ein Konto. Dort kann sie jeder lesen, also keine Namen in die Begründung schreiben.</p>${S.rate.length?`<button class="btn sm tap" data-act="rateHub">${ic('up')}Auf GitHub abschicken</button><div class="rowb" style="margin:10px 0 18px"><button class="btn sm pl2 tap" data-act="rateOut" data-arg="copy">${ic('copy')}Kopieren</button>${(navigator.share||APK())&&!EMB?`<button class="btn sm pl2 tap" data-act="rateOut" data-arg="send">${ic('share')}Teilen</button>`:''}</div>`:'<p class="note">Gerade ist nichts offen.</p>'}${S.rate.map((x,i)=>`<div class="pair"><div style="flex:1;min-width:0"><b>${'★'.repeat(x.s)} ${esc(x.q.split(' | ')[x.f==2?1:0])}</b>${x.w?`<span>${esc(x.w)}</span>`:''}</div><button class="ib tap" data-act="unrate" data-arg="${i}" aria-label="Löschen">${ic('x')}</button></div>`).reverse().join('')}</div>`;
 SH.groups=()=>{const now=S.players.map(p=>p.name.trim()).filter(Boolean),ok=now.length>2,same=S.groups.some(g=>g.players.join('|')==now.join('|'));return top_('Gruppen')+`<div class="body">${S.groups.map(g=>`<div class="item" data-key="g${g.id}"><button class="tap" data-act="loadGroup" data-arg="${g.id}">${g.players.length} Spieler<small>${esc(g.players.join(', '))}</small></button><button class="ib tap" data-act="delGroup" data-arg="${g.id}" aria-label="Löschen">${ic('trash')}</button></div>`).join('')}${same?'':`<button class="savg tap" data-key="save" data-act="saveGroup" ${ok?'':'disabled'}><i class="sq">${ic('plus')}</i><div><b>${ok?`Diese ${now.length} Spieler speichern`:'Diese Spieler speichern'}</b><small>${ok?esc(now.join(', ')):'Erst mindestens 3 Namen eintragen'}</small></div></button>`}<button class="txt tap" data-key="ng" style="display:flex;align-items:center;gap:10px;margin:12px auto 0" data-act="newGroup">${ic('plus')}Neue Gruppe</button></div>`};
 SH.mine=()=>top_('Deine eigenen')+`<div class="body">${S.own.map(d=>`<div class="item" data-key="${d.id}"><button class="tap" data-act="editDeck" data-arg="${d.id}">${esc(d.name)}<small>${GAME[d.type]} · ${d.items.length} ${d.type=='q'?(d.items.length==1?'Fragenpaar':'Fragenpaare'):(d.items.length==1?'Wort':'Wörter')}</small></button><span style="color:var(--mut);padding-right:8px">${ic('next')}</span></div>`).join('')||'<p class="note">Schreib eigene Fragen oder Wörter. Fertige Decks kannst du als Code an Freunde schicken.</p>'}<div class="rowb"><button class="btn sm tap" data-act="newDeck" data-arg="q">${ic('plus')}Fragen</button><button class="btn sm tap" data-game="w" data-act="newDeck" data-arg="w">${ic('plus')}Wörter</button></div></div>`;
 SH.code=()=>top_('Deck importieren','Abbrechen')+`<div class="body"><p class="note">Hat dir jemand ein eigenes Deck geschickt? Füge den Code hier ein.</p><input class="field" id="code" placeholder="PARTY1…" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn sm tap" data-keep data-act="redeem">Deck übernehmen</button></div>`;
@@ -243,10 +249,19 @@ function close(){const s=sheets.pop();if(!s)return;s.el.inert=true;s.sc.style.po
  const y=s.el.style.translate||'0 0';s.el.animate([{translate:y},{translate:'0 100%'}],{duration:D(270),easing:'cubic-bezier(.5,0,.9,.6)',fill:'forwards'}).onfinish=()=>s.el.remove();
  s.sc.animate([{opacity:1},{opacity:0}],{duration:D(270),fill:'forwards'}).onfinish=()=>s.sc.remove();
  if(!sheets.length)stage.animate([{scale:.95},{scale:1}],{duration:D(360),easing:'cubic-bezier(.2,.85,.25,1)'}).onfinish=()=>stage.getAnimations().forEach(a=>a.cancel());
- U.editBars=false;if(['rules','extra','groups','mine','code','peek','bans'].includes(s.n)&&V!='card')refresh()}
+ U.editBars=false;if(['rules','extra','groups','mine','code','peek','bans','rates'].includes(s.n)&&V!='card')refresh()}
 const closeAll=()=>{while(sheets.length)close()};
 const ask=(t,p,y,f,safe,n)=>{U.ask={t,p,y,f,safe,n};open('ask')};
 let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2300)};
+/* ===== Bewertungen =====
+   Eine Zeile je Bewertung: Sterne, Kategorie, erste Seite des Paars (daran erkennt man es in fragen.txt), Begründung.
+   Ein Zugangsschlüssel darf nicht in die App, den könnte jeder auslesen. Deshalb schickt der Nutzer ein fertig ausgefülltes Issue selbst ab. */
+const HUB='https://github.com/BenGbyte/partyspiele/issues/new';
+const rateZ=x=>`${x.s}/5 | ${x.k} | ${x.q.split(' | ')[0]}${x.f?` | übersprungen bei Seite ${x.f}`:''}${x.w?` | Grund: ${x.w}`:''}`;
+/* Sehr lange Adressen lehnt GitHub ab. Was nicht mehr passt, kommt beim nächsten Mal dran. */
+function rateUrl(){const u=l=>`${HUB}?title=${encodeURIComponent(`Bewertungen (${l.length}), Version ${VN}`)}&body=${encodeURIComponent(l.map(x=>'- '+rateZ(x)).join('\n'))}`;let n=S.rate.length;while(n>1&&u(S.rate.slice(0,n)).length>6000)n--;const l=S.rate.slice(0,n);return[u(l),l]}
+/* Je Runde einmal fragen. Wer das Fenster wegwischt, wird nicht nochmal gefragt. */
+function bewerten(then){if(G!='q'||!S.bew||R.own||R.bew)return then();R.bew=true;U.rate={q:R.txt,k:R.deck,s:0,w:'',f:0,then};open('rate')}
 /* ===== Spielablauf ===== */
 function pickItem(){const g=G,id=x=>g+hash(x[0]),skip=x=>S.ban[id(x)]||g=='q'&&C().skip&&(isWho(x)||x[1].startsWith(WHO)),ds=chosen().map(d=>[d,d.items.filter(x=>!skip(x))]).filter(x=>x[1].length);
  if(!ds.length)return null;let f=ds.map(([d,l])=>[d,l.filter(x=>!S.seen[id(x)])]).filter(x=>x[1].length);
@@ -257,7 +272,7 @@ function howMany(){const n=nP(),m=C().mode;if(m=='fest')return count();if(m=='zu
 function deal(){const x=pickItem();if(!x)return false;let[a,b='']=x[1];const q=G=='q',who=q&&a.startsWith(WHO)&&b.startsWith(WHO);
  if(q&&Math.random()<.5)[a,b]=[b,a];
  const n=howMany(),im=new Set(shuf(S.players.map(p=>p.id)).slice(0,n)),c=C(),m=c.mode;
- R={read:q&&c.read,phase:q&&c.read?'read':'ans',guess:!q&&c.guess,id:G+hash(x[1][0]),txt:x[1].join(' | '),mode:m,crew:a,imp:b,hint:!q&&c.hint?b:'',cat:!q&&c.cat?x[0].name:'',deck:x[0].name,who,know:knows(),each:mates(),show:c.show&&(m=='zufall'||m=='eigen'),cur:0,t:0,go:!S.turn,fin:false,tsec:q?0:S.turn,rounds:S.rounds,votes:{},vi:0,first:rnd(nP()),players:S.players.map((p,i)=>({id:p.id,label:pname(p,i),hat:p.hat,imp:im.has(p.id),read:false,done:false,ans:''}))};
+ R={read:q&&c.read,phase:q&&c.read?'read':'ans',guess:!q&&c.guess,id:G+hash(x[1][0]),txt:x[1].join(' | '),mode:m,crew:a,imp:b,hint:!q&&c.hint?b:'',cat:!q&&c.cat?x[0].name:'',deck:x[0].name,own:x[0].id.startsWith('own:'),who,know:knows(),each:mates(),show:c.show&&(m=='zufall'||m=='eigen'),cur:0,t:0,go:!S.turn,fin:false,tsec:q?0:S.turn,rounds:S.rounds,votes:{},vi:0,first:rnd(nP()),players:S.players.map((p,i)=>({id:p.id,label:pname(p,i),hat:p.hat,imp:im.has(p.id),read:false,done:false,ans:''}))};
  if(!q&&c.nofirst&&m!='chaos'){const cr=R.players.map((p,i)=>p.imp?-1:i).filter(i=>i>=0);if(cr.length)R.first=cr[rnd(cr.length)]}
  U.ans='';U.pick=null;U.sel=[];save();return true}
 let wl;const awake=async on=>{if(APK()){try{plug('LiveUpdate').wach({an:!!on})}catch(e){}return}try{if(on)wl=await navigator.wakeLock.request('screen');else if(wl){wl.release();wl=null}}catch(e){}};
@@ -269,7 +284,7 @@ function back(){if(sheets.length)return close();
  if(V=='vote'||V=='voted'){const f=()=>{R.votes={};R.vi=0;U.sel=[];go('talk','back')};return R.vi||V=='voted'?ask('Voting abbrechen?','Die bisherigen Stimmen gehen verloren.','Abbrechen',f):f()}
  if(V=='guess')return ask('Runde beenden?','Das geheime Wort seht ihr dann nicht mehr.','Beenden',finish);
  if(inGame())return ask('Runde beenden?','Diese Runde geht dabei verloren.','Beenden',finish);
- if(V=='reveal')return finish();
+ if(V=='reveal')return bewerten(finish);
  if(V=='decks')return go('setup','back');
  if(V=='how')return go(U.from2||'setup','back');
  if(V=='settings')return go('home','back');
@@ -293,7 +308,7 @@ const A={
  recall(a){const f=S.players.find(p=>!p.name.trim());if(f){f.name=a;save();refresh();$(`[data-key="p${f.id}"]`).animate([{scale:1},{scale:1.07},{scale:1}],{duration:D(340)})}else addPlayer(a)},
  mode(a){C().mode=a;U.editBars=false;save();refresh()},info(){U.info=!U.info;refresh()},bars(){U.editBars=!U.editBars;refresh()},
  num(a){C().n=Math.max(1,Math.min(nP()-1,count()+ +a));save();refresh();const b=$('.sheet .cnt b');b&&b.animate([{translate:`0 ${-a*14}px`,opacity:0},{translate:'0 0',opacity:1}],{duration:D(260),easing:'cubic-bezier(.34,1.5,.64,1)'})},
- tog(a){if(a=='vote'||a=='vib'||a=='calm'||a=='upd'){S[a]=!S[a];if(a=='calm')theme()}else{const c=C();c[a]=!c[a]}save();buzz(8);refresh()},
+ tog(a){if(a=='vote'||a=='vib'||a=='calm'||a=='upd'||a=='bew'){S[a]=!S[a];if(a=='calm')theme()}else{const c=C();c[a]=!c[a]}save();buzz(8);refresh()},
  time(a){const[k,v]=a.split(':');S[k]=+v;save();refresh()},zero(){S.scores={};save();refresh()},theme(a){S.theme=a;save();theme();refresh()},
  deck(a,el){const c=C(),d=c.decks;if(d.includes(a)){c.decks=d.filter(x=>x!=a);save();buzz(6);return refresh()}
   if(d.length>=MAX){$$('.slot').forEach(shake);return toast('Alle 5 Plätze sind belegt. Tippe oben einen weg.')}
@@ -325,8 +340,15 @@ const A={
   if(APK())return saveNative('partyspiele-sicherung.json',JSON.stringify(S));
   const u=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='partyspiele-sicherung.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),4000);toast('Sicherung gespeichert')},
  import(){const i=document.createElement('input');i.type='file';i.accept='.json,application/json';i.onchange=async()=>{try{const o=JSON.parse(await i.files[0].text());if(!o||![1,2].includes(o.v)||!o.q)throw 0;ask('Sicherung einspielen?','Deine jetzigen Daten werden dadurch ersetzt.','Einspielen',()=>{S=load(o);save();theme();closeAll();refresh();toast('Sicherung eingespielt')},true)}catch(e){toast('Diese Datei ist keine Sicherung.')}};i.click()},
- start(){if(!C().decks.length){go('decks',V=='setup'?'fwd':'back');return toast('Wähle zuerst mindestens eine Kategorie')}if(!deal())return toast('In dieser Auswahl gibt es keine passenden Einträge.');U.editChips=false;const n=S.players.map(p=>p.name.trim()).filter(Boolean);S.recent=[...new Set([...n,...S.recent])].slice(0,14);save();awake(true);go('pass','up')},
- skip(){ask(G=='q'?'Frage überspringen?':'Wort überspringen?',(G=='q'?'Alle bekommen eine neue Frage':'Alle bekommen ein neues Wort')+', und ihr fangt wieder von vorn an.','Überspringen',()=>{if(deal())go('pass','back')},true)},
+ start(){if(V=='reveal'&&!R.bew)return bewerten(()=>{R.bew=true;A.start()});if(!C().decks.length){go('decks',V=='setup'?'fwd':'back');return toast('Wähle zuerst mindestens eine Kategorie')}if(!deal())return toast('In dieser Auswahl gibt es keine passenden Einträge.');U.editChips=false;const n=S.players.map(p=>p.name.trim()).filter(Boolean);S.recent=[...new Set([...n,...S.recent])].slice(0,14);save();awake(true);go('pass','up')},
+ skip(){const f=()=>{if(deal())go('pass','back')};if(G=='w')return ask('Wort überspringen?','Alle bekommen ein neues Wort, und ihr fangt wieder von vorn an.','Überspringen',f,true);
+  const seite=R.players[R.cur].imp?R.imp:R.crew;U.rate={skip:true,own:R.own||!S.bew,q:R.txt,k:R.deck,s:0,w:'',f:R.txt.startsWith(seite+' | ')?1:2,then:f};open('rate')},
+ star(a){U.rate.s=+a;buzz(8);refresh()},
+ rated(){const{q,k,s,w,f,then}=U.rate;if(s){S.rate=[...S.rate,{q,k,s,w:w.trim(),f}].slice(-500);save()}close();then()},
+ unrate(a){S.rate.splice(+a,1);save();refresh()},
+ rateOut(a){U.code=S.rate.map(rateZ).join('\n');A[a]()},
+ rateHub(){const[u,l]=rateUrl();if(APK())location.href=u;else{const e=mk(`<a target="_blank" rel="noopener"></a>`);e.href=u;document.body.append(e);e.click();e.remove()}
+  ask('Abgeschickt?','Tippe auf GitHub unten auf „Create“. Hat das geklappt, verschwinden diese Bewertungen hier aus der Liste.','Ja',()=>{S.rate=S.rate.filter(x=>!l.includes(x));save();refresh();toast(S.rate.length?`Danke! ${S.rate.length} sind noch offen`:'Danke! Alles abgeschickt')},true,'Noch nicht')},
  pick(a){U.pick=U.pick==a?null:a;buzz(6);refresh()},
  answer(){const p=R.players[R.cur];if(G=='q'){if(R.who){if(!U.pick)return;p.ans=U.pick}else{const v=($('#ans').value||'').trim();if(!v){shake($('.ans'));return}p.ans=v}}A.done()},
  done(){const p=R.players[R.cur];if(R.phase=='read'){p.read=true;buzz(12);if(R.players.some(x=>!x.read))return go('pass','up');R.phase='ans';return go('pass','burst')}
@@ -449,7 +471,7 @@ function dragSheet(g,ev){const s=sheets[sheets.length-1];if(!s||!s.el.contains(g
  g.addEventListener('pointermove',mv);g.addEventListener('pointerup',up,{once:true});g.addEventListener('pointercancel',up,{once:true})}
 function dragBar(b,ev){const i=+b.dataset.bar,box=$('.t',b);b.setPointerCapture(ev.pointerId);const mv=e=>{const r=box.getBoundingClientRect();const v=Math.round(Math.max(0,Math.min(1,(r.bottom-e.clientY)/r.height))*20)/20;const w=weights();if(w[i]===v)return;if(!v&&w.every((x,j)=>j==i||!x))return;C().w=Object.fromEntries(w.map((x,j)=>[j,j==i?v:x]));buzz(4);refresh()};mv(ev);
  b.addEventListener('pointermove',mv);const up=()=>{b.removeEventListener('pointermove',mv);save()};b.addEventListener('pointerup',up,{once:true});b.addEventListener('pointercancel',up,{once:true})}
-document.addEventListener('input',e=>{const t=e.target;if(t.dataset.name){const p=S.players.find(x=>x.id==t.dataset.name);if(p){p.name=t.value.slice(0,18);save()}}else if(t.id=='ans'||t.id=='tipp'){U.ans=t.value;$('.ans').classList.toggle('ok',!!t.value.trim())}else if(t.id=='dname'){U.own.name=t.value;save()}});
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.name){const p=S.players.find(x=>x.id==t.dataset.name);if(p){p.name=t.value.slice(0,18);save()}}else if(t.id=='ans'||t.id=='tipp'){U.ans=t.value;$('.ans').classList.toggle('ok',!!t.value.trim())}else if(t.id=='why')U.rate.w=t.value;else if(t.id=='dname'){U.own.name=t.value;save()}});
 document.addEventListener('focusout',e=>{if(e.target.dataset&&e.target.dataset.name&&V=='setup')setTimeout(()=>{if(V=='setup'&&!document.activeElement.dataset.name)refresh()},260)});
 document.addEventListener('keydown',e=>{const t=e.target;
  if(e.key=='Escape')return back();
@@ -473,7 +495,7 @@ let sw=null;document.addEventListener('touchstart',e=>{const t=e.touches[0];sw=V
 document.addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],x=t.clientX-sw[0],y=t.clientY-sw[1];sw=null;if(Math.abs(x)<55||Math.abs(x)<Math.abs(y)*1.8)return;const l=secsOf().map(s=>s[0]),n=l[l.indexOf(U.tab[G])-Math.sign(x)];if(n){skipClick=true;setTimeout(()=>skipClick=false,60);A.tab(n)}});
 let rs;addEventListener('resize',()=>{clearTimeout(rs);rs=setTimeout(()=>{if(V=='talk'&&G=='w'||V=='card'&&G=='w')refresh()},150)});
 /* Uhr und Startkarten */
-let rang=null;setInterval(()=>{if(V=='card'&&R&&R.aend){const l=R.aend-Date.now(),c=$('#clk');if(c){c.textContent=clock();c.parentNode.classList.toggle('low',l<6e3)}if(l<=0)A.timeup();return}
+let rang=null;setInterval(()=>{if(V=='card'&&R&&R.aend){if(sheets.some(x=>x.n=='rate')){R.aend+=250;return}const l=R.aend-Date.now(),c=$('#clk');if(c){c.textContent=clock();c.parentNode.classList.toggle('low',l<6e3)}if(l<=0)A.timeup();return}
  if(V=='talk'&&R&&R.tend){if(sheets.length){R.tend+=250;return}const l=R.tend-Date.now(),c=$('#clk');if(c){c.textContent=clock();c.parentNode.classList.toggle('low',l<5500)}if(l<=0){const f=mk('<i class="flash"></i>');document.body.append(f);f.animate([{opacity:0},{opacity:.55,offset:.25},{opacity:0}],{duration:700}).onfinish=()=>f.remove();A.next('zeit');if(V=='talk'&&!R.fin)toast('Zeit ist um. Weiter geht’s.')}return}
  if(V=='talk'&&R&&R.end&&R.pause==null){const c=$('#clk');if(!c)return;c.textContent=clock();const l=R.end-Date.now();c.parentNode.classList.toggle('low',l<11e3);if(l<=0&&rang!==R){rang=R;buzz([200,100,200]);toast('Zeit ist um. Wer war’s?')}}},250);
 setInterval(()=>{if(V!='home'&&V!='how'||document.hidden||still()||sheets.length)return;fi=(fi+1)%4;$$('.fan').forEach(f=>{const c=FAN[f.dataset.fan][fi];[c[0],c[2],c[1]].forEach((w,i)=>{const b=f.children[i].querySelector('b');if(b.textContent==w)return;b.animate([{opacity:1,scale:1,translate:'0 0'},{opacity:0,scale:.7,translate:'0 -8px'}],{duration:220,delay:i*70,fill:'both'}).onfinish=e=>{b.textContent=w;e.target.cancel();b.animate([{opacity:0,scale:.7,translate:'0 8px'},{opacity:1,scale:1,translate:'0 0'}],{duration:340,easing:'cubic-bezier(.34,1.5,.64,1)'})}})})},3200);
