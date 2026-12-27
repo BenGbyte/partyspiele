@@ -46,7 +46,10 @@ Wort|Hinweis                 (woerter.txt)
 
 - `S` sind die gespeicherten Daten, `R` die laufende Runde, `G` das Spiel (`q` Fragenspiel, `w` Imposter), `V` die Ansicht, `U` flüchtige Oberfläche.
 - `VIEW.*` und `SH.*` liefern HTML für Ansichten und Fenster, `A.*` sind die Aktionen zu `data-act`. `go()` wechselt die Ansicht, `refresh()` gleicht nur Unterschiede ab, damit Übergänge weich bleiben.
-- Ablauf: `home`, `setup`, `pass` (weitergeben), `hold` (halten), `card`, `talk`, `vote`, `voted`, `reveal`.
+- Ablauf: `home`, `setup`, `pass` (weitergeben), `hold` (halten), `card`, `talk`, `vote`, `voted`, `guess` (nur Imposter), `reveal`.
+- Leserunde: `R.read` heißt, diese Runde hat eine. `R.phase` ist erst `read`, dann `ans`. Fertig ist ein Spieler in der ersten Phase mit `p.read`, in der zweiten mit `p.done`.
+- Wort erraten: `erraten(tipp, wort)` vergleicht nach Klang und erlaubt je nach Länge bis zu 3 Fehler, ein anderes Wort aus der App gilt nie als Tippfehler. `urteil(ok)` setzt `R.hit` und den Punkt.
+- Solange ein Spieler verschoben wird (`zug`), macht `refresh()` nichts. Namensfelder reagieren erst, wenn sie ausgewählt sind, sonst stört am Handy die Textauswahl.
 - `pickItem()` wählt zuerst zufällig eine Kategorie, dann einen Eintrag. Gespieltes (`S.seen`) kommt erst wieder, wenn die Auswahl leer ist. Aussortiertes (`S.ban`) nie. Beide merken sich den Text der ersten Seite als Prüfwert, eine geänderte Frage gilt also als neu.
 - Der Hinweis im Imposter ist normalerweise aus.
 - Die laufende Runde liegt getrennt unter `partyspiele1r` und wird bis zu 3 Stunden später angeboten.
