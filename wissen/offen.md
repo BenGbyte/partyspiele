@@ -21,7 +21,7 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 
 ## 3. Noch ungetestet
 
-- 1.7: WLAN-Modus nur mit drei Browserfenstern und nachgestelltem Vermittlungsdienst geprüft. Offen: echte Handys, vor allem iPhone mit Android gemischt, der echte Dienst `0.peerjs.com` und WLANs, die Geräte voneinander trennen (Gäste-WLAN).
+- 1.7: WLAN-Modus nur mit drei Browserfenstern geprüft, das Beitreten auch über den echten Dienst PeerJS. Offen: echte Handys, vor allem iPhone mit Android gemischt, und WLANs, die Geräte voneinander trennen (Gäste-WLAN).
 - 1.6: Verschieben der Spieler nur mit nachgestelltem Finger in Chromium geprüft, nicht auf echten Handys, vor allem nicht auf dem iPhone.
 - 1.4.1: Eingabefelder über der iPhone-Tastatur. Nur mit nachgestellter Tastatur geprüft, Bestätigung vom echten iPhone steht aus.
 - Der Auftraggeber hat bestätigt, dass 1.3 auf seinem Handy klappt. Die neuen Funktionen einzeln, das iPhone und das Update mit einer neuen Android-Datei (`NATV` höher) sind auf echten Geräten noch nicht geprüft.
