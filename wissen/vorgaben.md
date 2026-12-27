@@ -70,6 +70,7 @@ Von Claude festgelegt: keine Pointen über den Holocaust, sexuelle Inhalte mit M
 - **Imposter:** keine Diskussionszeit, dafür Antwortzeit pro Wort mit denselben Stufen wie im Fragenspiel, höchstens 90 Sekunden. Tippen aufs Display = der Nächste. Feste Rundenzahl oder beliebig viele, danach Voting.
 - **Wort erraten (Imposter):** Der Imposter darf das geheime Wort eintippen. Leerzeichen, Bindestriche, Groß- und Kleinschreibung und Rechtschreibfehler werden verziehen.
 - **WLAN-Modus:** Eine Runde auf mehreren Handys. Genau ein Host erstellt sie, trägt die Namen ein und kann jederzeit Namen entfernen oder hinzufügen. Ein Handy gehört nicht zu einem Namen: 9 Leute können auch mit 3 Handys spielen. Hat ein Gerät einen Namen angetippt, ist er auf allen anderen durchgestrichen. Sind alle Namen fertig, gehen alle Handys zusammen mit einer Animation weiter.
+- **Host sieht, wer dabei ist (27.12.2026):** Anzahl und Liste der Handys mit den Namen, die dort spielen.
 - **Beitreten:** nach seinen Bildern vom 27.12.2026. Karte „Code von einem Freund?“ oben auf der Startseite, dann sechs Kästchen für den Code. Kein Namensfeld.
 - **Verbindung:** Er hat am 27.12.2026 den Weg über das Internet gewählt, damit auch iPhones Host sein können.
 - **Voting in beiden Spielen:** läuft wie das Antworten. Namen in beliebiger Reihenfolge antippen, halten, geheim wählen. Jeder wählt 2 Personen. Vorher keine Angabe, wie viele Imposter es gibt. Abschaltbar, gibt Punkte.

@@ -60,7 +60,11 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   await b.goto(SEITE + '#r=' + code); await bis(b, 'lobby');
   await host.waitForFunction(() => nDevs() == 2); await warte(400);
   ok('Beitreten mit Code und mit QR-Link');
-  await tippe(host, '.sheet [data-act=close]'); await bild(host, 'einrichten'); await bild(a, 'lobby');
+  await tippe(a, A + '.wer .chip:has-text("Ben")'); await tippe(a, A + '.wer .chip:has-text("Cem")'); await warte(300);
+  assert(await b.locator(A + '.wer .chip:has-text("Ben")').isDisabled());
+  assert.deepStrictEqual(await host.locator('.sheet .hy b').allInnerTexts(), ['Dieses Handy', 'Ben, Cem', 'Computer 2']);
+  await tippe(a, A + '.wer .chip:has-text("Cem")'); await warte(300); assert.equal(await host.locator('.sheet .hy b >> nth=1').innerText(), 'Ben');
+  await bild(host, 'wer'); await bild(a, 'lobby'); await tippe(host, '.sheet [data-act=close]'); await bild(host, 'einrichten'); ok('Host sieht, wie viele Handys und wer dabei ist');
 
   for (const spiel of ['q', 'w']) {
     if (spiel == 'w') { await tippe(host, A + '[data-act=back]'); await tippe(host, '.sheet [data-act=rated]'); await tippe(host, A + '[data-act=back]'); await tippe(host, A + '[data-game=w]'); await bis(a, 'lobby') }
@@ -101,6 +105,8 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     for (const p of alle) await bis(p, 'reveal'); await warte(900); await bild(a, 'aufloesung-' + spiel);
     const texte = await Promise.all(alle.map(p => p.evaluate(() => document.querySelector('.screen:not([inert]) .main').innerText.replace(/Doch (falsch|richtig)/, '').replace(/\s+/g, ' ')))); assert(texte[0] == texte[1] && texte[1] == texte[2]);
     ok(spiel + ': Voting und Auflösung auf allen Handys gleich');
+    // Wer geantwortet hat, steht beim richtigen Handy, auch ohne Antippen in der Lobby
+    assert(await host.evaluate(() => S.players.every(p => N.wer[p.id])));
     if (spiel == 'q') {
       await tippe(a, A + '[data-act=gastBew]'); await tippe(a, '.sheet [data-arg="5"]'); await tippe(a, '.sheet [data-act=rated]');
       assert.deepStrictEqual(await Promise.all([a, host].map(p => p.evaluate(() => S.rate.length))), [1, 0]);

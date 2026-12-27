@@ -62,6 +62,7 @@ Wort|Hinweis                 (woerter.txt)
 
 - Eine Webseite kann im WLAN weder Host-Server sein noch Geräte finden. Deshalb stellt der kostenlose Dienst PeerJS (`0.peerjs.com`) über den sechsstelligen Code die Verbindung her, Google STUN hilft dabei. Danach laufen alle Daten direkt und verschlüsselt über WebRTC. Kein Relais (TURN), also nur dort, wo sich die Handys direkt erreichen.
 - Der Host führt `R` und schickt nach jeder Änderung den ganzen Stand (`snap()`), zusätzlich alle 2,5 Sekunden. Gäste zeigen ihn mit denselben Ansichten (`vonHost`) und melden nur Aktionen (`vonGast`): `nimm`, `frei`, `ans`, `cast`, `skip`, `next`, `tipp`.
+- `N.wer` ordnet beim Host Spieler Geräten zu (`wer` vom Gast, sonst durch `ans` und `cast`). Nur Anzeige, keine Sperre.
 - `p.lock` ist das Gerät, das den Namen gerade hat. `R.phase` ist `read`, `ans` oder `vote`, `fertig(p)` prüft je Phase, `vorbei()` schaltet weiter, wenn alle fertig sind.
 - Neue Ansichten mit gemeinsamem Stand in `lage()` eintragen. Einstellungen, die Gäste brauchen, gehören nach `R` (`R.o`), denn `S` ist bei Gästen ihr eigener Speicher und bleibt unberührt.
 - Unverträgliche Änderungen am Austausch: `NV` in `netz.js` erhöhen, dann bitten beide Seiten um ein Update.

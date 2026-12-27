@@ -359,7 +359,7 @@ const A={
   ask('Abgeschickt?','Tippe auf GitHub unten auf „Create“. Hat das geklappt, verschwinden diese Bewertungen hier aus der Liste.','Ja',()=>{S.rate=S.rate.filter(x=>!l.includes(x));save();refresh();toast(S.rate.length?`Danke! ${S.rate.length} sind noch offen`:'Danke! Alles abgeschickt')},true,'Noch nicht')},
  pick(a){U.pick=U.pick==a?null:a;buzz(6);refresh()},
  answer(){const p=R.players[R.cur];if(G=='q'){if(R.who){if(!U.pick)return;p.ans=U.pick}else{const v=($('#ans').value||'').trim();if(!v){shake($('.ans'));return}p.ans=v}}A.done()},
- done(){const p=R.players[R.cur];p[R.phase=='read'?'read':'done']=true;p.lock='';R.aend=0;U.ans='';U.pick=null;buzz(12);if(gast())sende(p.id,{t:'ans',ans:p.ans});if(gast()||!vorbei())go('pass','up')},
+ done(){const p=R.players[R.cur];p[R.phase=='read'?'read':'done']=true;p.lock='';spielt(p.id,'h');R.aend=0;U.ans='';U.pick=null;buzz(12);if(gast())sende(p.id,{t:'ans',ans:p.ans});if(gast()||!vorbei())go('pass','up')},
  timeup(){closeAll();R.players[R.cur].ans=R.who?U.pick||'':U.ans.trim();buzz([120,60,120]);toast('Zeit ist um');A.done()},
  turn(a){const p=R.players[+a];if(gast()){if(p.lock==N.me){R.cur=+a;return go('hold','up')}N.want=p.id;return melde('nimm',{id:p.id})}
   if(netz())for(const x of R.players)if(x.lock==N.me)x.lock='';p.lock=netz()?N.me:'';R.cur=+a;go('hold','up')},
@@ -370,7 +370,7 @@ const A={
  undo(){if(R.fin)R.fin=false;R.t=Math.max(0,R.t-1);R.go=!R.tsec;R.tend=0;refresh();A.hop()},
  toVote(){R.votes={};R.phase='vote';U.sel=[];R.tend=0;go('pass','up')},
  sel(a){U.sel=U.sel.includes(a)?U.sel.filter(x=>x!=a):[...U.sel,a].slice(-picks());buzz(8);refresh()},
- cast(){if(U.sel.length!=picks())return;const p=R.players[R.cur],sel=U.sel;R.votes[p.id]=sel;p.lock='';U.sel=[];buzz(12);if(gast())sende(p.id,{t:'cast',sel});if(gast()||!vorbei())go('pass','up')},
+ cast(){if(U.sel.length!=picks())return;const p=R.players[R.cur],sel=U.sel;R.votes[p.id]=sel;p.lock='';spielt(p.id,'h');U.sel=[];buzz(12);if(gast())sende(p.id,{t:'cast',sel});if(gast()||!vorbei())go('pass','up')},
  guess(){const v=$('#tipp').value.trim();if(!v)return shake($('.ans'));if(gast()){buzz(12);return melde('tipp',{v})}tippe(v)},
  noGuess(){go('reveal','burst');setTimeout(confetti,D(420))},judge(){urteil(!R.hit);buzz(8);refresh()},
  pause(){if(R.pause!=null){R.end=Date.now()+R.pause;R.pause=null}else R.pause=Math.max(0,R.end-Date.now());push();const c=$('.clock');c.style.opacity=R.pause!=null?.5:1;c.dataset.live=1}};

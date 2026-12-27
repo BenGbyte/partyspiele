@@ -10,6 +10,7 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 
 ## 2. Von Claude entschieden, noch nicht bestätigt
 
+- Seit 1.8.1: Wer an welchem Handy spielt, tippt man freiwillig nach dem Beitreten an. Sonst lernt es die App beim Antworten. Es bindet niemanden, jedes Handy kann weiter jeden freien Namen nehmen.
 - Seit 1.8: Im WLAN-Modus startet nur der Host das Voting, die Auflösung und die nächste Runde. Weitertippen beim Imposter, Überspringen und Worterraten geht an jedem Handy. Der Host kann einen vergebenen Namen wieder freigeben.
 - Zeit abgelaufen: Handy vibriert, der Nächste ist dran, keine Strafe.
 - Punkte: 1 für jeden richtig getippten Imposter, 2 für einen nicht gewählten Imposter.
