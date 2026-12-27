@@ -177,8 +177,10 @@ h3{font-size:18px;font-weight:700;margin:18px 0 12px}
 .note.pn{margin:-8px 0 16px}.pn b{display:block;color:var(--a);font-weight:700}.note.rd{margin:14px 4px 0}.rw.tip>div{flex:1;min-width:0}.rw.tip small{display:block;color:var(--mut);font-size:13.5px;font-weight:400}.rw.tip .link{flex:none;margin-right:-8px}
 /* voting */
 .vw em{font-style:normal;color:var(--a)}.who.vw{font-size:30px;margin:0 0 4px}.vp{color:var(--mut);font-weight:500;margin-bottom:16px}
-.vs{list-style:none;margin:-4px 0 16px;padding:0;display:grid;gap:10px;color:var(--mut);font-size:15px;line-height:1.3}.vs li{display:flex;gap:12px;align-items:center;padding:0 14px}.vs li.on{background:var(--t);box-shadow:inset 0 0 0 2px var(--a);border-radius:20px;padding:12px 14px}.vs i{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;background:var(--tile)}.vs .on i{background:var(--a);color:var(--on)}.vs b{display:block;color:var(--text);font-size:17px;font-weight:800}
-.ps .bi{flex:none;margin-left:auto;font-size:14px;font-weight:700;color:var(--a)}.ps.done .bi{color:var(--mut);font-weight:500}
+.vt{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:24px;text-align:center;background:var(--bg);animation:vtb .25s both}@keyframes vtb{from{opacity:0}}
+.vt h2{font-size:clamp(34px,11vw,56px);font-weight:900;line-height:1.08;max-width:10em}.vt span{display:inline-block;white-space:nowrap}.vt b{display:inline-block;font-weight:inherit;animation:vtl .6s calc(.18s + var(--n)*.022s) both var(--spring)}.vt span:last-child{color:var(--a)}@keyframes vtl{from{opacity:0;transform:translateY(.9em) rotate(14deg) scale(.5)}}
+.vi{position:relative;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:var(--a);color:var(--on);font-size:38px;animation:vti .6s .05s both var(--spring)}@keyframes vti{from{scale:0;rotate:-90deg}}.vi::after{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid var(--a);animation:vtr .9s .35s both var(--out)}@keyframes vtr{from{opacity:.9}to{scale:2.3;opacity:0}}
+.vt.out{pointer-events:none;background:transparent;transition:background .4s}.vt.out h2{transform:translateY(var(--y,-30vh)) scale(.5);opacity:0;transition:transform .42s var(--out),opacity .32s .06s}.vt.out .vi{scale:0;opacity:0;animation:none;transition:scale .25s,opacity .25s}
 .pick small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;position:relative;z-index:1;max-width:calc(100% - 14px)}.pick .ck{position:absolute;top:8px;right:8px;width:22px;height:22px;border-radius:50%;background:var(--a);color:var(--on);display:grid;place-items:center;font-size:11px;scale:0;transition:scale .35s var(--spring);z-index:2}.pick.on .ck{scale:1}
 .vd{display:flex;flex-direction:column;justify-content:safe center}.vd h1{font-size:34px;font-weight:800;line-height:1.1;margin-bottom:8px}
 .el{position:relative;overflow:hidden;background:var(--t);box-shadow:inset 0 0 0 2px var(--a);border-radius:26px;padding:16px 18px;margin-bottom:10px;min-height:104px;display:flex;flex-direction:column;justify-content:flex-end;flex:none}.el em{position:absolute;right:2px;top:-24px;font:900 150px/1 Figtree;color:var(--a);opacity:.22}.el .hat{position:absolute;left:18px;top:14px}.el b{font-size:26px;font-weight:800;line-height:1.1;overflow-wrap:anywhere;position:relative;margin-top:30px}.el span{color:var(--s);font-weight:600;font-size:15px;position:relative}
@@ -422,8 +424,8 @@ VIEW.card=()=>{const p=R.players[R.cur],imp=p.imp,kn=R.know&&imp,mt=kn&&R.each?o
 /* Namensliste: In der Antwortrunde und beim Voting tippt jeder auf seinen Namen. R.phase: 'read' Leserunde, 'ans' Antworten, 'vote' Voting */
 const fertig=p=>R.phase=='vote'?!!R.votes[p.id]:R.phase=='read'?p.read:p.done;
 VIEW.pass=()=>{const v=R.phase=='vote',lz=R.phase=='read',w=R.players.filter(p=>!fertig(p)),frei=w.some(p=>!p.lock),nt=netz();
- return`<div class="screen"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button>${nt?`<div class="topr">${netB()}</div>`:''}</div><h1 class="pt">${v&&frei?'Voting: Wer bist du?':!nt?'Handy weitergeben':frei?'Wer ist dran?':'Gleich geht’s weiter'}</h1>${R.read&&!v?`<p class="note pn"><b>${lz?'Leserunde':'Antwortrunde'}</b>${lz?'Jeder liest erst nur seine Frage.':'Jetzt gibt jeder seine Antwort ein.'}</p>`:''}${v&&frei?`<ol class="vs"><li class="on"><i>1</i><span><b>Eigenen Namen antippen</b>Das ist noch keine Stimme.</span></li><li><i>2</i><span>Dann geheim den Imposter wählen</span></li></ol>`:nt?`<p class="vp">${!frei?`Warten auf ${esc(w.map(p=>p.label).join(', '))}`:'Tippt auf einen freien Namen. Ein Handy reicht auch für mehrere.'}</p>`:''}
-${R.players.map((p,i)=>{const d=fertig(p),l=!d&&p.lock&&p.lock!=N.me;return`<button class="ps${d||l?' done':' tap'}" ${d||l&&gast()?'disabled':`data-act="${l?'freigeben':'turn'}" data-arg="${i}"`}><i class="c">${d?ic('check'):esc([...p.label][0].toUpperCase())}</i><span class="n">${esc(p.label)}</span>${v&&!l?`<span class="bi">${d?'hat gewählt':'Das bin ich'}</span>`:hat(p.hat)+(d||l?'':ic('next'))}</button>`}).join('')}</div></div>`};
+ return`<div class="screen"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button>${nt?`<div class="topr">${netB()}</div>`:''}</div><h1 class="pt">${v&&frei?'Wer stimmt ab?':!nt?'Handy weitergeben':frei?'Wer ist dran?':'Gleich geht’s weiter'}</h1>${R.read&&!v?`<p class="note pn"><b>${lz?'Leserunde':'Antwortrunde'}</b>${lz?'Jeder liest erst nur seine Frage.':'Jetzt gibt jeder seine Antwort ein.'}</p>`:''}${v&&frei?'':nt?`<p class="vp">${!frei?`Warten auf ${esc(w.map(p=>p.label).join(', '))}`:'Tippt auf einen freien Namen. Ein Handy reicht auch für mehrere.'}</p>`:''}
+${R.players.map((p,i)=>{const d=fertig(p),l=!d&&p.lock&&p.lock!=N.me;return`<button class="ps${d||l?' done':' tap'}" ${d||l&&gast()?'disabled':`data-act="${l?'freigeben':'turn'}" data-arg="${i}"`}><i class="c">${d?ic('check'):esc([...p.label][0].toUpperCase())}</i><span class="n">${esc(p.label)}</span>${hat(p.hat)}${d||l?'':ic('next')}</button>`}).join('')}</div></div>`};
 const clock=()=>{const s=Math.max(0,Math.ceil((R.aend?R.aend-Date.now():R.tend?R.tend-Date.now():R.tsec?R.tsec*1e3:R.pause??(R.end-Date.now()))/1000));return`${s/60|0}:${String(s%60).padStart(2,'0')}`};
 const txtOf=p=>(R.who?(R.players.find(x=>x.id==p.ans)||{label:(R.weg||{})[p.ans]}).label:p.ans)||'Keine Antwort';
 const nR=()=>R.players.length;
@@ -448,7 +450,7 @@ VIEW.talk=()=>{const n=R.players.filter(p=>p.imp).length,cnt=`${ic('hash')}${n==
 ${R.players.map(p=>`<div class="an"><div class="av1"><small>${esc(p.label)}</small><b>${esc(txtOf(p))}</b></div>${hat(p.hat)}</div>`).join('')}</div>
 <div class="foot"><p class="empty" style="padding:0">Wessen Antwort passt nicht zur Frage?</p>${foot}</div></div>`};
 VIEW.vote=()=>{const p=R.players[R.cur],k=picks();
- return`<div class="screen two"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button></div><div class="who vw"><span><em>${esc(p.label)}</em> wählt</span>${hat(p.hat)}</div><p class="vp">${k==1?'Jetzt deine Stimme: Wer ist der Imposter? Tippe auf eine Person.':'Jetzt deine Stimmen: Wer ist Imposter? Tippe auf 2 Personen.'}</p>
+ return`<div class="screen two"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button></div><div class="who vw"><span><em>${esc(p.label)}</em> wählt</span>${hat(p.hat)}</div><p class="vp">${k==1?'Wer ist der Imposter? Tippe auf eine Person.':'Wer ist Imposter? Tippe auf 2 Personen.'}</p>
 <div class="g2">${R.players.filter(x=>x!==p).map(x=>`<button class="pick tap${U.sel.includes(x.id)?' on':''}" data-act="sel" data-arg="${x.id}" aria-pressed="${U.sel.includes(x.id)}">${G=='q'?`<small>${esc(txtOf(x))}</small>`:''}<span>${esc(x.label)}</span><em>${esc([...x.label][0].toUpperCase())}</em><i class="ck">${ic('check')}</i></button>`).join('')}</div></div><div class="foot"><button class="btn tap" data-act="cast" ${U.sel.length==k?'':'disabled'}>Stimme abgeben</button></div></div>`};
 VIEW.voted=()=>{const t=tally(),o=t.out.map(x=>R.players.find(p=>p.id==x));
  return`<div class="screen two"><div class="main vd"><h1>${o.length?'Eure Wahl':'Gleichstand'}</h1><p class="note">${o.length?(o.length==1?'Diese Person hat':'Diese Personen haben')+' die meisten Stimmen. Lagt ihr richtig?':'Niemand hat klar die meisten Stimmen. Der Imposter kommt davon, falls es einen gibt.'}</p>${o.map(p=>`<div class="el"><em>${esc([...p.label][0].toUpperCase())}</em>${hat(p.hat)}<b>${esc(p.label)}</b><span>${t.n[p.id]==1?'1 Stimme':t.n[p.id]+' Stimmen'}</span></div>`).join('')}</div><div class="foot">${gast()?warteT('Der Host löst gleich auf.'):RED('Auflösen? Halten')}</div></div>`};
@@ -503,7 +505,13 @@ SH.ask=()=>top_(U.ask.t,'')+`<div class="body"><p class="note">${U.ask.p}</p><di
 const stage=$('#stage');let sheets=[];
 const mk=h=>{const t=document.createElement('template');t.innerHTML=h.trim();return t.content.firstElementChild};
 const MOVE={fwd:[{translate:'46px 0',opacity:0},{translate:'-46px 0',opacity:0}],back:[{translate:'-46px 0',opacity:0},{translate:'46px 0',opacity:0}],up:[{translate:'0 60px',opacity:0,scale:.97},{translate:'0 -40px',opacity:0,scale:.97}]};
-function go(v,how='fwd'){
+/* Kurzer Titel mit dem nächsten Schritt. Verschwindet von selbst oder beim Antippen */
+let tit=null;
+function titel(t){titelWeg();let n=0;const o=tit=mk(`<div class="vt" role="status"><i class="vi">${ic('vote')}</i><h2 aria-label="${esc(t)}">${t.split(' ').map(w=>`<span aria-hidden="true">${[...w].map(c=>`<b style="--n:${n++}">${esc(c)}</b>`).join('')}</span>`).join(' ')}</h2></div>`);
+ document.body.append(o);const raus=()=>{if(o.classList.contains('out'))return;const h=o.querySelector('h2'),z=$('.screen:not([inert]) .pt',stage);if(z){const a=h.getBoundingClientRect(),b=z.getBoundingClientRect();h.style.setProperty('--y',b.top+b.height/2-a.top-a.height/2+'px')}o.classList.add('out');setTimeout(()=>{o.remove();if(tit===o)tit=null},D(450))};
+ o.onclick=raus;setTimeout(raus,1900)}
+function titelWeg(){if(tit)tit.remove();tit=null}
+function go(v,how='fwd'){titelWeg();
  stopHold();if(document.activeElement&&document.activeElement!==document.body)document.activeElement.blur();
  const old=$('.screen:not([inert])',stage),n=mk(VIEW[v]());V=v;keep();stage.append(n);fx.set(v);
  if(old){old.inert=true;
@@ -635,7 +643,7 @@ const A={
   R.tend=R.tsec?now+R.tsec*1e3:0;refresh();A.hop()},
  hop(){const h=$('.rm h1'),e=$('.av.f');h&&h.animate([{opacity:0,translate:'34px 0'},{opacity:1,translate:'0 0'}],{duration:D(360),easing:'cubic-bezier(.2,.9,.25,1)'});e&&e.animate([{scale:.7},{scale:1.18},{scale:1}],{duration:D(480),easing:'cubic-bezier(.2,.9,.3,1)'})},
  undo(){if(R.fin)R.fin=false;R.t=Math.max(0,R.t-1);R.go=!R.tsec;R.tend=0;refresh();A.hop()},
- toVote(){R.votes={};R.phase='vote';U.sel=[];R.tend=0;go('pass','up')},
+ toVote(){R.votes={};R.phase='vote';U.sel=[];R.tend=0;go('pass','up');titel('Tippe auf deinen Namen')},
  sel(a){U.sel=U.sel.includes(a)?U.sel.filter(x=>x!=a):[...U.sel,a].slice(-picks());buzz(8);refresh()},
  cast(){if(U.sel.length!=picks())return;const p=R.players[R.cur],sel=U.sel;R.votes[p.id]=sel;p.lock='';spielt(p.id,'h');U.sel=[];buzz(12);if(gast())sende(p.id,{t:'cast',sel});if(gast()||!vorbei())go('pass','up')},
  guess(){const v=$('#tipp').value.trim();if(!v)return shake($('.ans'));if(gast()){buzz(12);return melde('tipp',{v})}tippe(v)},
@@ -867,7 +875,7 @@ function vonHost(m){
   if(gleich){const me=alt.players[alt.cur];r.cur=me?r.players.findIndex(p=>p.id==me.id):0;r.aend=alt.aend;r.open=alt.open;r.bew=alt.bew}}
  if(m.st=='lobby'){N.want='';if(V=='lobby')return refresh();closeAll();return go('lobby','up')}
  if(m.st.startsWith('l:')){
-  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll();N.want='';U.ans='';U.pick=null;U.sel=[];go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());return}
+  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll();N.want='';U.ans='';U.pick=null;U.sel=[];go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());if(r.phase=='vote'&&!Object.keys(r.votes).length)titel('Tippe auf deinen Namen');return}
   if(V=='pass'){const p=N.want&&r.players.find(x=>x.id==N.want);
    if(p&&p.lock==N.me&&!fertig(p)){N.want='';r.cur=r.players.indexOf(p);return go('hold','up')}
    if(p&&(p.lock||fertig(p))){N.want='';toast(`${p.label} ist schon vergeben`)}return refresh()}
@@ -928,7 +936,7 @@ function qrSvg(t){const n=29,b=[...new TextEncoder().encode(t)],bits=[],put=(v,l
 /* ===== Gerät: Version, Updates, Installation, Android-App =====
    Kennungen: Schreibweise genau so lassen, App und GitHub lesen die Zahlen per Textsuche.
    APPV bei jeder Auslieferung + 1. NATV (= NAT in LiveUpdatePlugin.java) nur bei Änderungen am Android-Teil. */
-const APPV=17,NATV=1,VN='1.8.6',BETA=0;
+const APPV=18,NATV=1,VN='1.8.7',BETA=0;
 const SITE='https://bengbyte.github.io/partyspiele/',RAW='https://raw.githubusercontent.com/BenGbyte/partyspiele/main/',APKU='https://github.com/BenGbyte/partyspiele/releases/download/latest/Partyspiele.apk';
 const CAP=window.Capacitor,APK=()=>!!(CAP&&CAP.getPlatform&&CAP.getPlatform()=='android'),plug=n=>CAP&&CAP.Plugins&&CAP.Plugins[n];
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1;

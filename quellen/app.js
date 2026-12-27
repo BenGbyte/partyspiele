@@ -158,8 +158,8 @@ VIEW.card=()=>{const p=R.players[R.cur],imp=p.imp,kn=R.know&&imp,mt=kn&&R.each?o
 /* Namensliste: In der Antwortrunde und beim Voting tippt jeder auf seinen Namen. R.phase: 'read' Leserunde, 'ans' Antworten, 'vote' Voting */
 const fertig=p=>R.phase=='vote'?!!R.votes[p.id]:R.phase=='read'?p.read:p.done;
 VIEW.pass=()=>{const v=R.phase=='vote',lz=R.phase=='read',w=R.players.filter(p=>!fertig(p)),frei=w.some(p=>!p.lock),nt=netz();
- return`<div class="screen"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button>${nt?`<div class="topr">${netB()}</div>`:''}</div><h1 class="pt">${v&&frei?'Voting: Wer bist du?':!nt?'Handy weitergeben':frei?'Wer ist dran?':'Gleich geht’s weiter'}</h1>${R.read&&!v?`<p class="note pn"><b>${lz?'Leserunde':'Antwortrunde'}</b>${lz?'Jeder liest erst nur seine Frage.':'Jetzt gibt jeder seine Antwort ein.'}</p>`:''}${v&&frei?`<ol class="vs"><li class="on"><i>1</i><span><b>Eigenen Namen antippen</b>Das ist noch keine Stimme.</span></li><li><i>2</i><span>Dann geheim den Imposter wählen</span></li></ol>`:nt?`<p class="vp">${!frei?`Warten auf ${esc(w.map(p=>p.label).join(', '))}`:'Tippt auf einen freien Namen. Ein Handy reicht auch für mehrere.'}</p>`:''}
-${R.players.map((p,i)=>{const d=fertig(p),l=!d&&p.lock&&p.lock!=N.me;return`<button class="ps${d||l?' done':' tap'}" ${d||l&&gast()?'disabled':`data-act="${l?'freigeben':'turn'}" data-arg="${i}"`}><i class="c">${d?ic('check'):esc([...p.label][0].toUpperCase())}</i><span class="n">${esc(p.label)}</span>${v&&!l?`<span class="bi">${d?'hat gewählt':'Das bin ich'}</span>`:hat(p.hat)+(d||l?'':ic('next'))}</button>`}).join('')}</div></div>`};
+ return`<div class="screen"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button>${nt?`<div class="topr">${netB()}</div>`:''}</div><h1 class="pt">${v&&frei?'Wer stimmt ab?':!nt?'Handy weitergeben':frei?'Wer ist dran?':'Gleich geht’s weiter'}</h1>${R.read&&!v?`<p class="note pn"><b>${lz?'Leserunde':'Antwortrunde'}</b>${lz?'Jeder liest erst nur seine Frage.':'Jetzt gibt jeder seine Antwort ein.'}</p>`:''}${v&&frei?'':nt?`<p class="vp">${!frei?`Warten auf ${esc(w.map(p=>p.label).join(', '))}`:'Tippt auf einen freien Namen. Ein Handy reicht auch für mehrere.'}</p>`:''}
+${R.players.map((p,i)=>{const d=fertig(p),l=!d&&p.lock&&p.lock!=N.me;return`<button class="ps${d||l?' done':' tap'}" ${d||l&&gast()?'disabled':`data-act="${l?'freigeben':'turn'}" data-arg="${i}"`}><i class="c">${d?ic('check'):esc([...p.label][0].toUpperCase())}</i><span class="n">${esc(p.label)}</span>${hat(p.hat)}${d||l?'':ic('next')}</button>`}).join('')}</div></div>`};
 const clock=()=>{const s=Math.max(0,Math.ceil((R.aend?R.aend-Date.now():R.tend?R.tend-Date.now():R.tsec?R.tsec*1e3:R.pause??(R.end-Date.now()))/1000));return`${s/60|0}:${String(s%60).padStart(2,'0')}`};
 const txtOf=p=>(R.who?(R.players.find(x=>x.id==p.ans)||{label:(R.weg||{})[p.ans]}).label:p.ans)||'Keine Antwort';
 const nR=()=>R.players.length;
@@ -184,7 +184,7 @@ VIEW.talk=()=>{const n=R.players.filter(p=>p.imp).length,cnt=`${ic('hash')}${n==
 ${R.players.map(p=>`<div class="an"><div class="av1"><small>${esc(p.label)}</small><b>${esc(txtOf(p))}</b></div>${hat(p.hat)}</div>`).join('')}</div>
 <div class="foot"><p class="empty" style="padding:0">Wessen Antwort passt nicht zur Frage?</p>${foot}</div></div>`};
 VIEW.vote=()=>{const p=R.players[R.cur],k=picks();
- return`<div class="screen two"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button></div><div class="who vw"><span><em>${esc(p.label)}</em> wählt</span>${hat(p.hat)}</div><p class="vp">${k==1?'Jetzt deine Stimme: Wer ist der Imposter? Tippe auf eine Person.':'Jetzt deine Stimmen: Wer ist Imposter? Tippe auf 2 Personen.'}</p>
+ return`<div class="screen two"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button></div><div class="who vw"><span><em>${esc(p.label)}</em> wählt</span>${hat(p.hat)}</div><p class="vp">${k==1?'Wer ist der Imposter? Tippe auf eine Person.':'Wer ist Imposter? Tippe auf 2 Personen.'}</p>
 <div class="g2">${R.players.filter(x=>x!==p).map(x=>`<button class="pick tap${U.sel.includes(x.id)?' on':''}" data-act="sel" data-arg="${x.id}" aria-pressed="${U.sel.includes(x.id)}">${G=='q'?`<small>${esc(txtOf(x))}</small>`:''}<span>${esc(x.label)}</span><em>${esc([...x.label][0].toUpperCase())}</em><i class="ck">${ic('check')}</i></button>`).join('')}</div></div><div class="foot"><button class="btn tap" data-act="cast" ${U.sel.length==k?'':'disabled'}>Stimme abgeben</button></div></div>`};
 VIEW.voted=()=>{const t=tally(),o=t.out.map(x=>R.players.find(p=>p.id==x));
  return`<div class="screen two"><div class="main vd"><h1>${o.length?'Eure Wahl':'Gleichstand'}</h1><p class="note">${o.length?(o.length==1?'Diese Person hat':'Diese Personen haben')+' die meisten Stimmen. Lagt ihr richtig?':'Niemand hat klar die meisten Stimmen. Der Imposter kommt davon, falls es einen gibt.'}</p>${o.map(p=>`<div class="el"><em>${esc([...p.label][0].toUpperCase())}</em>${hat(p.hat)}<b>${esc(p.label)}</b><span>${t.n[p.id]==1?'1 Stimme':t.n[p.id]+' Stimmen'}</span></div>`).join('')}</div><div class="foot">${gast()?warteT('Der Host löst gleich auf.'):RED('Auflösen? Halten')}</div></div>`};
@@ -239,7 +239,13 @@ SH.ask=()=>top_(U.ask.t,'')+`<div class="body"><p class="note">${U.ask.p}</p><di
 const stage=$('#stage');let sheets=[];
 const mk=h=>{const t=document.createElement('template');t.innerHTML=h.trim();return t.content.firstElementChild};
 const MOVE={fwd:[{translate:'46px 0',opacity:0},{translate:'-46px 0',opacity:0}],back:[{translate:'-46px 0',opacity:0},{translate:'46px 0',opacity:0}],up:[{translate:'0 60px',opacity:0,scale:.97},{translate:'0 -40px',opacity:0,scale:.97}]};
-function go(v,how='fwd'){
+/* Kurzer Titel mit dem nächsten Schritt. Verschwindet von selbst oder beim Antippen */
+let tit=null;
+function titel(t){titelWeg();let n=0;const o=tit=mk(`<div class="vt" role="status"><i class="vi">${ic('vote')}</i><h2 aria-label="${esc(t)}">${t.split(' ').map(w=>`<span aria-hidden="true">${[...w].map(c=>`<b style="--n:${n++}">${esc(c)}</b>`).join('')}</span>`).join(' ')}</h2></div>`);
+ document.body.append(o);const raus=()=>{if(o.classList.contains('out'))return;const h=o.querySelector('h2'),z=$('.screen:not([inert]) .pt',stage);if(z){const a=h.getBoundingClientRect(),b=z.getBoundingClientRect();h.style.setProperty('--y',b.top+b.height/2-a.top-a.height/2+'px')}o.classList.add('out');setTimeout(()=>{o.remove();if(tit===o)tit=null},D(450))};
+ o.onclick=raus;setTimeout(raus,1900)}
+function titelWeg(){if(tit)tit.remove();tit=null}
+function go(v,how='fwd'){titelWeg();
  stopHold();if(document.activeElement&&document.activeElement!==document.body)document.activeElement.blur();
  const old=$('.screen:not([inert])',stage),n=mk(VIEW[v]());V=v;keep();stage.append(n);fx.set(v);
  if(old){old.inert=true;
@@ -371,7 +377,7 @@ const A={
   R.tend=R.tsec?now+R.tsec*1e3:0;refresh();A.hop()},
  hop(){const h=$('.rm h1'),e=$('.av.f');h&&h.animate([{opacity:0,translate:'34px 0'},{opacity:1,translate:'0 0'}],{duration:D(360),easing:'cubic-bezier(.2,.9,.25,1)'});e&&e.animate([{scale:.7},{scale:1.18},{scale:1}],{duration:D(480),easing:'cubic-bezier(.2,.9,.3,1)'})},
  undo(){if(R.fin)R.fin=false;R.t=Math.max(0,R.t-1);R.go=!R.tsec;R.tend=0;refresh();A.hop()},
- toVote(){R.votes={};R.phase='vote';U.sel=[];R.tend=0;go('pass','up')},
+ toVote(){R.votes={};R.phase='vote';U.sel=[];R.tend=0;go('pass','up');titel('Tippe auf deinen Namen')},
  sel(a){U.sel=U.sel.includes(a)?U.sel.filter(x=>x!=a):[...U.sel,a].slice(-picks());buzz(8);refresh()},
  cast(){if(U.sel.length!=picks())return;const p=R.players[R.cur],sel=U.sel;R.votes[p.id]=sel;p.lock='';spielt(p.id,'h');U.sel=[];buzz(12);if(gast())sende(p.id,{t:'cast',sel});if(gast()||!vorbei())go('pass','up')},
  guess(){const v=$('#tipp').value.trim();if(!v)return shake($('.ans'));if(gast()){buzz(12);return melde('tipp',{v})}tippe(v)},
