@@ -33,9 +33,9 @@ Was tust du, um dem Nachbarn im Treppenhaus nicht zu begegnen? | Was tust du, we
 Wie viele Tage wohnt saubere Wäsche bei dir auf dem Stuhl? | Wie viele Tage steht bei dir eine Pfanne „zum Einweichen“?
 Was ist die dümmste Ausrede, mit der du je durchgekommen bist? | Was ist die dümmste Ausrede, mit der du je aufgeflogen bist?
 Was würde dein Kühlschrank über dich ausplaudern? | Was würde deine Matratze über dich ausplaudern?
-Wer in dieser Gruppe würde das eigene Kind bei IKEA im Bällebad vergessen? | Wer in dieser Gruppe würde bei IKEA im Musterbett einschlafen?
-Wer in dieser Gruppe schaut im Bad erst mal in fremde Schränke? | Wer in dieser Gruppe riecht in fremden Bädern an allen Parfüms?
-Wer in dieser Gruppe hält die Rolltreppe auf und merkt nichts? | Wer in dieser Gruppe rennt zum Bus und winkt ihm dann nur hinterher?
+Was würdest du niemals gebraucht kaufen? | Was würdest du niemals verleihen?
+Wobei willst du auf keinen Fall gestört werden? | Wobei willst du auf keinen Fall erwischt werden?
+Was dauert immer länger als gedacht? | Was ist immer schneller vorbei als gedacht?
 Welchen Einkauf versteckst du an der Kasse unter anderen Sachen? | Welchen Einkauf legst du extra sichtbar aufs Band, um gut dazustehen?
 Wie viele Tüten trägst du auf einmal, nur um nicht zweimal zu laufen? | Wie viele Tüten liegen bei dir in der Tüte mit den Tüten?
 Was antwortest du, wenn du dreimal „Wie bitte?“ gesagt hast? | Was antwortest du, wenn der Kellner „Guten Appetit“ wünscht?
@@ -43,7 +43,7 @@ Womit beendest du ein Telefonat, das einfach nicht endet? | Womit entkommst du e
 Was ziehst du an, wenn du nur den Müll rausbringst? | Was ziehst du an, wenn du nur schnell zum Bäcker gehst?
 Welche Aufgabe erledigst du plötzlich gern, wenn du etwas Wichtiges tun solltest? | Welche Aufgabe hast du schon als „erledigt“ gemeldet, obwohl das gelogen war?
 Welches Tier hat deine Energie an einem Montagmorgen? | Welches Tier hat deine Energie, wenn der Lieferdienst klingelt?
-Wer in dieser Gruppe klatscht, wenn das Flugzeug landet? | Wer in dieser Gruppe winkt zurück, obwohl jemand anderes gemeint war?
+Was machst du heimlich gern? | Was machst du jeden Tag, obwohl es dich nervt?
 Wer in dieser Gruppe sagt „Ich bin in fünf Minuten da“ unter der Dusche? | Wer in dieser Gruppe steht schon eine halbe Stunde zu früh vor der Tür?
 Mit welcher Angewohnheit treibst du andere in den Wahnsinn? | Welche Angewohnheit anderer Leute treibt dich in den Wahnsinn?
 Wie gut kannst du kochen, von 1 bis 10? | Wie gut kannst du lügen, von 1 bis 10?
@@ -398,11 +398,11 @@ Welcher Song holt dich sofort auf die Tanzfläche? | Welchen Song willst du auf 
 Was hast du nach einer Party schon in deinem Bett gefunden? | Was hast du nach einer Party schon in deinem Einkaufsverlauf gefunden?
 Was tust du, um nüchtern zu wirken? | Was tust du, um früh genug betrunken zu sein?
 Wo willst du sturzbetrunken auf keinen Fall deine Eltern treffen? | Wo willst du nach einer Party auf keinen Fall aufwachen?
-Wer in dieser Gruppe wird morgen früh in einer fremden Badewanne wach? | Wer in dieser Gruppe wird morgen früh neben einem Verkehrsschild wach?
-Wer in dieser Gruppe erklärt um vier Uhr morgens den Kapitalismus? | Wer in dieser Gruppe erklärt um vier Uhr morgens allen seine Liebe?
-Wer in dieser Gruppe tanzt oben ohne auf dem Tisch? | Wer in dieser Gruppe hält den Tisch fest und filmt?
+Was sollte man nie betrunken machen? | Was sollte man nie vor den Schwiegereltern machen?
+Was brüllt man sich im Club ins Ohr, obwohl keiner was versteht? | Was steht im Club an der Klowand?
+Wie lange hältst du es auf einer langweiligen Party aus? | Wie lange brauchst du, um dich für eine Party fertig zu machen?
 Wer in dieser Gruppe knutscht heute noch mit dem Falschen? | Wer in dieser Gruppe diskutiert heute noch mit einem Laternenpfahl?
-Wer in dieser Gruppe kippt beim Limbo als Erstes um? | Wer in dieser Gruppe hält sich für den König der Tanzfläche?
+Was riecht nach einer Party am schlimmsten? | Was klebt nach einer Party am schlimmsten?
 Was rufst du, wenn dein Lied kommt? | Was rufst du, wenn der DJ dein Lied nicht spielt?
 Nach wie vielen Drinks fängst du an zu tanzen? | Nach wie vielen Drinks fängst du an zu lallen?
 Welchen erfundenen Beruf nennst du Fremden im Club? | Welchen erfundenen Namen nennst du Fremden im Club?
@@ -707,12 +707,12 @@ Was googelst du vor einem Date über die Person? | Was darf dein Date beim Googe
 Wie begabt bist du im Ghosten, von 1 bis 10? | Wie begabt bist du im heimlichen Stalken, von 1 bis 10?
 Was tust du, wenn dein Date in echt 30 Zentimeter kleiner ist? | Was tust du, wenn dein Date seine Mutter mitbringt?
 Womit flüchtest du mitten aus einem schlimmen Date? | Womit rettest du ein Date, bei dem dir schon alles egal ist?
-Welchen Satz sagst du, wenn du deiner alten Flamme beim Einkaufen begegnest? | Welches Regal nutzt du als Versteck, wenn deine alte Flamme einkauft?
-Wer in dieser Gruppe hat beim ersten Date schon mal geweint? | Wer in dieser Gruppe hat beim ersten Date schon mal sein Date zum Weinen gebracht?
+Was sagst du, wenn der erste Kuss schlecht war? | Was sagst du, wenn dir ein Geschenk nicht gefällt?
+Wie viele Stunden sollte ein gutes erstes Date dauern? | Nach wie vielen Stunden antwortest du frühestens auf eine Nachricht?
 Wer in dieser Gruppe verliebt sich in ein Fake-Profil? | Wer in dieser Gruppe hatte selbst schon mal ein Fake-Profil?
 Wer in dieser Gruppe hat ein Profilbild mit Fisch? | Wer in dieser Gruppe hat im Profil nur Gruppenfotos, damit keiner Bescheid weiß?
-Wer in dieser Gruppe nimmt zum Date heimlich einen Rabattgutschein mit? | Wer in dieser Gruppe nimmt vom Date heimlich die Reste mit?
-Wer in dieser Gruppe schreibt „Bin schon unterwegs“ und wischt noch auf Tinder? | Wer in dieser Gruppe wird beim Date vom nächsten Date angerufen?
+Woran merkst du beim ersten Date, dass jemand geizig ist? | Woran merkst du beim ersten Date, dass jemand ein Angeber ist?
+Wo lernt man heute noch jemanden ohne App kennen? | Wo triffst du immer genau die Leute, denen du aus dem Weg gehst?
 Welcher Ort ist fürs erste Date besser, als er klingt? | Welcher Ort macht jedes erste Date garantiert kaputt?
 Bei welchem Hobby im Profil denkst du sofort an einen Keller? | Bei welchem Hobby im Profil denkst du sofort an Mamas Sofa?
 Was ziehst du zum ersten Date an? | Was darf niemand zum ersten Date anziehen?
@@ -1962,10 +1962,10 @@ Welche Bewertung würde das Hotel über dich schreiben? | Welche Bewertung würd
 Womit bekommt man ein Upgrade geschenkt? | Womit bekommt man Hausverbot im Hotel?
 Was machst du als Erstes, wenn die Hotelzimmertür zufällt? | Was machst du, wenn die Putzfrau reinkommt und du nackt bist?
 Welche Ausrede erzählst du dem Zoll für zehn Stangen Zigaretten? | Welche Ausrede erzählst du der Rezeption für das kaputte Bett?
-Wer in dieser Gruppe verpasst den Flug wegen eines Croissants? | Wer in dieser Gruppe rennt barfuß durch den ganzen Flughafen?
-Wer in dieser Gruppe spricht nach einem Tag Mallorca mit spanischem Akzent? | Wer in dieser Gruppe bestellt „zwei Bier bitte“ in fünf Sprachen?
-Wer in dieser Gruppe wird im Urlaub von einem Affen beklaut? | Wer in dieser Gruppe wird im Urlaub versehentlich verlobt?
-Wer in dieser Gruppe hängt „Bitte nicht stören“ raus, um in Ruhe zu schlafen? | Wer in dieser Gruppe hängt „Bitte nicht stören“ raus, weil es dort wüst aussieht?
+Was vergisst du garantiert einzupacken? | Was schleppst du in jeden Urlaub mit und benutzt es nie?
+Wo schläfst du am schlechtesten? | Wo würdest du niemals Urlaub machen?
+Wie viele Tage hältst du Urlaub mit deinen Eltern aus? | Wie viele Tage hältst du Urlaub ohne Handy aus?
+Was ist im Urlaub immer zu teuer? | Was gönnst du dir nur im Urlaub?
 Was würdest du aus dem Flugzeug werfen, um Gewicht zu sparen? | Was würdest du aus dem Koffer werfen, damit er zugeht?
 Welche deutsche Eigenart sollte Einreiseverbot haben? | Welche deutsche Eigenart gehört zum Weltkulturerbe?
 Mit welcher Lüge kommst du kostenlos ins Museum? | Mit welcher Lüge kommst du in die VIP-Lounge?
