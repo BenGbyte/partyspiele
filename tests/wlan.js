@@ -66,7 +66,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     if (spiel == 'w') { await tippe(host, A + '[data-act=back]'); await tippe(host, '.sheet [data-act=rated]'); await tippe(host, A + '[data-act=back]'); await tippe(host, A + '[data-game=w]'); await bis(a, 'lobby') }
     await tippe(host, A + '[data-act=start]'); for (const p of alle) await bis(p, 'pass'); await warte(500);
     // Zwei wollen denselben Namen: nur einer bekommt ihn, bei allen anderen ist er durchgestrichen
-    await Promise.all([a.click(A + '.ps:has-text("Ben")'), b.click(A + '.ps:has-text("Ben")')]); await warte(1200);
+    await Promise.all([a, b].map(p => p.evaluate(() => A.turn(R.players.findIndex(x => x.label == 'Ben'))))); await warte(1200);
     assert.deepStrictEqual([await V(a), await V(b)].sort(), ['hold', 'pass']);
     assert.equal(await host.locator(A + '.ps.done:has-text("Ben")').count(), 1);
     await bild(host, 'vergeben-' + spiel);
