@@ -77,7 +77,43 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     await tippe(A + '[data-act=ban]');
     assert.equal(await page.evaluate(() => { const id = R.id; for (let i = 0; i < 300; i++) if (G + hash(pickItem()[1][0]) == id) return 'kommt wieder'; return S.ban[id] ? 'weg' : 'fehlt' }), 'weg');
     ok('Aussortiertes kommt nicht wieder');
-    await tippe(A + '[data-act=back]'); await tippe(A + '[data-act=back]');
+    await tippe(A + '[data-act=back]');
+    if (spiel == 'q') {
+      // Bewerten: erst Sterne, dann freiwillig eine Begründung, danach geht es weiter
+      assert.equal(await page.locator('.sheet .stars .on').count(), 0);
+      await tippe('.sheet [data-act=star][data-arg="4"]');
+      await page.fill('#why', ' Wir lagen <b>unterm</b> Tisch '); await tippe('.sheet [data-act=rated]');
+      assert.equal(await ansicht(), 'setup');
+      const [r] = await page.evaluate(() => S.rate);
+      assert.deepStrictEqual([r.s, r.w, r.f, r.q.includes(' | ')], [4, 'Wir lagen <b>unterm</b> Tisch', 0, true]);
+      ok('Frage bewerten');
+      // Überspringen: Bewertung ist freiwillig, das Fenster verrät die andere Seite nicht
+      for (const s of [1, 0]) {
+        await tippe(A + '[data-act=start]'); await tippe(A + '.ps >> nth=0'); await halte('.hold:not([inert])');
+        const [id, crew, imp, ich] = await page.evaluate(() => [R.id, R.crew, R.imp, R.players[R.cur].imp]);
+        await tippe(A + '[data-act=skip]');
+        assert(!(await page.locator('.sheet').innerText()).includes(ich ? crew : imp));
+        if (s) await tippe(`.sheet [data-act=star][data-arg="${s}"]`);
+        await tippe('.sheet [data-act=rated]');
+        const [neu, l] = await page.evaluate(() => [R.id, S.rate]);
+        assert.notEqual(neu, id); assert.equal(l.length, 2);
+        if (s) assert.equal(l[1].q.split(' | ')[l[1].f - 1], ich ? imp : crew);
+        await page.evaluate(() => finish()); await warte(600);
+      }
+      ok('Übersprungene Frage bewerten');
+      // Abschicken: Adresse bleibt kurz genug, abgehakt wird nur, was wirklich drin war
+      await page.evaluate(() => { S.rate = DECKS.q.flatMap(d => d.items).slice(0, 300).map(x => ({ q: x.join(' | '), k: 'Test', s: 3, w: 'Größe & Übermut', f: 0 })); go('settings') }); await warte(600);
+      await tippe(A + '[data-act=sheet][data-arg=rates]');
+      await page.context().route('https://github.com/**', r => r.fulfill({ body: 'ok' }));
+      const [neu] = await Promise.all([page.waitForEvent('popup'), tippe('.sheet [data-act=rateHub]')]); await neu.waitForLoadState();
+      const u = new URL(neu.url()), n = u.searchParams.get('body').split('\n').length;
+      assert(u.href.length <= 6000 && n > 10 && u.searchParams.get('body').includes('Grund: Größe & Übermut'), `${u.href.length} Zeichen, ${n} Bewertungen`);
+      await neu.close(); await tippe('.sheet >> nth=-1 >> [data-act=yes]');
+      assert.equal(await page.evaluate(() => S.rate.length), 300 - n);
+      await page.evaluate(() => { S.rate = [{ q: 5 }, null, { q: 'A? | B?', s: 9 }, { q: 'A? | B?', s: 2 }]; save() }); await neuLaden();
+      assert.deepStrictEqual(await page.evaluate(() => S.rate), [{ q: 'A? | B?', k: '', s: 2, w: '', f: 0 }]);
+      ok('Bewertungen abschicken');
+    } else await tippe(A + '[data-act=back]');
   }
 
   // Tippfehler gelten, andere Wörter nicht
@@ -151,6 +187,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
       f1: () => { S.own = [{ id: 'own:t', type: 'q', name: 'Test', items: [] }]; U.own = S.own[0]; go('own') },
       ncode: () => { U.jc = ''; go('join') },
       code: () => open('code'),
+      why: () => { G = 'q'; deal(); U.rate = { q: R.txt, k: '', s: 3, w: '', f: 0 }; open('rate') },
     };
     for (const [id, hin] of Object.entries(stellen)) for (const schub of [0, taste - 40, taste]) {
       await ios.evaluate(hin); await ios.waitForTimeout(700);
@@ -161,7 +198,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
       assert(oben >= 0 && unten <= height - taste, `Feld ${id} verdeckt: ${oben} bis ${unten}, frei bis ${height - taste} (${width}x${height}, Schub ${schub})`);
       await ios.evaluate(() => { document.activeElement.blur(); tastatur(false) }); await ios.waitForTimeout(900);
       assert.equal(await ios.evaluate(() => document.documentElement.style.getPropertyValue('--kb')), '0px');
-      if (id == 'code') await ios.evaluate(() => close()), await ios.waitForTimeout(500);
+      if (id == 'code' || id == 'why') await ios.evaluate(() => close()), await ios.waitForTimeout(500);
     }
   }
   ok('Eingabefelder bleiben über der iPhone-Tastatur');

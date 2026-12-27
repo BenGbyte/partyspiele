@@ -15,6 +15,9 @@ Gesammelt aus allen Rückmeldungen bis 27.12.2026. Wo sich Aussagen widerspreche
 - Jede Frage passt erkennbar zu ihrer Kategorie.
 - **Schwarzer Humor:** so krass, dass man beim Lesen direkt stutzt. Es geht um Tod, Mord und Böses. Sex- oder Körperfragen ohne diesen Bezug gehören nicht hinein.
 - **Spicy:** konkret, ohne Hemmungen, mit vielen Anspielungen. Zu offene, harmlose Fragen hat er bemängelt.
+- **Wirklich lustig und menschlich.** Seit 1.7 gilt: lieber weniger Fragen als eine lahme. „Wie viele Plätzchen isst du am Tag?“ ist sein Beispiel für eine Frage, die keiner beantworten kann und über die keiner lacht.
+- **Möglichst viele sollen sich angesprochen fühlen.** Nicht jeder hatte schon eine Beziehung, deshalb nie „Ex“, sondern „alte Flamme“.
+- Fragen anderer Apps (z. B. „Finde den Imposter“) nur als Anregung, nie wörtlich übernehmen.
 - Natürliches Deutsch mit deutschem Humor, nichts, was übersetzt klingt.
 - **Richtig Schwarzes, Ekliges und Explizites nur in den Kategorien ab 18** (am 26.12.2026 von ihm bestätigt, gilt auch für Wörter und Hinweise). Überall sonst frech und zweideutig.
 
@@ -46,7 +49,7 @@ Die Gruppe bekommt eine Frage, der Imposter die andere. Welche Seite an wen geht
 ## Umfang
 
 - Viele Überthemen, auch für Jugendliche und Boomer, mit großem Vorrat, damit sich selten etwas wiederholt.
-- Jede Kategorie hat gleich viele Fragenpaare und gleich viele Wörter. Seit 1.5 sind es 60 Paare und 80 Wörter mit Hinweis, weil der Auftraggeber doppelt so viele wie in 1.4 wollte. `texte.py pruefen` achtet darauf.
+- Jede Kategorie hat gleich viele Fragenpaare und gleich viele Wörter. Bei den Fragenpaaren will der Auftraggeber entweder 30 oder 50, so viele, wie wirklich lustig bleiben. Seit 1.7 sind es 50. Bei den Wörtern sind es 80 mit Hinweis. `texte.py pruefen` achtet darauf.
 
 ## Selbst gesetzte Grenzen
 
@@ -63,6 +66,7 @@ Von Claude festgelegt: keine Pointen über den Holocaust, sexuelle Inhalte mit M
 - Spieler lassen sich durch langes Drücken und Ziehen in der Namensliste umsortieren.
 - **Fragenspiel:** Antwortzeit ist einstellbar (20 bis 90 Sekunden) und normalerweise aus. Diskussionszeit bis 15 Minuten, für große Runden.
 - **Leserunde (Fragenspiel, abschaltbar, normalerweise aus):** Vor der Antwortrunde geht das Handy einmal herum und jeder liest nur seine Frage.
+- **Bewerten (Fragenspiel):** Nach jeder Frage und beim Überspringen 1 bis 5 Sterne in einem Fenster, danach freiwillig eine Begründung. Die Bewertungen landen auf GitHub, damit Claude daraus lernt.
 - **Imposter:** keine Diskussionszeit, dafür Antwortzeit pro Wort mit denselben Stufen wie im Fragenspiel, höchstens 90 Sekunden. Tippen aufs Display = der Nächste. Feste Rundenzahl oder beliebig viele, danach Voting.
 - **Wort erraten (Imposter):** Der Imposter darf das geheime Wort eintippen. Leerzeichen, Bindestriche, Groß- und Kleinschreibung und Rechtschreibfehler werden verziehen.
 - **WLAN-Modus:** Eine Runde auf mehreren Handys. Genau ein Host erstellt sie, trägt die Namen ein und kann jederzeit Namen entfernen oder hinzufügen. Ein Handy gehört nicht zu einem Namen: 9 Leute können auch mit 3 Handys spielen. Hat ein Gerät einen Namen angetippt, ist er auf allen anderen durchgestrichen. Sind alle Namen fertig, gehen alle Handys zusammen mit einer Animation weiter.

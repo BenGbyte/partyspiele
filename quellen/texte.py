@@ -6,7 +6,7 @@ DATEI = {'F': Q / 'fragen.txt', 'W': Q / 'woerter.txt'}
 TRENNER = {'F': ' | ', 'W': '|'}
 BEREICHE = {'klassiker', 'party', 'liebe', 'ab18', 'jung', 'boomer', 'popkultur', 'unterwegs', 'kopfkino', 'feste'}
 WER = 'Wer in dieser Gruppe'
-JE = {'F': 60, 'W': 80}  # Einträge je Kategorie, Vorgabe: überall gleich viele
+JE = {'F': 50, 'W': 80}  # Einträge je Kategorie, Vorgabe: überall gleich viele
 teile = lambda z: [s.strip() for s in z.split('|')]
 
 

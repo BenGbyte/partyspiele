@@ -63,7 +63,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   await tippe(host, '.sheet [data-act=close]'); await bild(host, 'einrichten'); await bild(a, 'lobby');
 
   for (const spiel of ['q', 'w']) {
-    if (spiel == 'w') { await tippe(host, A + '[data-act=back]'); await tippe(host, A + '[data-act=back]'); await tippe(host, A + '[data-game=w]'); await bis(a, 'lobby') }
+    if (spiel == 'w') { await tippe(host, A + '[data-act=back]'); await tippe(host, '.sheet [data-act=rated]'); await tippe(host, A + '[data-act=back]'); await tippe(host, A + '[data-game=w]'); await bis(a, 'lobby') }
     await tippe(host, A + '[data-act=start]'); for (const p of alle) await bis(p, 'pass'); await warte(500);
     // Zwei wollen denselben Namen: nur einer bekommt ihn, bei allen anderen ist er durchgestrichen
     await Promise.all([a.click(A + '.ps:has-text("Ben")'), b.click(A + '.ps:has-text("Ben")')]); await warte(1200);
@@ -101,10 +101,21 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     for (const p of alle) await bis(p, 'reveal'); await warte(900); await bild(a, 'aufloesung-' + spiel);
     const texte = await Promise.all(alle.map(p => p.evaluate(() => document.querySelector('.screen:not([inert]) .main').innerText.replace(/Doch (falsch|richtig)/, '').replace(/\s+/g, ' ')))); assert(texte[0] == texte[1] && texte[1] == texte[2]);
     ok(spiel + ': Voting und Auflösung auf allen Handys gleich');
+    if (spiel == 'q') {
+      await tippe(a, A + '[data-act=gastBew]'); await tippe(a, '.sheet [data-arg="5"]'); await tippe(a, '.sheet [data-act=rated]');
+      assert.deepStrictEqual(await Promise.all([a, host].map(p => p.evaluate(() => S.rate.length))), [1, 0]);
+      assert.equal(await a.locator(A + '[data-act=gastBew]').count(), 0); ok('q: Gast bewertet die Frage auf dem eigenen Handy');
+    }
   }
   // Spieler während der Runde dazu und weg
   await host.evaluate(() => { S.q.read = false; save() });
   await tippe(host, A + '[data-act=start]'); for (const p of alle) await bis(p, 'pass'); await warte(500);
+  // Gast überspringt im Fragenspiel: erst nach dem Bewertungsfenster bekommen alle die neue Frage
+  await host.evaluate(() => { G = 'q'; document.body.dataset.game = G; deal(); go('pass') }); await a.waitForFunction(() => G == 'q' && V == 'pass'); await warte(500);
+  const vorher = await host.evaluate(() => R.rid);
+  await name(a, 'Cem'); await bis(a, 'hold'); await warte(500); await halte(a, '.hold:not([inert])'); await tippe(a, A + '[data-act=skip]');
+  await warte(300); assert.equal(await host.evaluate(() => R.rid), vorher);
+  await tippe(a, '.sheet [data-act=rated]'); for (const p of alle) await p.waitForFunction(x => R.rid != x && V == 'pass', vorher); await warte(500); ok('q: Gast überspringt eine Frage');
   await tippe(host, A + '[data-arg=net]'); await host.fill('#nadd', 'Eva'); await tippe(host, '.sheet [data-act=mitRein]'); await warte(300); await bild(host, 'mitspieler');
   assert.equal(await a.locator(A + '.ps').count(), 5);
   await tippe(host, '.sheet .item:has-text("Ada") [data-act=mitRaus]'); await warte(300);

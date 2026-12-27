@@ -9,7 +9,7 @@ const nDevs=()=>[...N.devs.values()].filter(d=>d.c).length;
 const ziffern=()=>String(100000+rnd(900000));
 /* Gemeinsamer Stand: 'lobby', 'l:' + Phase (Namensliste), 'talk', 'voted', 'guess' oder 'reveal' */
 const lage=()=>!R||!inGame()&&V!='reveal'?'lobby':['talk','voted','guess','reveal'].includes(V)?V:'l:'+R.phase;
-const snap=()=>({t:'s',nv:NV,g:G,st:lage(),r:R&&{...R,cur:0,aend:0,open:false,lt:0},sc:S.scores,pl:S.players.map(pname),now:Date.now()});
+const snap=()=>({t:'s',nv:NV,g:G,st:lage(),r:R&&{...R,cur:0,aend:0,open:false,lt:0,bew:false},sc:S.scores,pl:S.players.map(pname),now:Date.now()});
 let pt=0;const push=()=>{if(N.role=='h'&&!pt)pt=setTimeout(()=>{pt=0;const s=snap();for(const d of N.devs.values())raus_(d.c,s)},20)};
 const raus_=(c,m)=>{try{if(c&&c.open)c.send(m)}catch(e){}};
 const melde=(t,o={})=>raus_(N.conn,{t,rid:R&&R.rid,ph:R&&R.phase,...o});
@@ -78,7 +78,7 @@ function vonHost(m){
  if(r){if(r.end)r.end+=d;if(r.tend)r.tend+=d;
   /* Eigene Antwort ist unterwegs: nicht noch einmal als frei zeigen */
   for(const[id,x]of N.sent){const p=r.players.find(y=>y.id==id);if(x.t=='ans')p[x.ph=='read'?'read':'done']=true;else r.votes[id]=x.sel}
-  if(gleich){const me=alt.players[alt.cur];r.cur=me?r.players.findIndex(p=>p.id==me.id):0;r.aend=alt.aend;r.open=alt.open}}
+  if(gleich){const me=alt.players[alt.cur];r.cur=me?r.players.findIndex(p=>p.id==me.id):0;r.aend=alt.aend;r.open=alt.open;r.bew=alt.bew}}
  if(m.st=='lobby'){N.want='';if(V=='lobby')return refresh();closeAll();return go('lobby','up')}
  if(m.st.startsWith('l:')){
   if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll();N.want='';U.ans='';U.pick=null;U.sel=[];go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());return}
@@ -122,7 +122,7 @@ Object.assign(A,{
  netz(){if(!netz())hoste();refresh();open('net')},
  netEnde(){const f=()=>{for(const d of N.devs.values())raus_(d.c,{t:'ende'});const p=N.peer;N.peer=null;setTimeout(()=>{try{p&&p.destroy()}catch(e){}},400);if(R)for(const x of R.players)x.lock='';netAus();closeAll();refresh();toast('WLAN-Modus beendet')};nDevs()?ask('WLAN-Modus beenden?','Die anderen Handys fliegen aus der Runde.','Beenden',f):f()},
  join(){const c=U.jc||'';if(!CODE.test(c)){shake($('.cbx'));return toast('Der Code hat 6 Ziffern.')}$('#ncode').blur();if(!gast())beitreten(c)},
- mitRaus,mitRein(){const i=$('#nadd'),v=i.value.trim();if(!v)return shake(i);i.value='';mitRein(v)},
+ gastBew(){bewerten(refresh)},mitRaus,mitRein(){const i=$('#nadd'),v=i.value.trim();if(!v)return shake(i);i.value='';mitRein(v)},
  freigeben(a){const p=R.players[+a];ask('Namen freigeben?',`Jemand hat gerade auf ${esc(p.label)} getippt. Gib den Namen nur frei, wenn das ein Versehen war.`,'Freigeben',()=>{if(R&&p.lock){p.lock='';geaendert()}},true)}});
 /* QR-Code, Version 3-L (bis 53 Zeichen), Maske 0 */
 function qrSvg(t){const n=29,b=[...new TextEncoder().encode(t)],bits=[],put=(v,l)=>{for(let i=l-1;i>=0;i--)bits.push(v>>i&1)};
