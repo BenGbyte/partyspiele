@@ -77,6 +77,32 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   }), ['1', '3', '2', '123', '0', '0123']);
   ok('Anzahl der Stimmen passt zum Modus');
 
+  // Anonyme Antworten: Namen erst nach dem Voting, mit der zweiten Einstellung gar nicht. Die gibt es nur, wenn die erste an ist
+  await page.evaluate(() => { G = 'q'; go('setup') }); await warte(600);
+  await tippe(A + '[data-act=sheet][data-arg=extra]');
+  const zwei = '.sheet [data-act=tog][data-arg=anon2]'; assert.equal(await page.locator(zwei).count(), 0);
+  await tippe('.sheet [data-act=tog][data-arg=anon]'); await tippe(zwei);
+  assert.deepStrictEqual(await page.evaluate(() => [S.q.anon, S.q.anon2]), [true, true]);
+  if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/anonym-regeln.png' });
+  await tippe('.sheet [data-act=close]');
+  for (const geheim of [false, true]) {
+    await page.evaluate(g => { S.q.anon2 = g; deal(); R.who = false; R.players.forEach((p, i) => { p.done = true; p.ans = 'Antwort ' + i; p.imp = !i }); go('talk') }, geheim); await warte(600);
+    const text = () => page.locator(A + '.main').innerText(), hatNamen = t => ['Ada', 'Ben', 'Cem', 'Dia'].filter(n => t.includes(n)).length;
+    let t = await text(); assert.equal(hatNamen(t), 0); assert.equal(t.match(/Antwort \d/g).length, 4);
+    assert.equal(await page.locator(A + '.an .hat').count(), 0);
+    if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/anonym-auswertung.png' });
+    await tippe(A + '[data-act=toVote]'); assert(!(await text()).includes('Antwort'));
+    if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/anonym-voting.png' });
+    await page.evaluate(() => { const s = { ...S.scores }; R.players.forEach((p, i) => R.votes[p.id] = [R.players[i ? 0 : 1].id]); settle(); S.scores = s; go('reveal') }); await warte(900);
+    // Zeilen mit Antworten: mit Namen oder ohne, und ohne Hinweis darauf, welche vom Imposter ist
+    const zeilen = await page.locator(A + '.rw:not(.pt)').allInnerTexts(); assert.equal(zeilen.length, 4);
+    assert.equal(zeilen.filter(hatNamen).length, geheim ? 0 : 4); assert.equal(await page.locator(A + '.rw.im').count(), geheim ? 0 : 1);
+    assert((await page.textContent(A + '.res')).includes('Ada'));
+    if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + `/anonym-ende-${geheim ? 'geheim' : 'namen'}.png` });
+  }
+  await page.evaluate(() => { S.q.anon = S.q.anon2 = false; R = null; localStorage.removeItem('partyspiele1r'); save(); go('home', 'back') }); await warte(600);
+  ok('Anonyme Antworten');
+
   for (const spiel of ['q', 'w']) {
     await tippe(A + `[data-act=game][data-arg=${spiel}]`);
     if (spiel == 'q') await page.evaluate(() => { S.q.read = true });

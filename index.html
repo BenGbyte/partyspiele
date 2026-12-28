@@ -152,6 +152,7 @@ h3{font-size:18px;font-weight:700;margin:18px 0 12px}
 .an{display:flex;align-items:center;gap:4px;background:var(--tile);border-radius:20px;padding:0 10px 0 0;margin-bottom:8px;width:100%;min-height:65px;transition:box-shadow .3s,background .3s;box-shadow:inset 0 0 0 0 var(--red)}
 .an .av1{flex:1;min-width:0;overflow-wrap:anywhere;padding:11px 4px 11px 17px;border-radius:20px;align-self:stretch}.an small{display:block;font-size:14px;font-weight:500;color:var(--mut)}.an b{font-weight:700;font-size:17px;line-height:1.25;display:block}
 .vc{width:42px;height:42px;border-radius:14px;background:var(--tile2);color:var(--mut);display:grid;place-items:center;font-weight:800;font-size:18px;flex:none;transition:background .25s,color .25s}.vc svg{font-size:14px}.vc.on{background:var(--t);color:var(--a)}
+.an.ano .av1{display:flex;align-items:center}
 .an.sus{box-shadow:inset 0 0 0 2px var(--red);background:var(--redbg)}.an.sus .vc{background:var(--red);color:#fff}.an.sus small{color:var(--redtx)}
 /* imposter-spiel */
 .wc{max-width:none;align-items:center;background:radial-gradient(circle at 50% 41%,var(--g1),var(--g2) 42%,transparent 85%) var(--bg);--g1:#3f2560;--g2:#201333}.wc.im{--g1:#45161f;--g2:#241018}[data-look=light] .wc{--g1:#dccbfa;--g2:#ece2fd}[data-look=light] .wc.im{--g1:#f7c6cc;--g2:#fbe3e6}
@@ -273,7 +274,7 @@ const MAX=5,START={q:['q:alltag','q:kennenlernen','q:party'],w:['w:essen','w:all
 const GAME={q:'Fragenspiel',w:'Imposter'},KEY='partyspiele1';
 /* ===== Speicher ===== */
 const uid=()=>Math.random().toString(36).slice(2,9);
-const cfg=know=>({mode:'fest',n:1,w:{},show:false,know,each:false,skip:false,cat:false,hint:false,nofirst:false,read:false,guess:true,decks:[...START[know?'w':'q']]});
+const cfg=know=>({mode:'fest',n:1,w:{},show:false,know,each:false,skip:false,cat:false,hint:false,nofirst:false,read:false,anon:false,anon2:false,guess:true,decks:[...START[know?'w':'q']]});
 const fresh=()=>({v:2,players:[0,1,2].map(i=>({id:uid(),name:'',hat:i})),recent:[],groups:[],q:cfg(false),w:cfg(true),timer:0,answer:0,turn:0,rounds:2,vote:true,calm:false,upd:true,scores:{},theme:'dark',vib:true,seen:{},ban:{},own:[],bew:true,rate:[],geraet:''});
 /* Auswahl für die Zeiten. Ältere Werte rutschen beim Laden auf den nächstliegenden, bei Gleichstand auf den längeren. */
 const ZEIT={answer:[0,20,40,60,90],turn:[0,20,40,60,90],timer:[0,2,3,5,10,15]};
@@ -341,7 +342,7 @@ const pct=()=>{const w=weights(),s=w.reduce((a,b)=>a+b,0);return w.map(x=>s?x/s:
 const knows=()=>G=='w'||C().know&&C().mode!='chaos';
 const mates=()=>knows()&&C().each&&C().mode!='chaos';
 const best=()=>nP()<7?1:nP()<11?2:3;
-const active=()=>{const c=C(),m=c.mode,q=G=='q';return[q&&knows(),mates(),c.show&&(m=='zufall'||m=='eigen'),q&&c.skip,!q&&c.cat,!q&&c.hint,!q&&c.nofirst&&m!='chaos',!q&&c.guess,q&&c.read,q&&S.answer>0,q&&S.timer>0,!q&&S.turn>0,S.vote].filter(Boolean).length};
+const active=()=>{const c=C(),m=c.mode,q=G=='q';return[q&&knows(),mates(),c.show&&(m=='zufall'||m=='eigen'),q&&c.skip,!q&&c.cat,!q&&c.hint,!q&&c.nofirst&&m!='chaos',!q&&c.guess,q&&c.read,q&&c.anon,q&&c.anon&&c.anon2,q&&S.answer>0,q&&S.timer>0,!q&&S.turn>0,S.vote].filter(Boolean).length};
 /* ===== Abgleich statt Neuaufbau: so laufen alle Übergänge weich ===== */
 function morph(a,b){
  if(a.nodeType==3){if(a.data!==b.data)a.data=b.data;return}
@@ -436,6 +437,8 @@ VIEW.pass=()=>{if(R.phase=='vote'&&netz())return warteV();const v=R.phase=='vote
 ${R.players.map((p,i)=>{const d=fertig(p),l=!d&&p.lock&&p.lock!=N.me;return`<button class="ps${d||l?' done':' tap'}" ${d||l&&gast()?'disabled':`data-act="${l?'freigeben':'turn'}" data-arg="${i}"`}><i class="c">${d?ic('check'):esc([...p.label][0].toUpperCase())}</i><span class="n">${esc(p.label)}</span>${hat(p.hat)}${d||l?'':ic('next')}</button>`}).join('')}</div></div>`};
 const clock=()=>{const s=Math.max(0,Math.ceil((R.aend?R.aend-Date.now():R.tend?R.tend-Date.now():R.tsec?R.tsec*1e3:R.pause??(R.end-Date.now()))/1000));return`${s/60|0}:${String(s%60).padStart(2,'0')}`};
 const txtOf=p=>(R.who?(R.players.find(x=>x.id==p.ans)||{label:(R.weg||{})[p.ans]}).label:p.ans)||'Keine Antwort';
+/* Anonyme Antworten: R.anon versteckt die Namen bis zur Auflösung, R.anon2 auch dort. Die Reihenfolge ist gemischt (p.mix), sonst verriete sie die Namen. */
+const antw=()=>R.anon?[...R.players].sort((a,b)=>a.mix-b.mix):R.players;
 const nR=()=>R.players.length;
 /* Abstimmung: Ist die Anzahl bekannt (fest eingestellt oder angezeigt), wählt jeder genau so viele, wie es Imposter gibt.
    Sonst wählt jeder frei, und gewählt ist, wen mehr als die Hälfte der anderen verdächtigt. Ausgestiegene Imposter zählen mit, sonst wären sie verraten. */
@@ -457,11 +460,11 @@ VIEW.talk=()=>{const n=R.players.filter(p=>p.imp).length,cnt=`${ic('hash')}${n==
   return`<div class="screen two round2" ${R.fin?'':'data-act="next"'}><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button><div class="topr">${(R.t||R.fin)&&!gast()?`<button class="bare tap" data-act="undo" aria-label="Einen zurück">${ic('undo')}</button>`:''}${netB()}</div></div><div class="main rm"><h1>${R.fin?'Jetzt wird diskutiert':`<em>${esc(p.label)}</em> ${R.go?'ist dran':'beginnt'}`}</h1><p>${R.fin?'Wer hat sich verdächtig gemacht?':R.go?'Wort sagen, dann aufs Display tippen':'Tippt aufs Display, dann läuft die Zeit'}</p><div class="tag rn">${R.fin?ic('users')+'Alle Runden gespielt':ic('again')+(R.rounds?`Runde ${rd} von ${R.rounds}`:`Runde ${rd}`)}</div>${R.show?`<div class="tag rn">${cnt}</div>`:''}${ring()}</div><div class="foot">${foot}</div></div>`}
  return`<div class="screen two"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button>${pill()}${netB()}</div>
 <div class="qs">${R.show?`<small>${cnt}</small>`:''}${esc(R.crew)}</div>
-${R.players.map(p=>`<div class="an"><div class="av1"><small>${esc(p.label)}</small><b>${esc(txtOf(p))}</b></div>${hat(p.hat)}</div>`).join('')}</div>
-<div class="foot"><p class="empty" style="padding:0">Wessen Antwort passt nicht zur Frage?</p>${foot}</div></div>`};
+${antw().map(p=>R.anon?`<div class="an ano"><div class="av1"><b>${esc(txtOf(p))}</b></div></div>`:`<div class="an"><div class="av1"><small>${esc(p.label)}</small><b>${esc(txtOf(p))}</b></div>${hat(p.hat)}</div>`).join('')}</div>
+<div class="foot"><p class="empty" style="padding:0">${R.anon?'Welche Antwort passt nicht, und von wem ist sie?':'Wessen Antwort passt nicht zur Frage?'}</p>${foot}</div></div>`};
 VIEW.vote=()=>{const p=R.players[R.cur],k=picks();
  return`<div class="screen two"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button><div class="topr">${netB()}</div></div><div class="who vw"><span><em>${esc(p.label)}</em> wählt</span>${hat(p.hat)}</div><p class="vp">${freiW()?'Wer ist Imposter? Tippe auf alle, die du verdächtigst.':!k?'Diese Runde hat keinen Imposter.':k==1?'Wer ist der Imposter? Tippe auf eine Person.':`Wer ist Imposter? Tippe auf ${k} Personen.`}</p>
-<div class="g2">${R.players.filter(x=>x!==p).map(x=>`<button class="pick tap${U.sel.includes(x.id)?' on':''}" data-act="sel" data-arg="${x.id}" aria-pressed="${U.sel.includes(x.id)}">${G=='q'?`<small>${esc(txtOf(x))}</small>`:''}<span>${esc(x.label)}</span><em>${esc([...x.label][0].toUpperCase())}</em><i class="ck">${ic('check')}</i></button>`).join('')}</div></div><div class="foot"><button class="btn tap" data-act="cast" ${wahlOk(U.sel)?'':'disabled'}>${keinerT()&&!U.sel.length?'Es gibt keinen Imposter':'Stimme abgeben'}</button>${fremd(p)?'<button class="txt tap" data-act="back">Doch nicht hier abstimmen</button>':''}</div></div>`};
+<div class="g2">${R.players.filter(x=>x!==p).map(x=>`<button class="pick tap${U.sel.includes(x.id)?' on':''}" data-act="sel" data-arg="${x.id}" aria-pressed="${U.sel.includes(x.id)}">${G=='q'&&!R.anon?`<small>${esc(txtOf(x))}</small>`:''}<span>${esc(x.label)}</span><em>${esc([...x.label][0].toUpperCase())}</em><i class="ck">${ic('check')}</i></button>`).join('')}</div></div><div class="foot"><button class="btn tap" data-act="cast" ${wahlOk(U.sel)?'':'disabled'}>${keinerT()&&!U.sel.length?'Es gibt keinen Imposter':'Stimme abgeben'}</button>${fremd(p)?'<button class="txt tap" data-act="back">Doch nicht hier abstimmen</button>':''}</div></div>`};
 VIEW.voted=()=>{const t=tally(),o=t.out.map(x=>R.players.find(p=>p.id==x));
  return`<div class="screen two"><div class="main vd"><h1>${o.length?'Eure Wahl':freiW()?'Niemand gewählt':'Gleichstand'}</h1><p class="note">${freiW()?(o.length?`Mehr als die Hälfte der anderen verdächtigt ${o.length==1?'diese Person':'diese Personen'}. Lagt ihr richtig?`:'Keiner wird von mehr als der Hälfte der anderen verdächtigt. '+(keinerT()?'Gibt es überhaupt einen Imposter?':'Wer Imposter ist, kommt davon.')):o.length?(o.length==1?'Diese Person hat':'Diese Personen haben')+' die meisten Stimmen. Lagt ihr richtig?':'Niemand hat klar die meisten Stimmen. Der Imposter kommt davon, falls es einen gibt.'}</p>${o.map(p=>`<div class="el"><em>${esc([...p.label][0].toUpperCase())}</em>${hat(p.hat)}<b>${esc(p.label)}</b><span>${t.n[p.id]==1?'1 Stimme':t.n[p.id]+' Stimmen'}</span></div>`).join('')}</div><div class="foot">${gast()?warteT('Der Host löst gleich auf.'):RED('Auflösen? Halten')}</div></div>`};
 const board=()=>{const v=R.vote;if(!v)return'';const nm=x=>(R.players.find(p=>p.id==x)||{}).label;return`<div class="lab"><span>Punkte</span></div>${[...R.players].sort((a,b)=>(punkte()[b.id]||0)-(punkte()[a.id]||0)).map(p=>`<div class="rw pt"><div><b>${esc(p.label)}</b><small>tippte auf ${(R.votes[p.id]||[]).map(x=>esc(nm(x))).join(', ').replace(/, ([^,]*)$/,' und $1')||'niemanden'}</small></div>${v.gain[p.id]?`<u class="${v.gain[p.id]<0?'neg':''}">${v.gain[p.id]<0?'−'+-v.gain[p.id]:'+'+v.gain[p.id]}</u>`:''}<i>${punkte()[p.id]||0}</i></div>`).join('')}`};
@@ -473,7 +476,7 @@ VIEW.reveal=()=>{const im=R.players.filter(p=>p.imp),n=im.length,t=n?im.map(p=>p
 ${R.tipp?`<div class="rw tip${R.hit?' im':''}"><div><small>Tipp vom Imposter</small><b>${esc(R.tipp)}</b></div>${ic(R.hit?'check':'x')}${gast()?'':`<button class="link tap" data-act="judge">${R.hit?'Doch falsch':'Doch richtig'}</button>`}</div>`:''}${cr.length?`<div class="crew">${ic('users')}${cr.map(p=>`<span class="chip">${esc(p.label)}</span>`).join('')}</div>`:''}${board()}</div>${foot}</div>`}
  return`<div class="screen two"><div class="main" style="padding-top:0">${bk}<div class="res"><em>${L}</em>${tag}${out}<h1 style="font-size:${t.length<13?32:t.length<30?26:21}px">${esc(t)}</h1><p>${n?esc(R.imp):wI||'Ihr hattet alle dieselbe Frage.'}</p></div>
 <div class="qs cr"><small>${ic('users')}Crew</small>${esc(R.crew)}${n==nR()?'<small style="margin:6px 0 0">Hat niemand bekommen. Willkommen im Chaos.</small>':''}</div>
-${R.players.map(p=>`<div class="rw${p.imp?' im':''}"><span>${esc(p.label)}</span><b>${esc(txtOf(p))}</b>${v&&v.n[p.id]?`<s class="${v.out.includes(p.id)?'o':''}">${ic('vote')}${v.n[p.id]}</s>`:''}${p.imp?ic(R.know?'eye':'eyeoff'):''}</div>`).join('')}${board()}</div>${foot}</div>`};
+${R.anon2?antw().map(p=>`<div class="rw"><b>${esc(txtOf(p))}</b></div>`).join('')+'<p class="empty" style="padding:4px 0 8px">Wer was geantwortet hat, bleibt geheim.</p>':antw().map(p=>`<div class="rw${p.imp?' im':''}"><span>${esc(p.label)}</span><b>${esc(txtOf(p))}</b>${v&&v.n[p.id]?`<s class="${v.out.includes(p.id)?'o':''}">${ic('vote')}${v.n[p.id]}</s>`:''}${p.imp?ic(R.know?'eye':'eyeoff'):''}</div>`).join('')}${board()}</div>${foot}</div>`};
 const impT=t=>`<h1 style="font-size:${t.length<9?50:t.length<16?36:t.length<34?28:21}px">${esc(t)}</h1>`;
 VIEW.guess=()=>{const im=R.players.filter(p=>p.imp),n=im.length,v=R.vote;
  return`<div class="screen two"><div class="main" style="padding-top:0"><div class="top"><button class="bare tap" data-act="back" aria-label="Zurück">${ic('back')}</button></div><div class="res wr"><em>?</em><div><div class="tg">${n>1?n+' Imposter':'Imposter'}</div>${v&&v.res?`<div class="tg ${v.good?'':'bad'}">${v.res}</div>`:''}${impT(im.map(p=>p.label).join(', '))}</div></div>
@@ -485,7 +488,7 @@ const top_=(t,r='Fertig',i='')=>`<div class="grab"><div><h1>${t}</h1>${i}${r?`<b
 const tog=(act,on,icon,t,sub='',dis=false)=>`<button class="tg2 tap${on?' on':''}" data-act="tog" data-arg="${act}" role="switch" aria-checked="${!!on}" ${dis?'disabled':''}><i class="ic">${ic(icon)}</i><div>${t}${sub?`<small>${sub}</small>`:''}</div><i class="sw2"></i></button>`;
 const togs=()=>{const c=C(),ch=c.mode=='chaos',off='Im Chaos-Modus aus';return G=='w'
  ?tog('cat',c.cat,'tag','Kategorie anzeigen')+tog('hint',c.hint,'bulb','Hinweis anzeigen')+tog('each',mates(),'users','Imposter kennen sich',ch?off:'',ch)+tog('nofirst',c.nofirst&&!ch,'flag','Imposter beginnt nie',ch?off:'',ch)+tog('guess',c.guess,'pen','Imposter darf das Wort erraten','Ein Versuch nach der Auflösung'+(S.vote?', richtig gibt 1 Punkt':''))
- :tog('know',knows(),'mask','Imposter kennt die eigene Rolle',ch?off:'',ch)+tog('each',mates(),'users','Imposter kennen sich',ch?off:c.know?'':'Erfordert „Imposter kennt die eigene Rolle“',!knows())+tog('read',c.read,'eye','Erst alle lesen, dann antworten','Eine Runde nur zum Lesen, damit jeder überlegen kann')+tog('skip',c.skip,'useroff','Fragen über Mitspieler überspringen')};
+ :tog('know',knows(),'mask','Imposter kennt die eigene Rolle',ch?off:'',ch)+tog('each',mates(),'users','Imposter kennen sich',ch?off:c.know?'':'Erfordert „Imposter kennt die eigene Rolle“',!knows())+tog('read',c.read,'eye','Erst alle lesen, dann antworten','Eine Runde nur zum Lesen, damit jeder überlegen kann')+tog('skip',c.skip,'useroff','Fragen über Mitspieler überspringen')+tog('anon',c.anon,'eyeoff','Anonyme Antworten','In der Auswertung stehen nur die Antworten, ohne Namen')+(c.anon?`<div data-key="anon2">${tog('anon2',c.anon2,'mask',S.vote?'Auch nach dem Voting anonym':'Auch nach der Auflösung anonym','Ihr erfahrt, wer Imposter war, aber nicht, wer was geantwortet hat')}</div>`:'')};
 SH.rules=()=>{const c=C(),m=c.mode,ch=m=='chaos',w=weights(),p=pct();
  return top_('Imposter-Regeln','Fertig',`<button class="ib tap" data-act="info" aria-label="Erklärung">${ic('info')}</button>`)+`<div class="body"><div class="g2">${[['fest','Fest'],['zufall','Zufällig'],['chaos','Chaos'],['eigen','Benutzerdefiniert']].map(([k,t])=>`<button class="mode tap${m==k?' on':''}" data-act="mode" data-arg="${k}">${t}</button>`).join('')}</div>
 <div class="exp${U.info?' on':''}"><div><p>${{fest:'Jede Runde gibt es genau so viele Imposter, wie du einstellst.',zufall:'Mindestens einer, höchstens die halbe Gruppe. Wie viele, weiß keiner.',chaos:'Von niemandem bis zur halben Gruppe ist alles möglich. Beim Voting wählt jeder so viele, wie er will, auch niemanden.',eigen:'Du bestimmst, wie wahrscheinlich welche Anzahl ist. Tippe auf „Bearbeiten“ und zieh die Balken.'}[m]}</p></div></div>
@@ -556,7 +559,7 @@ function howMany(){const n=nP(),m=C().mode;if(m=='fest')return count();if(m=='ch
 function deal(){const x=pickItem();if(!x)return false;let[a,b='']=x[1];const q=G=='q',who=q&&isWho(a)&&isWho(b);
  if(q&&Math.random()<.5)[a,b]=[b,a];
  const n=howMany(),im=new Set(shuf(S.players.map(p=>p.id)).slice(0,n)),c=C(),m=c.mode;
- R={rid:uid(),o:{vote:S.vote,answer:S.answer},read:q&&c.read,phase:q&&c.read?'read':'ans',guess:!q&&c.guess,id:G+hash(x[1][0]),txt:x[1].join(' | '),mode:m,crew:a,imp:b,hint:!q&&c.hint?b:'',cat:!q&&c.cat?x[0].name:'',deck:x[0].name,own:x[0].id.startsWith('own:'),who,know:knows(),each:mates(),show:c.show&&(m=='zufall'||m=='eigen'),cur:0,t:0,go:!S.turn,fin:false,tsec:q?0:S.turn,rounds:S.rounds,votes:{},first:rnd(nP()),players:S.players.map((p,i)=>({id:p.id,label:pname(p,i),hat:p.hat,imp:im.has(p.id),read:false,done:false,ans:'',lock:''}))};
+ R={rid:uid(),o:{vote:S.vote,answer:S.answer},read:q&&c.read,phase:q&&c.read?'read':'ans',guess:!q&&c.guess,id:G+hash(x[1][0]),txt:x[1].join(' | '),mode:m,crew:a,imp:b,hint:!q&&c.hint?b:'',cat:!q&&c.cat?x[0].name:'',deck:x[0].name,own:x[0].id.startsWith('own:'),who,know:knows(),each:mates(),anon:q&&c.anon,anon2:q&&c.anon&&c.anon2,show:c.show&&(m=='zufall'||m=='eigen'),cur:0,t:0,go:!S.turn,fin:false,tsec:q?0:S.turn,rounds:S.rounds,votes:{},first:rnd(nP()),players:S.players.map((p,i)=>({id:p.id,label:pname(p,i),hat:p.hat,imp:im.has(p.id),read:false,done:false,ans:'',lock:'',mix:Math.random()}))};
  if(!q&&c.nofirst&&m!='chaos'){const cr=R.players.map((p,i)=>p.imp?-1:i).filter(i=>i>=0);if(cr.length)R.first=cr[rnd(cr.length)]}
  U.ans='';U.pick=null;U.sel=[];save();return true}
 let wl;const awake=async on=>{if(APK()){try{plug('LiveUpdate').wach({an:!!on})}catch(e){}return}try{if(on)wl=await navigator.wakeLock.request('screen');else if(wl){wl.release();wl=null}}catch(e){}};
@@ -795,7 +798,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)endHold();e
    Der Host führt die Runde und schickt nach jeder Änderung den ganzen Stand (snap) an alle. Gäste zeigen ihn an und melden nur,
    was sie antippen. PeerJS bringt die Handys über das Internet zusammen, danach reden sie direkt miteinander (WebRTC).
    N.role: '' aus, 'h' Host, 'g' Gast. N.st: 'verb' verbindet, 'da' verbunden, 'weg' unterbrochen. NV bei unverträglichen Änderungen erhöhen. */
-const NV=4,NKEY=KEY+'n',PRE='partyspiele-wlan-',ICE={iceServers:[{urls:'stun:stun.l.google.com:19302'}]};
+const NV=5,NKEY=KEY+'n',PRE='partyspiele-wlan-',ICE={iceServers:[{urls:'stun:stun.l.google.com:19302'}]};
 const N={role:'',st:'',code:'',me:'h',peer:null,conn:null,devs:new Map,pl:[],sc:{},stage:'',last:0,since:0,try:0,want:'',sent:new Map,raw:'',neu:false,wer:{},pi:[],dn:{}};
 const netz=()=>!!N.role,gast=()=>N.role=='g',punkte=()=>gast()?N.sc:S.scores;
 const nDevs=()=>[...N.devs.values()].filter(d=>d.c).length;
@@ -872,7 +875,7 @@ function mitRaus(id){if(nR()<=3)return toast('Mindestens 3 Spieler braucht ihr.'
  save();if((V=='pass'||V=='vote')&&vorbei())return;if(V=='vote'){U.sel=[];R.cur=0;stimmen('back')}refresh()}
 function mitRein(name){if(nP()>=20)return toast('Mehr als 20 passen nicht um ein Handy.');
  const h=S.players.map(p=>p.hat);let i=0;while(h.includes(i)&&i<23)i++;const p={id:uid(),name:str(name,18),hat:i};S.players.push(p);save();
- if(V=='pass'&&R.phase!='vote')R.players.push({id:p.id,label:pname(p,nP()-1),hat:i,imp:false,read:false,done:false,ans:'',lock:''});else toast(`${p.name} ist ab der nächsten Runde dabei`);refresh()}
+ if(V=='pass'&&R.phase!='vote')R.players.push({id:p.id,label:pname(p,nP()-1),hat:i,imp:false,read:false,done:false,ans:'',lock:'',mix:Math.random()});else toast(`${p.name} ist ab der nächsten Runde dabei`);refresh()}
 /* ----- Gast ----- */
 function beitreten(code,neu=true){trenne();if(neu){let alt;try{alt=JSON.parse(localStorage.getItem(NKEY))}catch(e){}N.role='g';N.me=alt&&/^\w+$/.test(alt.me)?alt.me:uid();N.code=code;N.st='verb';N.since=Date.now();N.raw='';N.stage='';N.sent.clear()}
  N.try=Date.now();const p=N.peer=new Peer(PRE+'g-'+uid()+uid(),{config:ICE,debug:0});
@@ -969,7 +972,7 @@ function qrSvg(t){const n=29,b=[...new TextEncoder().encode(t)],bits=[],put=(v,l
 /* ===== Gerät: Version, Updates, Installation, Android-App =====
    Kennungen: Schreibweise genau so lassen, App und GitHub lesen die Zahlen per Textsuche.
    APPV bei jeder Auslieferung + 1. NATV (= NAT in LiveUpdatePlugin.java) nur bei Änderungen am Android-Teil. */
-const APPV=23,NATV=1,VN='1.10',BETA=0;
+const APPV=25,NATV=1,VN='1.11',BETA=0;
 const SITE='https://bengbyte.github.io/partyspiele/',RAW='https://raw.githubusercontent.com/BenGbyte/partyspiele/main/',APKU='https://github.com/BenGbyte/partyspiele/releases/download/latest/Partyspiele.apk';
 const CAP=window.Capacitor,APK=()=>!!(CAP&&CAP.getPlatform&&CAP.getPlatform()=='android'),plug=n=>CAP&&CAP.Plugins&&CAP.Plugins[n];
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1;

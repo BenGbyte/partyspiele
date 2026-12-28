@@ -48,7 +48,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   const bild = (p, n) => process.env.BILDER && p.screenshot({ path: path.join(process.env.BILDER, n + '.png') });
 
   const host = await handy('Host'), a = await handy('A', 359, 802), b = await handy('B', 320, 568), alle = [host, a, b];
-  await host.evaluate(() => { S.players = ['Ada', 'Ben', 'Cem', 'Dia'].map((name, i) => ({ id: 'p' + i, name, hat: i })); S.q.skip = S.q.read = true; S.q.mode = 'chaos'; save() });
+  await host.evaluate(() => { S.players = ['Ada', 'Ben', 'Cem', 'Dia'].map((name, i) => ({ id: 'p' + i, name, hat: i })); S.q.skip = S.q.read = true; S.q.mode = 'chaos'; S.q.anon = S.q.anon2 = true; save() });
   await a.evaluate(() => { S.players[0].name = 'Privat'; save() });
   await bild(a, 'start');
   await tippe(host, A + '[data-game=q]'); await tippe(host, A + '[data-act=netz]'); await host.waitForFunction(() => N.st == 'da');
@@ -95,6 +95,10 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     await bild(b, 'warten-' + spiel);
     await antworte(b, 'Dia'); for (const p of alle) await bis(p, 'talk'); await warte(900);
     if (spiel == 'q') assert.equal(await a.locator(A + '.an').count(), 4), assert(await a.evaluate(() => R.players.every(p => p.ans.startsWith('Antwort'))));
+    if (spiel == 'q') {
+      const l = await Promise.all(alle.map(p => p.locator(A + '.an').allInnerTexts())); assert.deepStrictEqual(l[1], l[0]); assert.deepStrictEqual(l[2], l[0]);
+      assert.equal(await a.locator(A + '.an small, ' + A + '.an .hat').count(), 0); ok('q: anonyme Antworten, auf allen Handys gleich gemischt');
+    }
     ok(spiel + ': gleichzeitig antworten, alle landen zusammen in der Auswertung'); await bild(a, 'diskussion-' + spiel);
     if (spiel == 'w') {
       await tippe(a, A + 'h1'); assert.deepStrictEqual(await Promise.all(alle.map(p => p.evaluate(() => R.t))), [1, 1, 1]);
@@ -127,6 +131,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     }
     for (const p of alle) await bis(p, 'reveal'); await warte(900); await bild(a, 'aufloesung-' + spiel);
     const texte = await Promise.all(alle.map(p => p.evaluate(() => document.querySelector('.screen:not([inert]) .main').innerText.replace(/Doch (falsch|richtig)/, '').replace(/\s+/g, ' ')))); assert(texte[0] == texte[1] && texte[1] == texte[2]);
+    if (spiel == 'q') assert.equal(await a.locator(A + '.rw:not(.pt) span').count(), 0);
     ok(spiel + ': Voting und Auflösung auf allen Handys gleich');
     // Wer geantwortet hat, steht beim richtigen Handy, auch ohne Antippen in der Lobby
     assert(await host.evaluate(() => S.players.every(p => N.wer[p.id])));
