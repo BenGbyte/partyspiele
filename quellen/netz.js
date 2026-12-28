@@ -52,7 +52,7 @@ function vonGast(dev,m){
  push()}
 const ringK=()=>R.t+'/'+R.go,neuT=()=>G=='q'?'Neue Frage für alle':'Neues Wort für alle';
 /* Sind alle fertig, geht es auf jedem Handy gleichzeitig weiter */
-function vorbei(){if(!R.players.every(fertig))return false;closeAll();if(R.phase=='vote')go('voted','burst');else if(R.phase=='read'){R.phase='ans';go('pass','burst')}else{if(S.timer)R.end=Date.now()+S.timer*6e4;go('talk','burst')}return true}
+function vorbei(){if(!R.players.every(fertig))return false;closeAll();if(R.phase=='vote')go('voted','burst');else if(R.phase=='read'){R.phase='ans';go('pass','burst')}else{if(G=='q'&&S.timer)R.end=Date.now()+S.timer*6e4;go('talk','burst')}return true}
 /* Mitspieler während der Runde entfernen oder dazunehmen */
 function mitRaus(id){if(nR()<=3)return toast('Mindestens 3 Spieler braucht ihr.');
  const j=R.players.findIndex(p=>p.id==id);if(j<0)return;const p=R.players[j],k=nR(),pos=R.t%k,rd=Math.floor(R.t/k),pj=(j-R.first+k)%k,zwei=picks();
@@ -61,7 +61,8 @@ function mitRaus(id){if(nR()<=3)return toast('Mindestens 3 Spieler braucht ihr.'
  if(j<R.first)R.first--;R.first%=k-1;R.t=rd*(k-1)+(pj<pos?pos-1:pos);if(!R.fin&&R.rounds&&R.t>=R.rounds*(k-1))R.fin=true;
  delete R.votes[id];if(picks()!=zwei||Object.values(R.votes).some(v=>v.includes(id)))R.votes={};
  save();if(!(V=='pass'&&vorbei()))refresh()}
-function mitRein(name){if(nP()>=20)return toast('Mehr als 20 passen nicht um ein Handy.');
+function mitRein(name){if(S.players.some((p,i)=>pname(p,i).toLowerCase()==str(name,18).toLowerCase()))return toast(`„${str(name,18)}“ spielt schon mit.`);
+ if(nP()>=20)return toast('Mehr als 20 passen nicht um ein Handy.');
  const h=S.players.map(p=>p.hat);let i=0;while(h.includes(i)&&i<23)i++;const p={id:uid(),name:str(name,18),hat:i};S.players.push(p);save();
  if(V=='pass'&&R.phase!='vote')R.players.push({id:p.id,label:pname(p,nP()-1),hat:i,imp:false,read:false,done:false,ans:'',lock:''});else toast(`${p.name} ist ab der nächsten Runde dabei`);refresh()}
 /* ----- Gast ----- */
