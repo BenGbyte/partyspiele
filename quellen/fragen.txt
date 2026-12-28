@@ -32,16 +32,16 @@ Wie peinlich wäre jetzt eine Hausdurchsuchung bei dir, von 1 bis 10? | Wie saub
 Was tust du, um dem Nachbarn im Treppenhaus nicht zu begegnen? | Was tust du, wenn es klingelt und du niemanden erwartest?
 Wie viele Tage wohnt saubere Wäsche bei dir auf dem Stuhl? | Wie viele Tage steht bei dir eine Pfanne „zum Einweichen“?
 Was ist die dümmste Ausrede, mit der du je durchgekommen bist? | Was ist die dümmste Ausrede, mit der du je aufgeflogen bist?
-Was würde dein Kühlschrank über dich ausplaudern? | Was würde deine Matratze über dich ausplaudern?
+Was liegt bei dir immer neben dem Bett? | Was liegt bei dir immer in der Jackentasche?
 Was würdest du niemals gebraucht kaufen? | Was würdest du niemals verleihen?
 Wobei willst du auf keinen Fall gestört werden? | Wobei willst du auf keinen Fall erwischt werden?
 Was dauert immer länger als gedacht? | Was ist immer schneller vorbei als gedacht?
 Welchen Einkauf versteckst du an der Kasse unter anderen Sachen? | Welchen Einkauf legst du extra sichtbar aufs Band, um gut dazustehen?
 Wie viele Tüten trägst du auf einmal, nur um nicht zweimal zu laufen? | Wie viele Tüten liegen bei dir in der Tüte mit den Tüten?
-Was antwortest du, wenn du dreimal „Wie bitte?“ gesagt hast? | Was antwortest du, wenn der Kellner „Guten Appetit“ wünscht?
+Was vergisst du ständig? | Was verlierst du ständig?
 Womit beendest du ein Telefonat, das einfach nicht endet? | Womit entkommst du einem Gespräch im Supermarkt?
 Was ziehst du an, wenn du nur den Müll rausbringst? | Was ziehst du an, wenn du nur schnell zum Bäcker gehst?
-Welche Aufgabe erledigst du plötzlich gern, wenn du etwas Wichtiges tun solltest? | Welche Aufgabe hast du schon als „erledigt“ gemeldet, obwohl das gelogen war?
+Was schiebst du seit Wochen vor dir her? | Was machst du immer erst auf den letzten Drücker?
 Welches Tier hat deine Energie an einem Montagmorgen? | Welches Tier hat deine Energie, wenn der Lieferdienst klingelt?
 Was machst du heimlich gern? | Was machst du jeden Tag, obwohl es dich nervt?
 Wer in dieser Gruppe sagt „Ich bin in fünf Minuten da“ unter der Dusche? | Wer in dieser Gruppe steht schon eine halbe Stunde zu früh vor der Tür?
@@ -64,14 +64,14 @@ Wer in dieser Gruppe wirkt beim ersten Treffen am einschüchterndsten? | Wer in 
 Wer in dieser Gruppe würde eine Sekte gründen? | Wer in dieser Gruppe würde aus Versehen in einer Sekte landen?
 Wovor hast du Angst, obwohl es albern ist? | Wovor ekelst du dich am meisten?
 Welche Sprache klingt im Bett am besten? | Welche Sprache klingt immer wie ein Streit?
-Welche dunkle Seite von dir kennt hier keiner? | Welche schlechte Angewohnheit wirst du einfach nicht los?
+Welche Macke von dir magst du selbst? | Welche schlechte Angewohnheit wirst du einfach nicht los?
 Was ist das Dümmste, wofür du je Geld bezahlt hast? | Was ist das Dümmste, was du je für die Liebe getan hast?
-Wofür würdest du morgen im Gefängnis landen, wenn alles rauskommt? | Wofür würde dich deine Mutter bis heute enterben?
+Was wolltest du als Kind mal werden? | Was wolltest du als Kind auf keinen Fall werden?
 Wen hier würdest du nüchtern nie um Rat fragen? | Wen hier würdest du als Notfallkontakt eintragen?
 Womit hast du schon mal vor Fremden angegeben? | Womit hast du dich schon mal vor Fremden blamiert?
 Worauf bist du stolz, obwohl es unwichtig ist? | Worauf bist du neidisch, obwohl es albern ist?
 Womit nervst du deine Freunde? | Womit rettest du deinen Freunden den Tag?
-Wie viele Geheimnisse kennst du über Leute in diesem Raum? | Wie viele Geheimnisse hast du heute dabei?
+Wie viele enge Freunde hast du? | Wie vielen Leuten würdest du deinen Wohnungsschlüssel geben?
 Wie viele Minuten hältst du Smalltalk aus? | Wie viele Minuten kannst du eine Beleidigung für dich behalten?
 Für wie viel Euro würdest du dir die Augenbrauen abrasieren? | Für wie viel Euro würdest du einen Monat lang nur in Reimen sprechen?
 Für wie viel Euro würdest du deinen Vornamen ändern? | Für wie viel Euro würdest du deinen Geburtstag nie wieder feiern?
@@ -81,10 +81,10 @@ Welches Kompliment ist eigentlich eine Beleidigung? | Welches Kompliment hörst 
 Wer in dieser Gruppe hat das verrückteste Lachen? | Wer in dieser Gruppe lacht immer zu spät?
 Welche nutzlose Fähigkeit würdest du stolz in den Lebenslauf schreiben? | Welche nutzlose Fähigkeit hättest du gern?
 Was glauben Leute von dir, bis sie dich betrunken erleben? | Was glauben Leute von dir, bis sie dein Zimmer sehen?
-Welche Warnung sollte auf deinem Beipackzettel stehen? | Welche Nebenwirkung hat ein ganzer Tag mit dir?
+Was merkt man bei dir schon nach fünf Minuten? | Was merkt man bei dir erst nach ein paar Wochen?
 Wie anstrengend bist du hungrig, von 1 bis 10? | Wie anstrengend bist du verliebt, von 1 bis 10?
 Bei welcher Straftat würde deine Familie sofort sagen: „Passt zu dir“? | Welche Heldentat würde deine Familie dir niemals glauben?
-Welcher Titel stünde auf deiner Autobiografie? | Welcher Titel stünde auf der Anklageschrift gegen dich?
+Was war deine peinlichste Phase? | Was war deine schlimmste Frisur?
 Was ist das Peinlichste, worüber du je geweint hast? | Was ist das Peinlichste, worüber du je laut gelacht hast?
 Welche Lüge hast du als Kind geglaubt? | Welche Lüge glaubst du insgeheim heute noch?
 Bei welchem Film heulst du jedes Mal? | Bei welchem Film schläfst du jedes Mal ein?
@@ -92,15 +92,15 @@ Welche Regel brichst du fast jeden Tag? | Welche Regel würdest du niemals brech
 Was machen alle, obwohl es heimlich keiner mag? | Was machst du nur aus Höflichkeit?
 Welchem Promi siehst du verkatert am ähnlichsten? | Welcher Promi müsste dich in einem Film spielen?
 Welchen Satz sagst du so oft, dass man ihn auf ein Kissen sticken könnte? | Welchen Satz hört man von dir garantiert nie?
-Was wäre dein Name als Wrestler? | Was wäre dein Name als Schlagerstar?
+Welchen Spitznamen hattest du als Kind? | Welchen Spitznamen hättest du gern?
 Welcher Beruf wäre mit dir eine Gefahr für die Menschheit? | In welchem Beruf wärst du erschreckend gut?
 Was hast du bis zu einem peinlichen Alter falsch ausgesprochen oder verstanden? | Was hast du bis zu einem peinlichen Alter noch gemacht?
-Wie viele Tage könntest du dich verstellen, bis alle dein wahres Ich kennen? | Wie viele Tage hält ein guter Vorsatz bei dir?
+Wie viele Stunden Schlaf brauchst du, um nett zu sein? | Wie viele Stunden hast du letzte Nacht geschlafen?
 Wie alt fühlst du dich heute? | Wie alt benimmst du dich, wenn du krank bist?
 Bei welcher Kleinigkeit wirst du zum Diktator? | Bei welcher Kleinigkeit wirst du zum Kleinkind?
 Welche Kleinigkeit macht dir jemanden sofort unsympathisch? | Welche Kleinigkeit macht dir jemanden sofort sympathisch?
-Mit welchem Tier könntest du locker eine Stunde diskutieren? | Mit welchem Tier würdest du dir sofort eine Wohnung teilen?
-Welche Eigenschaft von dir verkaufst du als „Charme“? | Welche Eigenschaft von dir verkaufst du im Bewerbungsgespräch als „Stärke“?
+Welches Tier wärst du gern für einen Tag? | Welches Tier passt am besten zu deinem Charakter?
+Was hast du zuletzt fotografiert? | Was hast du zuletzt gegoogelt?
 
 # arbeit | Arbeit & Kollegen | klassiker
 Mit welcher Krankheit meldet man sich am besten krank? | Welche Krankheit glaubt dir kein Chef?
@@ -123,7 +123,7 @@ Für wie viel Euro würdest du deinem Chef den Rücken eincremen? | Für wie vie
 Welches Tier beschreibt deinen Chef? | Welches Tier beschreibt dich an einem Montagmorgen?
 Wer in dieser Gruppe heult heimlich auf dem Firmenklo? | Wer in dieser Gruppe schläft heimlich auf dem Firmenklo?
 Wie viele Kaffee brauchst du, bis du ansprechbar bist? | Wie viele Kaffee am Tag hält dein Herz aus?
-Womit bringt man den Drucker zum Laufen? | Womit bringt man einen Kollegen zum Laufen?
+Was nervt dich an Kollegen am meisten? | Was nervt Kollegen an dir am meisten?
 Wie viele Minuten dauert deine Mittagspause wirklich? | Wie viele Minuten dauert ein Meeting, das eine Mail hätte sein können?
 Wer in dieser Gruppe kommt im Schlafanzug ins Videomeeting? | Wer in dieser Gruppe vergisst im Meeting das Mikrofon auszuschalten?
 Wer in dieser Gruppe wird als Erstes befördert? | Wer in dieser Gruppe wird als Erstes gefeuert?
@@ -133,26 +133,26 @@ Wen hier würdest du als Assistenten durchs Büro jagen? | Wen hier würdest du 
 Womit rechtfertigst du eine Stunde auf der Bürotoilette? | Womit rechtfertigst du einen Mittagsschlaf unterm Schreibtisch?
 Wie überzeugend ist deine Hustenstimme am Telefon, von 1 bis 10? | Wie überzeugend ist dein „Freue mich aufs Meeting“, von 1 bis 10?
 Mit welchem Satz fliegst du garantiert aus dem Bewerbungsgespräch? | Mit welchem Satz bekommst du bestimmt nie wieder eine Gehaltserhöhung?
-Was würdest du mit dem Bürodrucker machen, wenn er bluten könnte? | Was würdest du mit dem Bürokopierer machen, wenn alle weg sind?
-Welche Todesart wäre ein vierstündiges Meeting? | Welches Tier überlebt locker ein vierstündiges Meeting?
+Was war dein schlimmster Job? | Was war dein allererster Job?
+Wie viel Euro im Monat wären dein Traumgehalt? | Wie viel Euro im Monat bräuchtest du, um nie wieder zu arbeiten?
 Mit welcher ausgedachten Allergie würdest du dich vor der Arbeit drücken? | Mit welchem ausgedachten Notfall würdest du ein Meeting verlassen?
-Was denkst du bei „Kannst du mal kurz?“ | Was sagst du bei „Kannst du mal kurz?“
+Um wie viel Uhr wärst du am liebsten mit der Arbeit fertig? | Um wie viel Uhr fängt dein Gehirn an zu arbeiten?
 Wer in dieser Gruppe sagt im Meeting „Wir sind doch eine Familie“? | Wer in dieser Gruppe tut im Meeting so, als hätte der Ton gefehlt?
 Wer in dieser Gruppe würde die eigene Oma dreimal sterben lassen für freie Tage? | Wer in dieser Gruppe würde sogar mit 40 Fieber noch arbeiten?
 Wie oft hast du dich schon krankgemeldet, obwohl du fit warst? | Wie oft bist du schon umgezogen?
 Wer in dieser Gruppe antwortet allen, obwohl nur einer gemeint war? | Wer in dieser Gruppe schreibt „wie bereits erwähnt“ und meint Krieg?
 Was steht in deinem ehrlichen Arbeitszeugnis? | Was steht in deiner ehrlichen Kündigung?
 Was wäre dein ehrlicher Jobtitel? | Was wäre der ehrliche Jobtitel deines Chefs?
-Welches Büromaterial wäre deine Waffe bei einer Zombieapokalypse? | Welches Büromaterial würdest du für dein letztes Hemd klauen?
+Was klaut jeder mal aus dem Büro? | Was liegt immer auf deinem Schreibtisch?
 Wie viele Minuten nach Feierabend bist du aus der Tür? | Wie viele Minuten vor Feierabend hörst du auf zu arbeiten?
 Welche Mail würdest du am letzten Tag an alle schicken? | Welches Foto von der Firmenfeier darf nie an alle gehen?
-Bei welchem Tier als Chef würde sich bei euch nichts ändern? | Bei welchem Tier als Kollege würde endlich mal was erledigt?
+Wie viele Jahre willst du noch arbeiten? | Wie viele Jahre würdest du es im selben Job aushalten?
 Womit fällst du im Büro auf, wenn du verkatert bist? | Womit tarnst du im Büro, dass du verkatert bist?
 Welches Lied läuft in deinem Kopf, wenn der Chef redet? | Welches Lied läuft in deinem Kopf, wenn du kündigst?
 Welcher Satz im Büro bedeutet eigentlich gar nichts? | Welcher Satz im Büro macht dich sofort wütend?
 Welcher Beruf klingt toll und ist in Wahrheit furchtbar? | Welchen Beruf könntest du keinen einzigen Tag machen?
 Was würdest du bei der Arbeit nur noch mit Schnaps machen? | Was würdest du bei der Arbeit nicht mal mit Schnaps machen?
-Welche Büropflanze bist du? | Welche Büropflanze würdest du qualvoll vertrocknen lassen?
+Was machst du in der Mittagspause am liebsten? | Was machst du als Erstes nach Feierabend?
 
 # familie | Familie | klassiker
 Welches Thema sprengt jedes Familienessen? | Welches Thema macht Oma richtig wütend?
@@ -164,12 +164,12 @@ Womit lügen Eltern ihre Kinder an? | Womit lügen Kinder ihre Eltern an?
 Worum prügelt sich deine Familie beim Erben? | Was will in deiner Familie niemand erben?
 Wie viel Euro kostet dein Schweigen beim Familienessen? | Für wie viel Euro würdest du dich enterben lassen?
 Welcher Verwandte flirtet betrunken mit jedem? | Welcher Verwandte sollte nie eine Rede halten?
-Welcher Vorname ruiniert ein Kind fürs Leben? | Welcher Vorname klingt schon als Baby nach Scheidung?
+Welcher Vorname ruiniert ein Kind fürs Leben? | Welcher Vorname klingt sofort nach Ärger?
 Was wissen deine Eltern bis heute nicht? | Was wüsstest du lieber nicht über deine Eltern?
 Wie viele Tage hältst du es bei deinen Eltern aus? | Wie viele Tage dürfte deine Schwiegermutter bei dir wohnen?
 Was hast du bei deinen Eltern gesehen und würdest es gern vergessen? | Was haben deine Eltern bei dir gesehen und nie angesprochen?
 Wen aus deiner Familie würdest du bei Ebay versteigern? | Wen aus deiner Familie würdest du nie allein mit dem Schnaps lassen?
-Wie viel Euro verlangst du, um deinen Onkel zu baden? | Wie viel Euro verlangst du für ein Jahr bei der Schwiegermutter?
+Wie viele Cousins und Cousinen hast du? | Wie viele Verwandte würdest du zu deiner Hochzeit einladen?
 Was packt dir Oma beim Abschied immer ein? | Was klaust du bei deinen Eltern aus dem Kühlschrank?
 Welchen Spruch deiner Eltern sagst du heute selbst? | Welchen Spruch deiner Eltern hast du gehasst?
 Wie viele Portionen zwingt Oma dir auf? | Wie viele Kilo nimmst du nach einer Woche bei Oma zu?
@@ -190,11 +190,11 @@ Welche App dürften deine Eltern niemals entdecken? | Welche App sollte man dein
 Was hast du kaputt gemacht und dem Haustier oder den Geschwistern angehängt? | Was hast du kaputt gemacht und bis heute nicht gebeichtet?
 Welche Drohung deiner Eltern hat immer funktioniert? | Welche Drohung deiner Eltern wurde nie wahr gemacht?
 Mit welchem Satz würdest du deine Mutter zum Umfallen bringen? | Mit welchem Satz würdest du deine Mutter zum Weinen vor Glück bringen?
-Was würdest du tun, wenn deine Eltern plötzlich Nudisten wären? | Was würdest du tun, wenn deine Oma plötzlich einen 30-Jährigen heiratet?
+Was gab es bei euch sonntags zu essen? | Was gab es bei euch, wenn keiner Lust zu kochen hatte?
 Wer in dieser Gruppe wurde als Kind garantiert mal im Supermarkt ausgerufen? | Wer in dieser Gruppe wurde als Kind garantiert mal zurückgelassen?
 Wie oft im Monat rufst du deine Eltern an? | Wie oft im Monat putzt du dein Bad?
 Welche Tradition gehört endlich abgeschafft? | Welche Tradition machst du nur Oma zuliebe mit?
-Wer in dieser Gruppe wird die Oma mit Tattoo oder der Opa mit Harley? | Wer in dieser Gruppe wird der Mensch, der Kindern den Ball nicht zurückgibt?
+Wer in dieser Gruppe war zu Hause das Lieblingskind? | Wer in dieser Gruppe war das schwarze Schaf der Familie?
 Was kocht deine Mutter besser als jedes Restaurant? | Was kocht deine Mutter, und keiner traut sich, etwas zu sagen?
 Welchen Rat von Papa hättest du besser nie befolgt? | Welchen Rat von Papa hättest du besser mal befolgt?
 Wie streng waren deine Eltern, von 1 bis 10? | Wie schlimm warst du als Teenager, von 1 bis 10?
@@ -208,7 +208,7 @@ In welchem Raum würdest du deine Eltern nie wieder ohne Klopfen besuchen? | In 
 
 # geld | Geld & Luxus | klassiker
 Was würdest du nicht mal für eine Million Euro tun? | Was würdest du schon für hundert Euro tun?
-Wie viel Prozent deines Geldes gehen für Unsinn drauf? | Wie viel Prozent deines Gehalts würdest du für dreimal Sex die Woche abgeben?
+Wie viel Prozent deines Geldes gehen für Essen drauf? | Wie viel Prozent deines Geldes gehen für Unsinn drauf?
 Was sollte die Krankenkasse endlich bezahlen? | Was sollte für dich lebenslang gratis sein?
 Was würdest du klauen, wenn es garantiert keiner merkt? | Was hast du als Kind mal geklaut?
 Wer in dieser Gruppe rechnet im Restaurant auf den Cent genau ab? | Wer in dieser Gruppe hat zufällig immer das Portemonnaie vergessen?
@@ -223,7 +223,7 @@ Wen hier würdest du als Millionär sofort aushalten? | Wem hier würdest du als
 Wer in dieser Gruppe feilscht sogar im Supermarkt? | Wer in dieser Gruppe ist schon am Monatsanfang pleite?
 Für wie viel Euro würdest du eine Woche nicht duschen? | Für wie viel Euro würdest du eine Woche kein Wort sagen?
 Womit protzen Neureiche? | Womit protzt man, wenn man eigentlich pleite ist?
-Welchen Namen bekäme deine Jacht? | Welchen Namen bekäme deine Bank?
+Was war dein teuerster Fehlkauf? | Was war das Teuerste, das du je kaputt gemacht hast?
 Worüber würdest du dich als Millionär beschweren? | Worüber beschweren sich nur reiche Leute?
 Für wie viel Euro würdest du einen Kaktus umarmen? | Für wie viel Euro würdest du zehn Minuten in einem eiskalten See stehen?
 Für wie viel Euro würdest du einen Tag als Butler arbeiten? | Für wie viel Euro würdest du einen Tag im Hühnerkostüm herumlaufen?
@@ -234,8 +234,8 @@ Wer in dieser Gruppe würde im Casino alles auf Rot setzen? | Wer in dieser Grup
 Wen hier würdest du zehntausend Euro für dich anlegen lassen? | Wen hier würdest du nicht mal zehn Euro leihen?
 Mit welcher Geschäftsidee wirst du reich? | Mit welcher Geschäftsidee gehst du garantiert pleite?
 Wie lange würdest du als Millionär normal bleiben, in Tagen? | Wie lange wäre deine erste Million weg, in Tagen?
-Womit würdest du als Milliardär alle in den Wahnsinn treiben? | Womit würdest du als Milliardär die Welt verschlimmern?
-Welchen völlig sinnlosen Angestellten hättest du als Millionär? | Welche Aufgabe hätte dein Butler jeden Morgen zuerst?
+Was würdest du mit einem Lottogewinn zuerst kaufen? | Was würdest du dir nie kaufen, egal wie reich du bist?
+Wie viel Euro darf ein Abendessen für dich höchstens kosten? | Wie viel Euro hat dein teuerstes Kleidungsstück gekostet?
 Was sagst du, wenn die Karte an der Kasse abgelehnt wird? | Was sagst du, wenn jemand dich an Schulden erinnert?
 Welche Ausgabe nennst du „Investition“, obwohl es Blödsinn war? | Welche Ausgabe nennst du „Notfall“, obwohl es Pizza war?
 Für wie viel Euro würdest du deinen Namen in „Klobürste“ ändern lassen? | Für wie viel Euro würdest du ein Jahr mit Clownsnase zur Arbeit gehen?
@@ -243,20 +243,20 @@ Für wie viel Euro dürfte ein Fremder eine Woche in deinem Bett schlafen? | Fü
 Für wie viel Euro würdest du deinem besten Freund ein Jahr lang nicht antworten? | Für wie viel Euro würdest du deinen besten Freund live im Radio verpetzen?
 Für wie viel Euro würdest du dir „Kein Rückgaberecht“ auf den Po tätowieren? | Für wie viel Euro würdest du dir ein Preisschild auf die Stirn tätowieren?
 Wie viel Euro wärst du auf dem Flohmarkt wert? | Wie viel Euro Lösegeld würde deine Familie höchstens für dich zahlen?
-Welcher Gegenstand wäre auf deinem Fahndungsfoto nach dem Bankraub zu sehen? | Welche Verkleidung trägst du beim Bankraub?
+Wofür sparst du gerade? | Wofür hast du zuletzt zu viel bezahlt?
 Wer in dieser Gruppe verliert den Lottoschein mit dem Hauptgewinn? | Wer in dieser Gruppe verrät uns den Lottogewinn erst nach zehn Jahren?
 Welcher Kauf hat sich richtig gelohnt? | Welchen Kauf hast du vor allen geheim gehalten?
 Wie viel Euro hast du gerade im Portemonnaie? | Wie viel Euro ist dir ein guter Haarschnitt wert?
 Wer in dieser Gruppe fährt für zwei Cent billigeres Benzin durch die Stadt? | Wer in dieser Gruppe zahlt acht Euro für einen Kaffee mit Schaumherz?
 Was würdest du als Erstes tun, wenn aus Versehen eine Million auf dem Konto liegt? | Was würdest du als Erstes tun, wenn dein Konto plötzlich leer ist?
 Was klaust du ohne schlechtes Gewissen aus jedem Hotel? | Was klaust du ohne schlechtes Gewissen bei deinen Eltern?
-Mit welchem Verkaufstalent könntest du sofort betrügen? | Mit welchem erfundenen Heilmittel würdest du reich?
-Was wäre dein erster Satz als neureicher Schnösel? | Was wäre dein erster Satz als Bettler in der Fußgängerzone?
+Wie viel Euro Trinkgeld gibst du beim Friseur? | Wie viel Euro steckst du einem Straßenmusiker zu?
+Was kaufst du immer in der teuren Variante? | Was kaufst du immer in der billigsten Variante?
 Wie geizig bist du, von 1 bis 10? | Wie leicht bist du zu bestechen, von 1 bis 10?
-Welches Haustier hättest du nur, um reich zu wirken? | Welches Haustier würdest du am ehesten vermieten?
-Mit welchem Einkauf hat dich Werbung nachts um eins erwischt? | Mit welchem Einkauf würdest du jeden Bankberater zum Heulen bringen?
+Was hast du zuletzt online bestellt? | Was hast du zuletzt zurückgeschickt?
+Wie viele Abos bezahlst du gerade? | Wie viele Abos bezahlst du, ohne sie zu nutzen?
 Was trägst du, wenn du beim Vermieter arm wirken willst? | Was trägst du, wenn du beim Vermieter reich wirken willst?
-Bei welchem Betrag würdest du sogar freundlich zu deinem Erzfeind sein? | Bei welchem Betrag würdest du sofort eine Woche schweigen?
+Ab welchem Betrag überlegst du vor dem Kauf eine Nacht? | Bis zu welchem Betrag kaufst du, ohne nachzudenken?
 
 # koerper | Körper & Gesundheit | klassiker
 Welches Geräusch macht dein Körper morgens? | Welches Geräusch macht jeder beim Hinsetzen?
@@ -276,7 +276,7 @@ Wer in dieser Gruppe geht ins Gym und macht nur Fotos? | Wer in dieser Gruppe za
 An welcher Stelle würdest du dich nie tätowieren lassen? | An welcher Stelle würdest du dich nie piercen lassen?
 Wie viele Minuten duschst du? | Wie viele Minuten sitzt du auf dem Klo?
 Wie viele Stockwerke schaffst du, bis du stirbst? | Wie viele Kniebeugen schaffst du, bis du stirbst?
-Für wie viel Euro würdest du dir eine dritte Brustwarze annähen lassen? | Für wie viel Euro würdest du alle Zähne verlieren?
+Für wie viel Euro würdest du dir die Haare grün färben? | Für wie viel Euro würdest du ein Jahr auf Süßes verzichten?
 Mit wem hier würdest du den Körper tauschen? | Mit wem hier würdest du nur das Gesicht tauschen?
 Bei welchem Arzt stirbst du vor Scham? | Welchen Arzt schiebst du seit Jahren vor dir her?
 Welches Geräusch macht dein Knie? | Welches Geräusch macht dein Bauch in stillen Momenten?
@@ -285,10 +285,10 @@ Wer in dieser Gruppe wird beim Blutabnehmen ohnmächtig? | Wer in dieser Gruppe 
 Wer in dieser Gruppe kommt in keine enge Hose mehr rein? | Wer in dieser Gruppe trägt noch Hosen von vor zehn Jahren?
 Wer in dieser Gruppe macht Yoga und bleibt in der Pose stecken? | Wer in dieser Gruppe schläft beim Yoga ein?
 Wen hier würdest du dir die Haare schneiden lassen? | Wen hier würdest du dir den Rücken massieren lassen?
-Welches Körperteil von dir würde als Erstes kündigen? | Welches Körperteil von dir arbeitet seit Jahren schwarz?
+Welches Körperteil magst du an dir am liebsten? | Welches Körperteil tut dir am häufigsten weh?
 Wie fit bist du nach drei Stockwerken, von 1 bis 10? | Wie sexy joggst du, von 1 bis 10?
 Welches Geräusch verrät, dass du über 30 bist? | Welches Geräusch machst du beim Dehnen?
-Wie würdest du deinen Bauch nennen, wenn er einen Namen bräuchte? | Wie würdest du deinen linken Fuß nennen, wenn er einen Namen bräuchte?
+Wie viele Stunden schläfst du am Wochenende? | Wie viele Stunden sitzt du am Tag?
 Was sagst du dem Arzt, wenn er fragt, wie viel du trinkst? | Was sagst du dem Arzt, wenn er fragt, wie viel Sport du machst?
 Was tust du kurz vor dem Zahnarzt, um dein Gewissen zu beruhigen? | Was tust du kurz vor dem Wiegen, um leichter zu sein?
 Womit hast du dich schon mal auf die dümmste Art verletzt? | Womit hast du dich schon mal vor dem Schulsport gedrückt?
@@ -299,13 +299,13 @@ Wer in dieser Gruppe hat mit Männergrippe schon das Testament geschrieben? | We
 Wie viele Liegestütze schaffst du am Stück? | Wie viele Kekse schaffst du am Stück?
 Was gilt als gesund, ist aber Quatsch? | Was machst du nur fürs gute Gewissen?
 Wer in dieser Gruppe schläft beim Zahnarzt ein? | Wer in dieser Gruppe beißt dem Zahnarzt in den Finger?
-Welches Körperteil würdest du vermieten? | Welches Körperteil würdest du einschicken, wenn darauf Garantie wäre?
+Wie oft im Jahr bist du krank? | Wie oft im Jahr gehst du zum Zahnarzt?
 Womit würdest du im Krankenhaus alle Schwestern und Pfleger nerven? | Womit würdest du im Krankenhaus als Patient sofort rausfliegen?
-Welchen Muskel benutzt du als einzigen täglich? | Welchen Muskel hast du noch nie benutzt?
+Welchen Sport hast du als Kind gemacht? | Welchen Sport würdest du nie ausprobieren?
 Was ist deine Ausrede, wenn die Hose nicht mehr zugeht? | Was ist deine Ausrede, wenn du beim Sport schon nach zwei Minuten aufhörst?
 Welches Tier läuft genauso elegant wie du? | Welches Tier schwimmt genauso elegant wie du?
 Nach wie vielen Minuten Yoga würdest du anfangen zu fluchen? | Nach wie vielen Minuten Joggen brauchst du einen Krankenwagen?
-Was flüstert dir der Kühlschrank bei einer Diät zu? | Was flüstert dir die Waage nach Weihnachten zu?
+Wovon bekommst du sofort Kopfschmerzen? | Wovon wird dir sofort schlecht?
 Mit welchem Tattoo würdest du deine Mutter zum Weinen bringen? | Mit welchem Piercing würdest du deine Mutter zum Weinen bringen?
 Was zeigst du dem Friseur und bekommst etwas völlig anderes? | Was sagst du dem Friseur, wenn die Frisur furchtbar ist?
 Wie viele Tage überlebst du ohne Zucker, bevor jemand sterben muss? | Wie viele Tage überlebst du ohne Kaffee, bevor jemand weint?
@@ -316,7 +316,7 @@ Welche Soße würdest du sogar vom Boden lecken? | Welche Soße steht bei dir se
 Was gehört auf keinen Fall in einen Döner? | Was gehört auf keinen Fall in einen Salat?
 Wie viele Sekunden ist Essen vom Boden noch gut? | Wie viele Tage ist Pizza im Kühlschrank noch gut?
 Welches Essen macht beim ersten Date garantiert Probleme? | Welches Essen macht im Zugabteil garantiert Feinde?
-Welches Essen riecht nach nassem Hund? | Welches Essen riecht so gut, dass du schwach wirst?
+Welches Essen hast du als Kind gehasst und magst es heute? | Welches Essen hast du als Kind geliebt und magst es heute nicht mehr?
 Welches Essen würdest du deinem schlimmsten Feind kochen? | Welches Essen gäbe es bei dir im Gefängnis jeden Tag?
 Was hast du schon vom Boden gegessen? | Was hast du schon lange abgelaufen gegessen?
 Wer in dieser Gruppe isst immer von fremden Tellern? | Wer in dieser Gruppe teilt sein Essen niemals?
@@ -342,10 +342,10 @@ Bei welcher Bestellung schämst du dich vor dem Lieferboten? | Bei welcher Beste
 Womit würdest du beim perfekten Dinner alle vergiften? | Womit würdest du beim perfekten Dinner sofort gewinnen?
 Welches Essen kann man unmöglich sexy essen? | Welches Essen kann man nur mit Lätzchen essen?
 Für welches Essen würdest du einem Kind den Platz in der Schlange wegnehmen? | Für welches Essen würdest du nachts um drei das Haus verlassen?
-Welches Lebensmittel wärst du? | Welches Lebensmittel wäre deine Schwiegermutter?
+Was bestellst du immer beim Italiener? | Was bestellst du immer beim Asiaten?
 Was sagst du, wenn das Essen bei Freunden furchtbar schmeckt? | Was sagst du, wenn jemand nach deinen Pommes greift?
 Wie gut kochst du, von 1 bis 10? | Wie gut lügst du beim Satz „Schmeckt super“, von 1 bis 10?
-Welches Gewürz würde deinen Charakter beschreiben? | Welcher Käse würde deinen Charakter beschreiben?
+Was kannst du kochen, ohne ins Rezept zu schauen? | Was hast du zuletzt gekocht?
 Mit welcher Zutat bringt man jeden Italiener zum Weinen? | Mit welcher Zutat rettest du alles, was du verkocht hast?
 Welches Essen isst du mit Messer und Gabel nur vor fremden Leuten? | Welches Essen isst du über dem Spülbecken wie ein Tier?
 Was würdest du essen, wenn morgen die Welt untergeht? | Was würdest du nicht mal essen, wenn morgen die Welt untergeht?
@@ -357,8 +357,8 @@ Wie viele Chicken Nuggets sind eine Portion für dich? | Wie viele Fischstäbche
 Welche Pizzabestellung ist ein Trennungsgrund? | Welche Dönerbestellung ist ein Trennungsgrund?
 Welches Essen würdest du nur mit Augenbinde runterkriegen? | Welches Essen sieht aus, als hätte es schon mal jemand gegessen?
 Bei welchem Essen hörst du erst auf, wenn dir schlecht ist? | Bei welchem Essen wird dir schon beim Geruch schlecht?
-Was würde auf der Speisekarte deines Restaurants stehen? | Was würde in den Bewertungen deines Restaurants stehen?
-Welches Getränk beschreibt deine Persönlichkeit? | Welches Getränk beschreibt die Person links von dir?
+Wie viele Scheiben Brot isst du zum Frühstück? | Wie viele Tassen Kaffee trinkst du am Tag?
+Was trinkst du morgens als Erstes? | Was trinkst du abends als Letztes?
 Womit versuchst du, einen leeren Kühlschrank in ein Menü zu verwandeln? | Womit versuchst du, angebranntes Essen zu tarnen?
 Was sagst du dem Lieferboten, wenn du in Unterhose öffnest? | Was sagst du dem Lieferboten, wenn er vier Portionen für dich allein bringt?
 
@@ -449,8 +449,8 @@ Mit welchem Kampfnamen steigst du in den Ring? | Mit welchem Lied läufst du in 
 Wie viele Pizzen schaffst du an einem Abend? | Wie viele Tage könntest du nur Pizza essen?
 Was wäre deine Ausrede nach einer Niederlage gegen ein Kind? | Was wäre deine Ausrede nach einer Niederlage gegen deine Oma?
 Worin würdest du sogar deine Oma eiskalt besiegen? | Worin hätte sogar deine Oma gegen dich leichtes Spiel?
-Wer in dieser Gruppe würde bei einer Kissenschlacht im Krankenhaus landen? | Wer in dieser Gruppe würde bei einer Kissenschlacht einen Stein einnähen?
-Wer in dieser Gruppe verliert ein Wettrennen gegen einen Mops? | Wer in dieser Gruppe verliert ein Schachspiel gegen einen Mops?
+Wer in dieser Gruppe gewinnt beim Armdrücken? | Wer in dieser Gruppe gewinnt beim Wetttrinken?
+Wer in dieser Gruppe gewinnt jedes Quiz? | Wer in dieser Gruppe gewinnt jede Diskussion?
 Wer in dieser Gruppe würde für einen Pokal aus Plastik über Leichen gehen? | Wer in dieser Gruppe würde einen Pokal fürs Schlafen gewinnen?
 Wer in dieser Gruppe überlebt die Hungerspiele am längsten? | Wer in dieser Gruppe stirbt bei den Hungerspielen schon in der Umkleide?
 Wer in dieser Gruppe fragt beim Quiz heimlich das Handy auf dem Klo? | Wer in dieser Gruppe ruft beim Quiz sehr laut die falsche Antwort?
@@ -459,7 +459,7 @@ Wie viele Tore würdest du gegen Manuel Neuer schießen, bei 100 Versuchen? | Wi
 Welches Spiel endet bei euch immer im Streit? | Bei welchem Spiel schummelst du jedes Mal?
 In welcher Hausarbeit bist du absichtlich so schlecht, dass keiner mehr fragt? | In welcher Hausarbeit bist du heimlich Weltmeister?
 Wie gut kannst du einparken, von 1 bis 10? | Wie gut kannst du tanzen, von 1 bis 10?
-Welchen Preis hättest du dieses Jahr fürs Peinlichsein verdient? | Welchen Preis hättest du dieses Jahr fürs Durchhalten verdient?
+Wie viele Kniebeugen schaffst du am Stück? | Wie viele Bahnen schaffst du im Schwimmbad?
 Welcher Gegner hier wäre dir beim Ringen am unangenehmsten? | Welcher Gegner hier würde beim Ringen sofort lachen?
 Wie viele Runden Monopoly überlebt deine Freundschaft? | Wie viele Runden Uno mit +4 überlebt deine Freundschaft?
 Was würdest du tun, um eine Wette nicht einlösen zu müssen? | Was müsste der Verlierer einer Wette bei dir machen?
@@ -490,7 +490,7 @@ Wer in dieser Gruppe landet mal nackt in den Nachrichten? | Wer in dieser Gruppe
 Wer in dieser Gruppe gibt sein Handy sofort zum Lesen her? | Wer in dieser Gruppe räumt sein Handy vorher noch schnell auf?
 Wer in dieser Gruppe würde sogar mit einem Roboter flirten? | Wer in dieser Gruppe würde sogar mit einem Türsteher diskutieren?
 Wer in dieser Gruppe würde sich im Baumarkt verlaufen? | Wer in dieser Gruppe würde im Baumarkt einziehen?
-Wer in dieser Gruppe würde Aliens zum Kaffee einladen? | Wer in dieser Gruppe würde Aliens ein Abo verkaufen?
+Wer in dieser Gruppe kommt immer zu spät? | Wer in dieser Gruppe sagt immer in letzter Minute ab?
 Wer in dieser Gruppe lacht über die eigenen Witze? | Wer in dieser Gruppe versteht Witze erst am nächsten Tag?
 Wer in dieser Gruppe würde im Kloster nach einem Tag rausfliegen? | Wer in dieser Gruppe würde im Kloster endlich Ruhe finden?
 Wer in dieser Gruppe würde einen Marathon auf dem Sofa gewinnen? | Wer in dieser Gruppe würde einen Marathon aus Versehen mitlaufen?
@@ -498,14 +498,14 @@ Wer in dieser Gruppe würde nach drei Tagen auf der Insel mit einer Kokosnuss re
 Wer in dieser Gruppe wird vom eigenen Haustier erzogen? | Wer in dieser Gruppe würde dem Haustier einen eigenen Stuhl decken?
 Wer in dieser Gruppe hat den Ausweis mit dem schlimmsten Foto? | Wer in dieser Gruppe sieht auf jedem Foto aus wie ein Fahndungsbild?
 Wer in dieser Gruppe wird beim Rückwärtseinparken gefilmt? | Wer in dieser Gruppe filmt andere beim Rückwärtseinparken?
-Wer in dieser Gruppe würde mit einem Geist sofort Bier trinken? | Wer in dieser Gruppe würde von einem Geist Miete verlangen?
+Wer in dieser Gruppe fährt am schlechtesten Auto? | Wer in dieser Gruppe ist der schlimmste Beifahrer?
 Wer in dieser Gruppe verschickt beim Lästern den Screenshot an die falsche Person? | Wer in dieser Gruppe wird gerade in einem anderen Chat besprochen?
 Wer in dieser Gruppe wäre als Superheld völlig nutzlos? | Wer in dieser Gruppe wäre als Superschurke erschreckend gut?
-Wer in dieser Gruppe würde beim Yoga pupsen? | Wer in dieser Gruppe würde dem Pups beim Yoga applaudieren?
+Wer in dieser Gruppe weint bei Disneyfilmen? | Wer in dieser Gruppe schläft bei jedem Film ein?
 Wer in dieser Gruppe ist der Grund für ein Warnschild? | Wer in dieser Gruppe liest als Einziger Warnschilder?
-Wer in dieser Gruppe hat das Gehirn eines Genies und das Leben eines Clowns? | Wer in dieser Gruppe tut klug und googelt alles heimlich?
+Wer in dieser Gruppe gibt die besten Ratschläge? | Wer in dieser Gruppe hält sich nie an die eigenen Ratschläge?
 Wer in dieser Gruppe kriegt im Escape Room Panik? | Wer in dieser Gruppe reißt im Escape Room die Steckdose raus?
-Wer in dieser Gruppe heiratet irgendwann einen Kaktus? | Wer in dieser Gruppe heiratet irgendwann das eigene Spiegelbild?
+Wer in dieser Gruppe wird mal am reichsten? | Wer in dieser Gruppe wird mal am ältesten?
 Wer in dieser Gruppe wäre die schlechteste Geisel? | Wer in dieser Gruppe wäre der schlechteste Geheimagent?
 Wer in dieser Gruppe hat den Führerschein im Lotto gewonnen? | Wer in dieser Gruppe hat das Abi im Überraschungsei gefunden?
 Wer in dieser Gruppe würde Oma beim Kartenspielen abzocken? | Wer in dieser Gruppe würde einem Baby den Schnuller klauen?
@@ -513,7 +513,7 @@ Wer in dieser Gruppe zerstört eine Überraschungsparty durch zu frühes Rufen? 
 Wer in dieser Gruppe sagt beim Arzt „Ihnen auch“, wenn er gute Besserung wünscht? | Wer in dieser Gruppe sagt aus Versehen „Mama“ zum Chef?
 Wer in dieser Gruppe wäre bei einer Zeugenaussage völlig nutzlos? | Wer in dieser Gruppe würde schon bei der Fahrkartenkontrolle alles gestehen?
 Wer in dieser Gruppe hält einen Mittagsschlaf für eine Leistung? | Wer in dieser Gruppe hält Atmen schon für Sport?
-Wer in dieser Gruppe wird irgendwann von einer Möwe ausgeraubt? | Wer in dieser Gruppe raubt irgendwann eine Möwe aus?
+Wer in dieser Gruppe braucht morgens am längsten im Bad? | Wer in dieser Gruppe braucht im Restaurant am längsten beim Bestellen?
 Wer in dieser Gruppe bleibt in einer Drehtür stecken? | Wer in dieser Gruppe drückt minutenlang gegen eine Tür mit „Ziehen“?
 Wer in dieser Gruppe hat eine WhatsApp-Gruppe nur mit sich selbst? | Wer in dieser Gruppe lacht über die eigenen alten Nachrichten?
 Wer in dieser Gruppe wäre ein grauenhafter Stripper? | Wer in dieser Gruppe wäre ein erschreckend guter Stripper?
@@ -548,26 +548,26 @@ Welche Weisheit fällt dir nur betrunken ein? | Welche Frage stellst du dir nur 
 Welches Tier würde deinen Gang nach acht Bier am besten beschreiben? | Welches Tier würde deinen Gesang nach acht Bier am besten beschreiben?
 Was entschuldigst du am nächsten Morgen vorsichtshalber bei allen? | Was leugnest du am nächsten Morgen, obwohl es ein Video gibt?
 Wie überzeugend sagst du betrunken „Ich bin nüchtern“, von 1 bis 10? | Wie tot fühlst du dich mit Kater, von 1 bis 10?
-Welche Fremdsprache sprichst du nur betrunken fließend? | Welche Sportart beherrschst du nur betrunken?
+Welche Fremdsprache sprichst du nur betrunken fließend? | Welche Fremdsprache würdest du gern können?
 Womit hast du betrunken schon mal gekuschelt? | Womit hast du betrunken schon mal gestritten?
-Was würde deine Leber dir schreiben, wenn sie könnte? | Was würde dein Kopf dir am Sonntagmorgen schreiben?
+Was trinkst du, wenn du es krachen lassen willst? | Was trinkst du, wenn du morgen früh rausmusst?
 Für wie viel Euro würdest du verkatert neben einem Schlagzeug schlafen? | Für wie viel Euro würdest du verkatert eine Fischsuppe frühstücken?
-Was denkst du in der Sekunde, in der sich das Bett dreht? | Was denkst du in der Sekunde, in der du dein Handy am Morgen öffnest?
+Was isst du betrunken am liebsten? | Was isst du mit Kater am liebsten?
 Welche Ausrede hast du für den Kater beim Brunch mit den Eltern? | Welche Ausrede hast du für den Kater auf der Arbeit?
 Nach wie vielen Drinks schreibst du deiner alten Flamme? | Nach wie vielen Tagen ohne Sport bekommst du ein schlechtes Gewissen?
 Was hilft wirklich gegen Kater? | Was hilft wirklich gegen Liebeskummer?
 Wie betrunken warst du beim letzten Mal, von 1 bis 10? | Wie stolz bist du gerade auf dein Leben, von 1 bis 10?
 Wer in dieser Gruppe hat betrunken schon mal eine Schaufensterpuppe angeflirtet? | Wer in dieser Gruppe hat betrunken schon mal einem Hund alles erzählt?
 Was hast du betrunken schon mal bestellt? | Was steht auf deinem Wunschzettel?
-Wie heißt dein betrunkenes zweites Ich? | Wie heißt der Kater, wenn er ein Haustier wäre?
+Wie alt warst du bei deinem ersten Rausch? | Wie alt warst du bei deinem ersten Kuss?
 Welchen Beruf könntest du auch betrunken ausüben? | Welchen Beruf will man auf keinen Fall mit Kater haben?
 Mit welchem Schnaps würdest du dich nie wieder versöhnen? | Mit welchem Schnaps würdest du eine Wunde desinfizieren?
-Was würdest du mit Kater für ein kaltes Wasser am Bett eintauschen? | Was würdest du mit Kater für absolute Stille eintauschen?
+Um wie viel Uhr warst du nach deiner längsten Nacht zu Hause? | Um wie viel Uhr stehst du mit Kater auf?
 Was verlierst du beim Trinken zuerst? | Was findest du beim Trinken plötzlich wieder?
 Wen hast du betrunken schon mal für jemand anderen gehalten? | Wen hast du betrunken schon mal viel zu lange umarmt?
 Welchen Satz sagst du immer kurz vor dem Absturz? | Welchen Satz sagst du immer kurz nach dem Aufwachen mit Kater?
-Was steht in den Google-Suchen von dir um vier Uhr nachts? | Was steht in deinen Notizen von einer Nacht, an die du dich nicht erinnerst?
-Womit versuchst du, den Schlüssel ins Schloss zu treffen? | Womit versuchst du, leise nach Hause zu kommen, und scheiterst?
+Was bestellst du an der Bar, wenn jemand anders zahlt? | Was bestellst du an der Bar, wenn du fast pleite bist?
+Welcher Drink schmeckt dir nur betrunken? | Welchen Drink kannst du seit einem Absturz nicht mehr riechen?
 Welches Kompliment machst du betrunken jedem? | Welche Beleidigung rutscht dir betrunken raus?
 
 # festival | Festival & Konzert | party
@@ -587,7 +587,7 @@ Wie viele Unterhosen packst du für vier Tage Festival ein? | Wie viele Dosen Bi
 Was würdest du nach drei Tagen Regen für trockene Socken hergeben? | Was würdest du für ein Treffen mit deinem Star hergeben?
 Wer in dieser Gruppe kommt mit fünf neuen besten Freunden zurück? | Wer in dieser Gruppe kommt mit nur einem Schuh zurück?
 Welcher Gegenstand wird auf dem Zeltplatz zur Goldwährung? | Welcher Gegenstand fehlt jedem zweiten Zelt?
-Welchen Namen gibst du deinem Zeltlager? | Welchen Namen gibst du deinem Bollerwagen?
+Wie viele Konzerte hast du schon besucht? | Wie viele Festivals hast du schon überlebt?
 Wie viele Meter läufst du freiwillig zum Klo? | Wie viele Meter läufst du freiwillig zum Bierstand?
 Für wie viel Euro würdest du ein Wochenende im Regen zelten? | Für wie viel Euro würdest du ein Wochenende neben den Dixi-Klos zelten?
 Für wie viel Euro würdest du im Schlamm baden? | Für wie viel Euro würdest du auf der Bühne vor Tausenden singen?
@@ -601,7 +601,7 @@ Wie riechst du nach drei Tagen Festival, in einem Wort? | Wie siehst du nach dre
 Was würdest du auf dem Dixi-Klo niemals fallen lassen wollen? | Was würdest du sogar aus dem Dixi-Klo wieder rausholen?
 Womit putzt man sich auf dem Festival die Zähne, wenn das Wasser alle ist? | Womit wischt man auf dem Festival, wenn das Klopapier alle ist?
 Für wie viel Euro würdest du kopfüber in ein Dixi-Klo schauen? | Für wie viel Euro würdest du die Socken vom Zeltnachbarn als Schal tragen?
-Welches Tier hat morgens um fünf schon in deinem Schlafsack gewohnt? | Welches Tier würde sogar aus deinem Zelt wieder ausziehen?
+Welche Band willst du unbedingt mal live sehen? | Welche Band würdest du dir nicht mal geschenkt anschauen?
 Was hast du nach dem Festival im Rucksack, das dir nicht gehört? | Was hast du nach dem Festival am Körper, das da vorher nicht war?
 Womit würdest du dich in den Backstagebereich lügen? | Womit würdest du einen Security ablenken?
 Was rufst du deinem Star zu, wenn er direkt vor dir steht? | Was wirfst du deinem Star auf die Bühne?
@@ -611,13 +611,13 @@ Wer in dieser Gruppe bringt einen Koffer mit Rollen auf den Acker? | Wer in dies
 Wer in dieser Gruppe wacht mit einem fremden Gummiboot auf? | Wer in dieser Gruppe wacht mit einem aufgemalten Schnurrbart auf?
 Wer in dieser Gruppe verpasst den Hauptact wegen der Dönerschlange? | Wer in dieser Gruppe verpasst den Hauptact wegen einer neuen großen Liebe?
 Wie eklig bist du nach drei Tagen Camping, von 1 bis 10? | Wie gut könntest du in einem Dixi-Klo die Luft anhalten, von 1 bis 10?
-Welchen Namen hätte deine erfundene Band? | Welchen Namen hätte die schlimmste Schülerband der Welt?
-Was baust du aus Klebeband und leeren Bierdosen? | Was baust du statt des Zeltes, wenn die Anleitung fehlt?
+Was war dein erstes Konzert? | Was war dein bestes Konzert?
+Was muss aufs Festival unbedingt mit? | Was nimmst du aufs Festival mit und brauchst es nie?
 Welches Essen hat auf dem Festival mehr Sand als Geschmack? | Welches Essen überlebt vier Tage im heißen Zelt?
-Was sagst du, wenn dich jemand auf dem Dixi-Klo umkippt? | Was sagst du, wenn dich jemand fragt, wann du zuletzt geduscht hast?
+Wie viele Stunden schläfst du pro Nacht auf einem Festival? | Wie viele Stunden würdest du für die erste Reihe anstehen?
 Womit weckst du deine Zeltnachbarn morgens um sechs? | Womit bringst du deine Zeltnachbarn nachts um vier zum Schweigen?
-Was machst du beim Konzert, wenn direkt vor dir ein Zwei-Meter-Mann steht? | Was machst du beim Konzert, wenn die Blase drückt und dein Lied kommt?
-Welcher Teil deiner Würde bleibt auf dem Festival als Erstes liegen? | Welcher Teil deiner Kleidung bleibt auf dem Festival als Erstes liegen?
+Welches Lied grölst du immer mit? | Welches Lied kannst du komplett auswendig?
+Wie viel Euro darf ein Konzertticket höchstens kosten? | Wie viel Euro gibst du an einem Festivaltag aus?
 Bei welchem Künstler würdest du vor Freude ohnmächtig? | Bei welchem Künstler würdest du freiwillig aufs Dixi-Klo flüchten?
 Mit welchem Schild würdest du in der ersten Reihe stehen? | Mit welchem Schild würdest du im Schlamm um Bier betteln?
 Was ist dein Notruf, wenn du dein Camp nicht findest? | Was ist dein Trick, damit du dein Zelt im Dunkeln wiederfindest?
@@ -636,7 +636,7 @@ Womit hat dich schon mal jemand verführt? | Womit hat dich schon mal jemand ver
 Wen hier würdest du heiraten, wenn du müsstest? | Wen hier würdest du nicht mal für eine Aufenthaltserlaubnis heiraten?
 Nach wie vielen Monaten sollte man zusammenziehen? | Nach wie vielen Monaten ist die rosarote Brille weg?
 Wer in dieser Gruppe macht per WhatsApp Schluss? | Wer in dieser Gruppe sucht schon beim zweiten Date Kindernamen aus?
-Welches Tier ist in der Liebe das beste Vorbild? | Welches Tier wäre der schlimmste Partner?
+Wie alt warst du, als du das erste Mal verliebt warst? | Wie alt warst du, als du das erste Mal ohne Eltern im Urlaub warst?
 Was kocht man für die große Liebe? | Was kocht man, um jemanden loszuwerden?
 Welche Kleinigkeit macht dich eifersüchtig? | Welche Kleinigkeit macht dich verliebt?
 Was macht verliebte Leute unerträglich? | Was macht Singles unerträglich?
@@ -650,15 +650,15 @@ Wer in dieser Gruppe postet ständig Pärchenfotos? | Wer in dieser Gruppe erzä
 Wen hier würdest du als Paartherapeuten buchen? | Wen hier würdest du auf keinen Fall in der Liebe um Rat fragen?
 Wen hier würdest du mit jemandem verkuppeln? | Wen hier würdest du vor einem miesen Date retten?
 Mit welchem Satz würdest du einen Heiratsantrag komplett ruinieren? | Mit welchem Satz würdest du einen Heiratsantrag ablehnen?
-Was tust du, wenn dein Date plötzlich deine Eltern begrüßt? | Was tust du, wenn dein Date plötzlich anfängt zu weinen?
+Wo war dein erster Kuss? | Wo war dein erstes Date?
 Wie romantisch bist du, von 1 bis 10? | Wie bescheuert wirst du, wenn du verliebt bist, von 1 bis 10?
-Womit würdest du jemanden erobern, wenn Reden verboten wäre? | Womit würdest du jemanden erobern, wenn du nur zwei Euro hättest?
+Was findest du an anderen sofort attraktiv? | Was findest du an anderen erst auf den zweiten Blick attraktiv?
 Welche Eigenschaft ist dir wichtiger als gutes Aussehen? | Welche Eigenschaft verzeihst du nur, wenn jemand gut aussieht?
 Bei welchem Liebeslied musst du dich fast übergeben? | Bei welchem Liebeslied singst du heimlich jede Zeile mit?
 Was hast du schon mal gemocht, nur weil dein Schwarm es mochte? | Was hast du schon mal aufgegeben, nur weil dein Schwarm es blöd fand?
 Mit welcher Lüge hast du jemanden beeindruckt, den du toll fandest? | Mit welcher Lüge hast du dich vor einem Date gedrückt?
 Welchen Kosenamen würdest du nur unter Folter benutzen? | Welchen Kosenamen dürfte niemand vor deinen Freunden sagen?
-Was würde Amor über deinen Männer- oder Frauengeschmack sagen? | Was würde deine Mutter über deinen Männer- oder Frauengeschmack sagen?
+Was ist dein Typ, in einem Wort? | Was ist das Gegenteil von deinem Typ, in einem Wort?
 Was ist der unromantischste Ort für einen Heiratsantrag? | Was ist der unromantischste Ort für „Wir müssen reden“?
 In wie viele Leute warst du schon richtig verliebt? | Wie viele Passwörter kannst du auswendig?
 Wie viele Wochen brauchst du, um Liebeskummer zu überstehen? | Wie viele Wochen brauchst du für eine lange Serie?
@@ -685,7 +685,7 @@ Welchen Trennungsgrund nennt man, wenn man feige ist? | Welcher Trennungsgrund i
 Wer in dieser Gruppe hatte die schlimmsten Dates? | Wer in dieser Gruppe war für andere das schlimmste Date?
 Was war das Schlimmste, was dir auf einem Date passiert ist? | Was wäre das Schlimmste, was auf einem Date passieren kann?
 Bei welchem Satz rennst du beim ersten Date weg? | Bei welchem Satz gehst du nach dem ersten Date sofort mit?
-Wo würdest du dein schlimmstes Date am liebsten einsperren? | Wo würdest du dein schlimmstes Date am liebsten aussetzen?
+Wie viele erste Dates hattest du schon? | Wie viele Körbe hast du schon verteilt?
 Welches Tier beschreibt deinen alten Schwarm? | Welches Tier beschreibt deinen Traumpartner?
 Welche Macke hatte jeder, in den du mal verknallt warst? | Welche Macke von dir schreckt jeden Schwarm ab?
 Für wie viel Euro würdest du dein schlimmstes Date noch mal treffen? | Für wie viel Euro würdest du dein schlimmstes Date heiraten?
@@ -714,14 +714,14 @@ Wer in dieser Gruppe hat ein Profilbild mit Fisch? | Wer in dieser Gruppe hat im
 Woran merkst du beim ersten Date, dass jemand geizig ist? | Woran merkst du beim ersten Date, dass jemand ein Angeber ist?
 Wo lernt man heute noch jemanden ohne App kennen? | Wo triffst du immer genau die Leute, denen du aus dem Weg gehst?
 Welcher Ort ist fürs erste Date besser, als er klingt? | Welcher Ort macht jedes erste Date garantiert kaputt?
-Bei welchem Hobby im Profil denkst du sofort an einen Keller? | Bei welchem Hobby im Profil denkst du sofort an Mamas Sofa?
+Welches Hobby macht jemanden sofort attraktiv? | Welches Hobby macht jemanden sofort unattraktiv?
 Was ziehst du zum ersten Date an? | Was darf niemand zum ersten Date anziehen?
 Wie viele Minuten Verspätung verzeihst du beim ersten Date? | Nach wie vielen Minuten weißt du, dass es nichts wird?
 Was hast du deiner alten Flamme nie zurückgegeben? | Was würdest du deiner alten Flamme gern an den Kopf werfen?
 Worüber redest du beim ersten Date viel zu lange? | Worüber sollte man beim ersten Date nie reden?
 Welchen Spitznamen hat dein schlimmstes Date bei deinen Freunden? | Welchen Spitznamen hast du bestimmt bei deinem schlimmsten Date?
 Welches Lied schickst du deiner alten Flamme um drei Uhr nachts? | Welches Lied hast du wegen deiner alten Flamme nie wieder gehört?
-Was hast du schon mal für einen Tinder-Treffer getan und nie zugegeben? | Was würdest du für ein Date mit Freigetränken sofort tun?
+Wie viel Euro gibst du für ein erstes Date aus? | Wie viel Euro hat dein teuerstes Geschenk für jemanden gekostet?
 Welches Gericht bestellst du, wenn dein Date bezahlt? | Welches Gericht bestellst du, damit dein Date dich nie wieder treffen will?
 Womit hat dich deine alte Flamme in den Wahnsinn getrieben? | Womit hast du deine alte Flamme in den Wahnsinn getrieben?
 Welche Lüge erzählst du übers Singleleben beim Klassentreffen? | Welche Lüge erzählst du deiner Oma über dein Liebesleben?
@@ -756,8 +756,8 @@ Wen hier würdest du um eine Flirtnachricht bitten? | Wen hier würdest du nie m
 Mit welchem Anmachspruch kriegst du garantiert eine Ohrfeige? | Mit welchem Anmachspruch würdest du sogar einen Polizisten anbaggern?
 Wie gut flirtest du nüchtern, von 1 bis 10? | Wie gut flirtest du betrunken, von 1 bis 10?
 Was sagst du, wenn jemand Schönes „Hallo“ sagt und dein Gehirn aussetzt? | Was sagst du, wenn jemand Schönes neben dir im Aufzug steht?
-Welches Geräusch machst du aus Versehen, wenn dich jemand Heißes anspricht? | Welches Gesicht machst du, wenn du sexy schauen willst?
-Welcher Gegenstand flirtet besser als du? | Welches Gemüse hat mehr Sexappeal als du?
+Was war das schönste Kompliment, das du je bekommen hast? | Was war das seltsamste Kompliment, das du je bekommen hast?
+Wo flirtet es sich am besten? | Wo wurdest du schon mal völlig unpassend angeflirtet?
 Wie viele Tage zehrst du von einem einzigen Kompliment? | Wie viele Tage grübelst du über ein verpatztes „Hi“?
 Worüber redest du beim Flirten, wenn dir nichts mehr einfällt? | Worüber redest du beim Flirten, sobald du nervös wirst?
 Mit welchem Trick tust du im Fitnessstudio cool vor deinem Schwarm? | Mit welchem Trick tust du im Schwimmbad schlank vor deinem Schwarm?
@@ -774,8 +774,8 @@ Was hast du schon mal behauptet zu lieben, nur um jemanden rumzukriegen? | Was h
 Welches Körperteil spannst du an, wenn dein Schwarm vorbeigeht? | Welches Körperteil versteckst du, wenn dein Schwarm vorbeigeht?
 Was wäre der schlimmste Tippfehler in einer Flirtnachricht? | Was wäre der schlimmste Empfänger für eine Flirtnachricht?
 Welcher Promi könnte dir den größten Unsinn ins Ohr flüstern? | Welcher Promi müsste dir gar nichts ins Ohr flüstern?
-Welche Romanfigur wärst du beim Flirten? | Welche Romanfigur würde dir sofort einen Korb geben?
-Wie heißt dein ganz eigener Flirtstil? | Wie heißt dein ganz eigener Kuss-Stil?
+Was ziehst du an, wenn du jemandem gefallen willst? | Was ziehst du an, wenn dich niemand ansprechen soll?
+Wie viele Leute hast du in deinem Leben geküsst? | Wie viele Leute hast du schon nach der Nummer gefragt?
 Was tust du nach einem Korb, um cool zu bleiben? | Was tust du nach einem Kuss, um cool zu bleiben?
 
 # beziehung | Beziehungsalltag | liebe
@@ -822,12 +822,12 @@ Was nervt am Zusammenleben mit dem Partner am meisten? | Was nervt an Nachbarn a
 Wie viele Minuten bedeutet „Ich bin gleich fertig“ in Wahrheit? | Wie viele Minuten dauert „Wir bleiben nur kurz“ in Wahrheit?
 Welche Hausarbeit ist angeblich „unmöglich allein zu schaffen“? | Welche Hausarbeit wird nach fünf Minuten groß gefeiert?
 Welchen Kosenamen bekommt man nach zwanzig Jahren? | Welchen Kosenamen bekommt man, wenn man den Müll vergessen hat?
-Was läuft in deinem Kopf, wenn der Partner von der Arbeit erzählt? | Was läuft in deinem Kopf, wenn jemand sagt: „Wir müssen reden“?
+Welche Serie schaust du nur allein? | Welche Serie schaust du nur jemand anderem zuliebe?
 Welches Möbelstück aus der Single-Zeit muss sofort raus? | Welches Möbelstück würdest du bis aufs Blut verteidigen?
 Was passiert, wenn ein Paar zusammen ein Zelt aufbaut? | Was passiert, wenn ein Paar zusammen ein Regal aufbaut?
 Womit würde dich dein Partner nach zwei Tagen zurückgeben? | Womit würde dich dein Partner in der Kleinanzeige anpreisen?
-Welcher Tiername passt zu einem Paar im Partnerlook? | Welches Tier wäre bei Männergrippe leichter zu pflegen?
-Was tust du, wenn der Partner eine Woche wegfährt und die Tür zufällt? | Was tust du, wenn der Partner drei Stunden früher zurückkommt als gedacht?
+Wie viele Stunden am Tag erträgst du jemanden um dich? | Wie viele Tage Urlaub zu zweit schaffst du ohne Streit?
+Was ist für dich ein sofortiger Trennungsgrund? | Was verzeihst du, obwohl du es nicht solltest?
 Bei welchem Geräusch weiß man: Jetzt ist der Partner sauer? | Bei welchem Geräusch weiß man: Jetzt ist etwas kaputt?
 
 # spicy | Spicy | ab18
@@ -859,17 +859,17 @@ Wer in dieser Gruppe hätte auf OnlyFans den größten Erfolg? | Wer in dieser G
 Mit welchem Promi würdest du sofort schlafen? | Mit welchem Promi würdest du nicht mal für Geld schlafen?
 Wie gut küsst du, von 1 bis 10? | Wie versaut denkst du, von 1 bis 10?
 Wer in dieser Gruppe hat heute schon Hand angelegt? | Wer in dieser Gruppe legt heute Nacht noch Hand an?
-Wie heißt dein bestes Stück oder deine Brüste mit Vornamen? | Wie heißt dein Hintern mit Vornamen?
+Wie alt warst du bei deinem ersten Mal? | Wie alt warst du bei deinem ersten Porno?
 Wie gut bläst oder leckst du, von 1 bis 10? | Wie laut bist du beim Kommen, von 1 bis 10?
 Welches Körperteil macht dich bei anderen am meisten an? | An welchem Körperteil willst du unbedingt geküsst werden?
-Welcher Kommentar mitten beim Sex wäre dein Karriereende? | Welcher Kommentar mitten beim Sex würde dich sofort kommen lassen?
+Wie viele Stellungen kennst du mit Namen? | Wie viele Stellungen hast du schon ausprobiert?
 Was rufst du, wenn mitten im Sex die Mutter in der Tür steht? | Was rufst du, wenn mitten im Sex das Bett zusammenkracht?
 Was macht dich an, obwohl es dir peinlich ist? | Was turnt dich sofort ab?
 Was hast du beim Sex schon mal gesagt und sofort bereut? | Was hat beim Sex schon mal jemand zu dir gesagt und alles ruiniert?
 Mit welcher Ausrede erklärst du dem Arzt, wie das Ding da reinkam? | Mit welcher Ausrede erklärst du dem Nachbarn das Geschrei?
 Wie viele Minuten sollte guter Sex dauern? | Wie viele Minuten Vorspiel brauchst du?
 Wie viele Sekunden nach dem Sex schläfst du ein? | Wie viele Sekunden dauert bei dir die Romantik nach dem Sex?
-Wo hast du nach dem Sex schon mal Sperma gefunden? | Wo hast du nach dem Sex schon mal ein fremdes Haar gefunden?
+Wo hattest du den unbequemsten Sex? | Wo hattest du den besten Sex?
 Wie oft pro Woche hättest du gern Sex? | Wie oft pro Woche bestellst du Essen?
 Wer in dieser Gruppe behält beim Sex die Socken an? | Wer in dieser Gruppe faltet vor dem Sex erst mal die Hose?
 Was sagst du direkt nach dem Sex? | Was sagst du direkt nach einem richtig guten Essen?
@@ -918,11 +918,11 @@ Was wären die peinlichsten letzten Worte? | Was wären deine letzten Worte auf 
 Was willst du vom Arzt beim Öffnen des Befunds auf keinen Fall hören? | Was willst du vom Piloten kurz vor dem Aufprall auf keinen Fall hören?
 Mit welchem Satz würdest du jede Trauerrede ruinieren? | Mit welchem Satz würdest du jede Hinrichtung auflockern?
 Was tust du, wenn morgen die Welt untergeht? | Was tust du, wenn morgen nur dein Nachbar stirbt?
-Was machst du mit Omas Leiche, damit ihre Rente weiterläuft? | Was machst du mit Omas Gebiss nach der Beerdigung?
+Was soll nach deinem Tod mit deinem Körper passieren? | Was soll nach deinem Tod mit deinem Handy passieren?
 Wo würdest du eine Leiche verstecken? | Wo würdest du dich nach einem Mord verstecken?
 Wie überrascht wäre deine Familie, wenn du ein Mörder wärst, von 1 bis 10? | Wie traurig wäre dein Chef, wenn du tot wärst, von 1 bis 10?
 Welcher Song sollte bei deiner Einäscherung laufen? | Welcher Song sollte bei deiner Hinrichtung laufen?
-Welche historische Figur wäre in deiner WG ein Fall für die Polizei? | Welche historische Figur willst du nachts nicht im Keller treffen?
+Wie alt willst du werden? | In welchem Alter sollte man sein Testament schreiben?
 Wie viele Leute kommen zu deiner Beerdigung? | Wie viele Leute freuen sich heimlich über deinen Tod?
 Wer in dieser Gruppe postet das Krankenhausfoto vom sterbenden Opa mit Herzchen? | Wer in dieser Gruppe markiert den Toten auf dem Beerdigungsfoto?
 Wer in dieser Gruppe verkauft Eintrittskarten für die Beerdigung? | Wer in dieser Gruppe stellt am offenen Grab eine Trinkgeldkasse auf?
@@ -954,9 +954,9 @@ Vor wem hast du dich schon mal komplett blamiert? | Vor wem ist dir schon mal ei
 Für wie viel Euro würdest du an fremden Füßen lutschen? | Für wie viel Euro würdest du ein fremdes Haar aus dem Abfluss essen?
 Wer in dieser Gruppe rülpst am beeindruckendsten? | Wer in dieser Gruppe furzt am tödlichsten?
 Was findest du beim Putzen hinter dem Klo? | Was findest du beim Putzen im Abfluss?
-Welches Geräusch macht nasser Durchfall? | Welches Geräusch macht ein Furz im Schwimmbad?
+Was war dein peinlichster Moment in der Schule? | Was war dein peinlichster Moment vor deinem Schwarm?
 Welches Essen kam schlimmer raus, als es reinging? | Welches Essen hat dich schon mal zum Kotzen gebracht?
-Welche Farbe hatte das Schlimmste, was du je im Klo gesehen hast? | Welche Farbe hatte dein schlimmster Schnupfen?
+Wie viele Tage trägst du denselben Schlafanzug? | Wie viele Wochen schläfst du in derselben Bettwäsche?
 Was leckst du ab, obwohl du es nicht solltest? | Woran riechst du, obwohl du es nicht solltest?
 Wie viele Fürze lässt du am Tag? | Wie viele Rülpser schaffst du nach einer Cola?
 Für wie viel Euro würdest du in einer Badewanne voller Kotze liegen? | Für wie viel Euro würdest du eine Windel eines Fremden wechseln?
@@ -964,23 +964,23 @@ Wer in dieser Gruppe pinkelt im Schwimmbad ins Becken? | Wer in dieser Gruppe pi
 Wer in dieser Gruppe lässt die Klotür offen? | Wer in dieser Gruppe redet auf dem Klo am Telefon weiter?
 Wer in dieser Gruppe knibbelt an fremden Pickeln? | Wer in dieser Gruppe kaut die eigenen Zehennägel?
 Womit begründest du den Gestank, wenn direkt nach dir jemand aufs Klo will? | Womit begründest du die vierzig Minuten auf dem Klo?
-Welches Lied beschreibt deinen letzten Durchfall? | Welches Lied übertönt am besten Klogeräusche?
+Wem hast du schon mal aus Versehen „Ich liebe dich“ gesagt? | Wen hast du schon mal aus Versehen „Mama“ genannt?
 Wie schlimm stinken deine Fürze, von 1 bis 10? | Wie schlimm riechen deine Füße nach der Arbeit, von 1 bis 10?
-Welchen Namen würdest du deinem größten Haufen geben? | Welchen Namen würdest du deinem größten Pickel geben?
+Wie oft am Tag wäschst du dir die Hände? | Wie oft in der Woche duschst du?
 Was machst du, wenn die Klospülung bei deinem Schwarm streikt? | Was machst du, wenn dir beim Date ein Furz rausrutscht?
-Welches Tier könnte denselben Haufen gemacht haben wie du gestern? | Welches Tier riecht so wie du nach dem Sport?
+Was ist das Peinlichste, was deine Eltern über dich erzählen? | Was ist das Peinlichste, was du je gepostet hast?
 Bei welchem Gericht weißt du: Das wird morgen eine Geburt? | Bei welchem Gericht weißt du: Heute schläfst du allein?
 Mit welchem Gegenstand hast du dich schon mal an einer peinlichen Stelle gekratzt? | Mit welchem Gegenstand hast du schon mal in den Zähnen gestochert?
 Vor wem würde dir ein lauter Furz am wenigsten leidtun? | Vor wem würdest du für einen Furz auswandern?
-Welche Sprache spricht dein Magen nach Bohnen? | Welche Botschaft hinterlässt dein Hintern nach Chili?
-Was denkst du, wenn der Furz nicht nur ein Furz war? | Was denkst du, wenn die Klobrille noch warm ist?
+Welche peinliche Musik läuft bei dir unter der Dusche? | Welche peinliche Serie schaust du heimlich?
+Wo bist du schon mal vor allen hingefallen? | Wo hast du dich schon mal übergeben?
 Wer in dieser Gruppe begutachtet erst das Ergebnis und spült dann? | Wer in dieser Gruppe würde das Ergebnis fotografieren und verschicken?
 Wer in dieser Gruppe furzt beim Sex und macht einfach weiter? | Wer in dieser Gruppe furzt beim Sex und gibt dem Hund die Schuld?
 Wer in dieser Gruppe riecht am Finger, nachdem er sich gekratzt hat? | Wer in dieser Gruppe riecht am Shirt und zieht es trotzdem noch mal an?
 Wer in dieser Gruppe hinterlässt im Freibad eine warme Stelle? | Wer in dieser Gruppe verliert im Freibad beim Sprung die Hose?
 Wer in dieser Gruppe hat schon mal in eine Tüte gemacht? | Wer in dieser Gruppe hat schon mal in ein Waschbecken gemacht?
 Wer in dieser Gruppe popelt an der Ampel und hält sich für unsichtbar? | Wer in dieser Gruppe popelt und bietet danach Chips an?
-Für wie viel Euro würdest du den Bauchnabel eines Truckers auslecken? | Für wie viel Euro würdest du die Hornhaut eines Fremden wegkauen?
+Wie viele Tage stand bei dir schon mal Geschirr im Zimmer? | Wie viele Tage hast du schon mal dieselben Socken getragen?
 Für wie viel Euro würdest du einen gebrauchten Kaugummi vom Bahnhof weiterkauen? | Für wie viel Euro würdest du das Fett aus der Dunstabzugshaube lecken?
 Was klebte schon mal an dir, und alle haben es gesehen? | Was hing dir schon mal aus der Hose, und keiner hat etwas gesagt?
 Welches Geräusch macht dein Körper garantiert beim Arzt? | Welches Geräusch macht dein Körper garantiert beim Vorstellungsgespräch?
@@ -1013,18 +1013,18 @@ Wer in dieser Gruppe würde dem Teufel einen Drink ausgeben? | Wer in dieser Gru
 Wer in dieser Gruppe braucht die längste Beichte? | Wer in dieser Gruppe bringt den Pfarrer zum Erröten?
 Wer in dieser Gruppe wäre in Sodom und Gomorrha Stammgast? | Wer in dieser Gruppe wäre im Paradies als Erstes rausgeflogen?
 Wen hier würdest du zu einer Sünde verführen? | Wen hier würdest du bei einer Sünde als Komplizen mitnehmen?
-Welchen Platz hat der Teufel in der Hölle für dich reserviert? | Welche Aufgabe gibt dir der Teufel an deinem ersten Tag in der Hölle?
+Was war deine letzte Notlüge? | Was war die größte Lüge, die du deinen Eltern erzählt hast?
 Wie verdorben bist du, von 1 bis 10? | Wie unschuldig tust du, von 1 bis 10?
 Welches Geständnis würde diese Runde sofort beenden? | Welches Geständnis würde diese Runde erst richtig in Fahrt bringen?
 Bei welcher Sünde denkst du: „War es wert“? | Bei welcher Sünde denkst du: „Hätte ich mal gefilmt“?
-Was sagst du zu Petrus, damit er dich doch noch reinlässt? | Was sagst du zum Teufel, um ein besseres Zimmer zu bekommen?
-Welche Buße müsste der Pfarrer dir geben? | Welche Buße würdest du dem Pfarrer geben?
+Wie alt warst du, als du das erste Mal etwas geklaut hast? | Wie alt warst du, als du das erste Mal heimlich getrunken hast?
+Was hast du getan und jemand anderes hat den Ärger bekommen? | Was hast du getan und bist nie erwischt worden?
 Mit welcher Lüge bist du bis heute durchgekommen? | Mit welcher Lüge bist du spektakulär aufgeflogen?
 Was hast du schon mal nackt gemacht, was man nicht nackt macht? | Was hast du schon mal in der Kirche gedacht, was man da nicht denkt?
 Welchen Namen speicherst du für eine heimliche Affäre ein? | Welches Geschäftstreffen erfindest du für eine heimliche Affäre?
 Wer in dieser Gruppe würde Petrus an der Himmelspforte bestechen? | Wer in dieser Gruppe hat in der Hölle schon Mengenrabatt?
 Wer in dieser Gruppe hat jemanden im Schrank versteckt? | Wer in dieser Gruppe hat sich selbst schon im Schrank versteckt?
-Wer in dieser Gruppe treibt es auf der Hochzeit mit dem Trauzeugen? | Wer in dieser Gruppe treibt es auf der Hochzeit mit der Hochzeitstorte?
+Wer in dieser Gruppe hat schon mal etwas mitgehen lassen? | Wer in dieser Gruppe ist schon mal schwarzgefahren?
 Wer in dieser Gruppe hat beim Sex schon den falschen Namen gerufen? | Wer in dieser Gruppe hat nach dem Sex schon nach dem Namen gefragt?
 Wer in dieser Gruppe verkauft die Nacktfotos der anderen? | Wer in dieser Gruppe verkauft die eigenen Nacktfotos und keiner will sie?
 Welche deiner Sünden würde deine Oma sogar feiern? | Welche deiner Sünden würde deine Oma umbringen?
@@ -1032,7 +1032,7 @@ Was müsste man von deinem Handy löschen, bevor es deine Mutter findet? | Was m
 Für welche Sünde bräuchtest du eine Zehnerkarte? | Für welche Sünde bist du leider zu faul?
 Bei wem hier würde der Pfarrer selbst rot werden? | Bei wem hier würde der Pfarrer vor Langeweile einschlafen?
 Womit könnte man dich in unter einer Minute zum Fremdgehen überreden? | Womit könnte man dich in unter einer Minute zum Klauen überreden?
-Wie lautet das elfte Gebot, das nur für dich gilt? | Wie lautet das Gebot, das du schon beim Frühstück brichst?
+Wie oft hast du diese Woche gelogen? | Wie oft hast du diese Woche gelästert?
 Welche Ausrede hast du parat, wenn du im falschen Bett aufwachst? | Welche Ausrede hast du parat, wenn jemand Lippenstift an deinem Hals sieht?
 Wie viele Leute hier im Raum hast du dir schon nackt vorgestellt? | Wie viele Leute hier im Raum hast du schon angelogen?
 Was hast du schon mal heimlich gefilmt oder fotografiert? | Was hast du schon mal heimlich belauscht?
@@ -1058,7 +1058,7 @@ Welcher Beruf hat bestimmt den schrägsten Fetisch? | Welcher Beruf hat bestimmt
 Welcher Ort im Büro taucht in deiner Fantasie auf? | Welcher Ort im Supermarkt taucht in deiner Fantasie auf?
 Welches Tierkostüm würdest du im Bett ertragen? | Welches Tierkostüm wäre das sofortige Ende?
 Für wie viel Euro würdest du einen Tag an der Leine durch die Stadt gehen? | Für wie viel Euro würdest du einen Tag im Latexanzug arbeiten?
-Für wie viel Euro würdest du in einem Fetischclub das Buffet eröffnen? | Für wie viel Euro würdest du dich im Schaufenster fesseln lassen?
+Für wie viel Euro würdest du in einen Swingerclub gehen? | Für wie viel Euro würdest du mit deinen Eltern in die Sauna gehen?
 Wer in dieser Gruppe hat eine geheime Kiste unterm Bett? | Wer in dieser Gruppe hat die Kiste offen im Regal stehen?
 Wer in dieser Gruppe wäre im Swingerclub Stammgast? | Wer in dieser Gruppe würde im Swingerclub nur das Buffet leer essen?
 Wer in dieser Gruppe spielt im Bett den Chef? | Wer in dieser Gruppe spielt im Bett den Praktikanten?
@@ -1071,23 +1071,23 @@ Als was verkleidet willst du auf keinen Fall ans Bett gefesselt gefunden werden?
 Wer soll dich befreien, wenn der Schlüssel der Handschellen weg ist? | Wer darf dich auf keinen Fall gefesselt finden?
 Welchen Domina-Namen hättest du? | Welchen Pornonamen hättest du?
 Wie pervers bist du, von 1 bis 10? | Wie leicht bist du im Bett zu kommandieren, von 1 bis 10?
-Welcher Gegenstand aus dem Büro würde sich gut auf einem Hintern machen? | Welcher Gegenstand aus dem Reitsport wäre im Bett zu viel?
+Wovon träumst du nachts am häufigsten? | Wovon hast du geträumt und es keinem erzählt?
 Welche Alltagssituation macht dich peinlicherweise an? | Welche Durchsage im Supermarkt klingt eigentlich versaut?
 Welcher Pornotitel passt zu dieser Gruppe? | Welcher Pornotitel passt zu deinem Beruf?
 Welches Lebensmittel würde im Bett eine riesige Sauerei geben? | Welches Lebensmittel würdest du im Bett lieber einfach essen?
 Wer in dieser Gruppe wird beim Rollenspiel den Text vergessen? | Wer in dieser Gruppe spielt den Pizzaboten und hat wirklich Pizza dabei?
-Wer in dieser Gruppe hängt sich beim Sex an der Liebesschaukel auf? | Wer in dieser Gruppe reißt die Liebesschaukel samt Decke runter?
+Wer in dieser Gruppe hat die wildesten Träume? | Wer in dieser Gruppe hat die wildeste Vergangenheit?
 Wer in dieser Gruppe vergisst das Safeword? | Wer in dieser Gruppe ruft das Safeword schon beim Ausziehen?
 Wer in dieser Gruppe trifft im Swingerclub den eigenen Steuerberater? | Wer in dieser Gruppe trifft im Swingerclub die eigenen Nachbarn?
 Wer in dieser Gruppe hat den Vibrator öfter geladen als das Handy? | Wer in dieser Gruppe nimmt den Vibrator mit in den Familienurlaub?
 Was darf im Swingerclub am Buffet auf keinen Fall fehlen? | Was willst du im Swingerclub am Buffet auf keinen Fall sehen?
 Welche Strafe hättest du von einer Domina heute verdient? | Welche Strafe würdest du als Domina deinem Chef geben?
-Mit welchem Tiergeräusch im Bett könntest du noch leben? | Bei welchem Tiergeräusch im Bett ziehst du sofort die Hose an?
+Was hast du noch nie ausprobiert, würdest es aber? | Was hast du einmal ausprobiert und machst es nie wieder?
 Was trägst du unter dem Mantel, wenn du jemanden überraschen willst? | Was trägst du, wenn dich beim Überraschen plötzlich die Eltern begrüßen?
 Wessen Stimme sollte dir versaute Hörbücher vorlesen? | Wessen Stimme würde jedes versaute Hörbuch ruinieren?
 In welchem Laden könntest du beim Einkaufen spontan geil werden? | In welchem Laden würdest du es in der Umkleide treiben?
 Für wie viel Euro würdest du im Latexanzug zum Elternabend gehen? | Für wie viel Euro würdest du eine Stunde als lebender Couchtisch dienen?
-Welche historische Figur war im Bett bestimmt eine Granate? | Welche historische Figur wollte im Bett bestimmt nur kuscheln?
+Welche Zeichentrickfigur fandest du als Kind heimlich toll? | Welche Filmfigur findest du heimlich heiß?
 Was würdest du tun, wenn dein Date eine Kiste mit Peitschen aufmacht? | Was würdest du tun, wenn dein Date sich plötzlich eine Pferdemaske aufsetzt?
 
 # internet | Handy & Internet | jung
@@ -1119,7 +1119,7 @@ Wer in dieser Gruppe liest AGBs? | Wer in dieser Gruppe klickt auf jeden Werbeli
 Wen hier würdest du dein Handy eine Stunde geben? | Wen hier würdest du nie an dein Handy lassen?
 Was würde dein Suchverlauf der Polizei über dich verraten? | Was würde deine Galerie der Polizei über dich verraten?
 Wie süchtig bist du nach deinem Handy, von 1 bis 10? | Wie gut stalkst du im Internet, von 1 bis 10?
-Welche Autokorrektur könnte deine Karriere beenden? | Welche Sprachnachricht könnte deine Freundschaften beenden?
+Wie viele Fotos sind auf deinem Handy? | Wie viele Kontakte sind in deinem Handy?
 Was tust du, wenn du beim Stalken aus Versehen auf „Gefällt mir“ kommst? | Was tust du, wenn du aus Versehen beim Stalken anrufst?
 Welchen Chatverlauf nimmst du mit ins Grab? | Welchen Chatverlauf würdest du nach drei Bier vorlesen?
 Welche Nachricht in der Familiengruppe wäre der sichere Untergang? | Welche Nachricht in der Klassengruppe wäre der sichere Untergang?
@@ -1137,7 +1137,7 @@ Welches Selfie von dir gehört verboten? | Welches Selfie von dir gehört ins Mu
 Wie viele Minuten Panik hast du, wenn das Handy nicht in der Tasche ist? | Wie viele Minuten schaust du aufs Handy, bevor du wirklich aufstehst?
 Welches Foto löschst du, bevor jemand hier dein Handy bekommt? | Welche App schließt du, bevor jemand hier dein Handy bekommt?
 Was tust du, wenn du „Wir müssen reden“ liest? | Was tust du, wenn du „schreibt …“ siehst und nichts kommt?
-Welches GIF beschreibt dein Leben? | Welches Emoji beschreibt dein Sexleben?
+Welches Emoji benutzt du am häufigsten? | Welches Emoji beschreibt dein Liebesleben?
 Mit welchem Benutzernamen könntest du dich nie irgendwo bewerben? | Mit welcher Mailadresse aus deiner Jugend könntest du dich nie bewerben?
 Was filmst du auf Konzerten und schaust es nie wieder an? | Was fotografierst du ständig und zeigst es nie jemandem?
 Welcher Kontakt in deinem Handy hat den besten Namen? | Welcher Kontakt in deinem Handy sollte längst gelöscht sein?
@@ -1161,7 +1161,7 @@ Wer in dieser Gruppe wird durch ein dummes Video berühmt? | Wer in dieser Grupp
 Wie viele Minuten darf eine Morgenroutine dauern? | Wie viele Minuten scrollst du, bevor du aufstehst?
 Welches Küchengerät kauft man nur wegen eines Videos? | Welches Küchengerät benutzt wirklich keiner?
 Welches Lifestyle-Wort klingt nach Quatsch? | Welches Wort sagt jeder Fitness-Influencer?
-Welchen Trend würdest du deiner Oma zeigen? | Welchen Trend hatte deine Oma schon 1960?
+Welchen Trend hast du mitgemacht und schämst dich heute? | Welchen Trend hast du nie verstanden?
 Für wie viel Euro würdest du in Eiswasser baden? | Für wie viel Euro würdest du drei Tage nur grüne Smoothies trinken?
 Für wie viel Euro würdest du jeden Tag um fünf Uhr aufstehen? | Für wie viel Euro würdest du einen Monat lang öffentlich tanzen?
 Wer in dieser Gruppe kauft jede Woche etwas aus Werbung? | Wer in dieser Gruppe fällt auf jede Rabattaktion rein?
@@ -1172,25 +1172,25 @@ Wen hier würdest du zum Umstyling anmelden? | Wen hier würdest du vor einem pe
 Mit welchem Quatsch-Trend könntest du morgen Millionen verdienen? | Mit welchem Quatsch-Produkt könntest du morgen einen Hype starten?
 Welchen Titel hätte dein peinlichstes virales Video? | Welchen Titel hätte dein erstes Tutorial?
 Was gehört in deine ehrliche „Get ready with me“-Routine? | Was gehört in deine ehrliche „Was ich an einem Tag esse“-Liste?
-Welche Challenge hat deine Oma schon beim Einkaufen gewonnen? | Welche Challenge würde dich ins Krankenhaus bringen?
+Welche App hast du zuletzt gelöscht? | Welche App hast du zuletzt heruntergeladen?
 Wie viele Euro hast du schon für einen Trend verbrannt? | Wie viele Euro ist dir eine Trinkflasche mit Strohhalm wert?
 Wie peinlich wäre dein TikTok-Tanz, von 1 bis 10? | Wie anfällig bist du für Hypes, von 1 bis 10?
-Welche Weisheit würdest du als Coach in die Kamera brüllen? | Welche Weisheit würdest du als Fitness-Influencer in die Kamera hecheln?
+Wie vielen Leuten folgst du? | Wie viele Follower hast du?
 Wovor würdest du in deinem „Storytime“-Video weinen? | Wofür müsstest du ein Entschuldigungsvideo aufnehmen?
 Was zeigst du als Influencer beim „Unboxing“? | Was zeigst du als Influencer nie beim „Unboxing“?
-Welche drei Buchstaben wären dein Künstlername? | Welches Wort wäre dein eigener Trend-Hashtag?
+Welches Lied hast du wegen TikTok im Ohr? | Welches Lied kannst du wegen TikTok nicht mehr hören?
 Wer in dieser Gruppe trinkt Selleriesaft und bestellt danach Döner? | Wer in dieser Gruppe trinkt Eiweißshakes und macht keinen Sport?
 Wer in dieser Gruppe fällt beim Filmen in den Brunnen? | Wer in dieser Gruppe filmt den Sturz, statt zu helfen?
 Wer in dieser Gruppe steht für einen Turnschuh nachts an? | Wer in dieser Gruppe steht für ein Croissant zwei Stunden an?
 Wer in dieser Gruppe macht Eisbaden und schreit das ganze Haus zusammen? | Wer in dieser Gruppe macht Eisbaden nur bis zu den Knöcheln?
-Wer in dieser Gruppe würde einen Podcast über den eigenen Podcast machen? | Wer in dieser Gruppe würde Dubai-Schokolade in Aldi-Papier wickeln?
+Wer in dieser Gruppe hat die meisten Follower? | Wer in dieser Gruppe hat die peinlichsten alten Posts?
 Welchen Beautytrend hält deine Mutter für einen Unfall? | Welchen Modetrend hält dein Vater für einen Schlafanzug?
 Welcher Trend sieht auf TikTok leicht aus und endet in der Notaufnahme? | Welcher Kochtrend endet mit der Feuerwehr?
-Welches Tier hätte mehr Follower als du? | Welches Tier wäre der bessere Fitness-Influencer?
+Welches Trendessen hast du probiert und warst enttäuscht? | Welches Trendessen würdest du nie probieren?
 Womit erklärst du deiner Oma, was ein Influencer arbeitet? | Womit erklärst du deinem Opa, warum du dich beim Essen filmst?
 Was ist dein „Hot Take“, für den dich alle hassen? | Was ist dein „Guilty Pleasure“, für das dich alle auslachen?
 Wie viele Schritte deiner Hautpflege sind gelogen? | Wie viele Tage hält deine neue Morgenroutine?
-Was verkaufst du als Influencer mit dem Satz „Ich liebe es wirklich“? | Was würdest du als Influencer mit Rabattcode „NOTSTAND20“ verkaufen?
+Wie viele Minuten am Tag schaust du kurze Videos? | Wie viele Minuten am Tag liest du?
 Welcher Trend beweist, dass die Menschheit fertig hat? | Welcher Trend beweist, dass es noch Hoffnung gibt?
 Welches Produkt aus der TikTok-Werbung liegt jetzt bei dir im Schrank? | Welches Produkt aus der TikTok-Werbung hättest du fast gekauft?
 
@@ -1213,7 +1213,7 @@ Wovor hat die Gen Z am meisten Angst? | Wovor haben Boomer am meisten Angst?
 Wer in dieser Gruppe hat Angst vorm Telefonieren? | Wer in dieser Gruppe ruft an, statt zu schreiben?
 Wie viele Stunden am Tag will die Gen Z arbeiten? | Wie viele Stunden Schlaf braucht die Gen Z?
 Welche Sache macht dich zum „Main Character“? | Welche Sache macht dich zum Nebendarsteller?
-Welches Verhalten ist ein klarer „Beige Flag“? | Welches Verhalten ist völlig „unhinged“?
+Was ist deine größte Red Flag? | Was ist deine größte Green Flag?
 Welcher Promi hat „Aura“? | Welcher Promi hat null „Aura“?
 Für wie viel Euro würdest du ein Jahr lang nur mit Jugendwörtern reden? | Für wie viel Euro würdest du jeden Satz mit „Digga“ beenden?
 Für wie viel Euro würdest du ein Jahr lang nur telefonieren statt schreiben? | Für wie viel Euro würdest du ein Jahr lang ohne WLAN leben?
@@ -1234,15 +1234,15 @@ Wer in dieser Gruppe hat die Hauptrolle im eigenen Kopf-Film? | Wer in dieser Gr
 Wer in dieser Gruppe geht nicht ans Telefon, schreibt aber „Was gibt’s“? | Wer in dieser Gruppe klingelt nicht, sondern schreibt „bin da“?
 Wer in dieser Gruppe würde beim Bewerbungsgespräch „Digga“ sagen? | Wer in dieser Gruppe würde beim Bewerbungsgespräch barfuß erscheinen?
 Welche Red Flag trägst du stolz wie einen Pokal? | Welche Red Flag übersiehst du bei schönen Menschen?
-Welcher Tiername passt zu jemandem mit null „Aura“? | Welches Tier hat die meiste „Aura“?
-Was ist dein „Villain Origin“, also was hat dich böse gemacht? | Was ist dein „Lore“-Moment, den keiner glauben würde?
+Welches Jugendwort benutzt du wirklich? | Welches Jugendwort kannst du nicht mehr hören?
+Wofür bist du schon zu alt? | Wofür bist du noch zu jung?
 Welche Situation ist „peak Cringe“, wenn Eltern dabei sind? | Welche Situation ist „peak Cringe“ im Fitnessstudio?
-Was würde ein Ritter aus dem Mittelalter über die Gen Z sagen? | Was würde deine Uroma über die Gen Z sagen?
+Was konnten deine Eltern in deinem Alter schon, was du nicht kannst? | Was kannst du, was deine Eltern nie lernen werden?
 Welche Ausrede hat die Gen Z für alles? | Welche Ausrede hat die Gen Z fürs Nicht-Zurückrufen?
-Welcher Kaffee klingt nach Therapie? | Welcher Kaffee klingt nach Scheidung?
+Wie viel Euro darf ein Kaffee kosten? | Wie viel Euro darf ein Döner kosten?
 Welches Alltagsgeräusch löst bei dir Panik aus? | Welcher Anrufername löst bei dir Panik aus?
 Was ist dein „Roman Empire“, an das du ständig denkst? | Was ist deine peinlichste Erinnerung, an die du nachts ständig denkst?
-Welches Jugendwort sollte ins Grundgesetz? | Welches Jugendwort würdest du auf einen Grabstein schreiben?
+Was nervt dich an Älteren am meisten? | Was nervt Ältere an dir am meisten?
 Wen hier würde man als „toxisch, aber lustig“ beschreiben? | Wen hier würde man als „lieb, aber verpeilt“ beschreiben?
 Für wie viel Euro würdest du bei der Rede deines Chefs laut „Cringe“ rufen? | Für wie viel Euro würdest du bei einer Trauerfeier „Slay“ sagen?
 
@@ -1273,11 +1273,11 @@ Wer in dieser Gruppe hatte die meisten Fehltage? | Wer in dieser Gruppe war nie 
 Wer in dieser Gruppe hat beim Abiball getanzt wie ein Profi? | Wer in dieser Gruppe hat den Abiball früh verlassen müssen?
 Wen hier würdest du in der Gruppenarbeit dabeihaben? | Wen hier würdest du in der Gruppenarbeit alles machen lassen?
 Wen hier würdest du als Schülersprecher wählen? | Wen hier würdest du zum Nachsitzen verdonnern?
-Was stand über dich garantiert im Lehrerzimmer an der Pinnwand? | Was stand über dich garantiert in jedem Zeugnis zwischen den Zeilen?
+Was stand in deinem Zeugnis unter den Bemerkungen? | Was haben Lehrer deinen Eltern beim Elternsprechtag gesagt?
 Wie nervig warst du als Schüler, von 1 bis 10? | Wie peinlich war dein Jugendstyle, von 1 bis 10?
 Welche Formel hast du gelernt und nie wieder gebraucht? | Welche Vokabel aus der Schule wirst du bis zum Tod nicht vergessen?
 Welchen Spruch hätte dein Lehrer beim Klassentreffen für dich? | Welchen Spruch hättest du beim Klassentreffen für deinen Lehrer?
-Welches Schulfach würde einen Höhlenmenschen zum Weinen bringen? | In welchem Schulfach wäre ein Höhlenmensch besser als du?
+In welchem Fach warst du am besten? | In welchem Fach hast du am meisten geschummelt?
 Welche Antwort hast du in eine Klausur geschrieben, als du nichts wusstest? | Welche Antwort hast du gegeben, als du beim Schlafen drangenommen wurdest?
 Was roch in der Umkleide so, dass es heute noch da ist? | Was wohnte in deiner vergessenen Brotdose?
 Welches Schulfach würdest du heute nur mit Schnaps überstehen? | Welches Schulfach hättest du gern erfunden?
@@ -1286,16 +1286,16 @@ Wer in dieser Gruppe hat Kleber gegessen? | Wer in dieser Gruppe hat anderen Kle
 Was hätte man uns in der Schule beibringen sollen? | Was hast du erst als Erwachsener kapiert?
 Wer in dieser Gruppe wurde beim Schulausflug am Rastplatz vergessen? | Wer in dieser Gruppe hat beim Schulausflug den Bus vollgekotzt?
 Welches Schulfach hat dir fürs Leben nichts gebracht? | In welchem Schulfach hast du am besten geschlafen?
-Welches Tier wäre der gerechtere Lehrer gewesen? | Welches Tier wäre bei euch Klassensprecher geworden?
+Wie viele Einträge ins Klassenbuch hast du kassiert? | Wie viele Tage hast du insgesamt geschwänzt?
 Welche Zensur bekämst du heute in Erwachsensein? | Welche Zensur bekämst du heute in Pünktlichkeit?
 Was hättest du für eine Freistunde getan? | Was hättest du für die Lösungen der Matheklausur getan?
-Welche Durchsage des Direktors hätte dir gegolten? | Welche Durchsage hättest du gern selbst mal gemacht?
+Wo saßt du im Klassenzimmer? | Wo hast du dich in der Pause herumgetrieben?
 Was hast du auf Klassenfahrt nach der Nachtruhe gemacht? | Was hast du auf Klassenfahrt aus dem Fenster geworfen?
 Wobei hat dich ein Lehrer erwischt, und es war dir echt peinlich? | Wobei hast du einen Lehrer erwischt, und es war ihm echt peinlich?
 Was hast du in der Jugend für Liebe gehalten? | Was hast du in der Jugend für coole Mode gehalten?
 Womit haben sich in der Pause alle beworfen? | Womit hast du dich vor dem Tafeldienst gedrückt?
 Für wie viel Euro würdest du deine alten Schulaufsätze laut vorlesen? | Für wie viel Euro würdest du heute noch mal vor der Klasse vorsingen?
-Welche Lüge hast du deinen Eltern über das Zeugnis erzählt? | Welche Lüge hast du deinem Lehrer über den Hund erzählt?
+Welche Lüge hast du deinen Eltern über das Zeugnis erzählt? | Welche Lüge hast du einem Lehrer erzählt?
 Was war dein Markenzeichen in der Schulzeit? | Wofür kannten dich in der Schule sogar die Hausmeister?
 
 # gaming | Gaming & Streaming | jung
@@ -1325,7 +1325,7 @@ Wer in dieser Gruppe gewinnt gegen jeden bei Mario Kart? | Wer in dieser Gruppe 
 Wer in dieser Gruppe zockt heimlich in der Arbeitszeit? | Wer in dieser Gruppe zockt nachts bis zum Sonnenaufgang?
 Wen hier würdest du im Zombiespiel beschützen? | Wen hier würdest du als Köder für die Zombies nehmen?
 Was brüllst du ins Headset, wenn deine Mutter gerade reinkommt? | Was brüllst du ins Headset, wenn dein Team aus Zwölfjährigen besteht?
-Was stünde über deinem Kopf, wenn du eine Spielfigur wärst? | Welche Spezialattacke hättest du, wenn du ein Endgegner wärst?
+Was war dein erstes Videospiel? | Was war das letzte Spiel, das du durchgespielt hast?
 Welche Aufgabe im echten Leben ist ein unmögliches Level? | Welche Aufgabe im echten Leben würdest du gern überspringen?
 Wie wütend macht dich ein blauer Panzer, von 1 bis 10? | Wie schlecht spielst du wirklich, von 1 bis 10?
 Welche Figur würdest du bei den Sims im Pool ohne Leiter einsperren? | Welche Möbel würdest du bei den Sims anzünden?
@@ -1342,12 +1342,12 @@ Wer in dieser Gruppe sagt „Eine Runde noch“ bis zum Frühstück? | Wer in di
 Wer in dieser Gruppe verpetzt andere beim Admin? | Wer in dieser Gruppe wurde schon mal vom Server geworfen?
 Welche Mitspieler-Nachricht hat dich tief verletzt? | Welche Beleidigung hast du beim Zocken neu erfunden?
 Welche Gewohnheit aus Videospielen wäre im echten Leben strafbar? | Welche Gewohnheit aus Videospielen wäre auf der Arbeit praktisch?
-Wie viele Leben hättest du heute schon verloren? | Wie viele Lebenspunkte hast du an einem Montag?
-Welcher Ort wäre in deinem Leben das Wasserlevel? | Welche Person wäre in deinem Leben der Endgegner?
+Wie viele Serien schaust du gerade gleichzeitig? | Wie viele Streaming-Abos hast du?
+Welche Serie hast du schon mehrmals komplett geschaut? | Welche Serie hast du nach einer Folge abgebrochen?
 Für wie viel Euro würdest du den Spielstand deines besten Freundes löschen? | Für wie viel Euro würdest du allen das Ende ihrer Lieblingsserie verraten?
 Was isst du beim Zocken, ohne es zu merken? | Was vergisst du beim Zocken komplett?
-Welchen Namen hätte dein Streaming-Kanal? | Welchen Namen hätte dein größter Hater im Chat?
-Mit welcher Spielfigur wäre Autofahren am gefährlichsten? | Mit welcher Spielfigur wäre ein Umzug am leichtesten?
+Bei welchem Spiel vergisst du die Zeit? | Bei welchem Spiel rastest du aus?
+Welches Spiel hast du als Kind geliebt? | Welches Spiel hat dich als Kind zum Heulen gebracht?
 Welchen Titel hätte ein Videospiel über dein Leben? | Welchen Titel hätte eine Serie über diese Gruppe?
 
 # wg | WG & Studium | jung
@@ -1377,7 +1377,7 @@ Wen hier würdest du beim WG-Casting sofort nehmen? | Wen hier würdest du beim 
 Wen hier würdest du zum WG-Putzchef ernennen? | Wen hier würdest du für die verstopfte Dusche verantwortlich machen?
 Welcher Zettel von dir hängt am Kühlschrank und bedeutet Krieg? | Welcher Zettel hängt am Klo und bedeutet Krieg?
 Was lebt in der Tupperdose ganz hinten im WG-Kühlschrank? | Was lebt in der Kaffeetasse unter dem WG-Sofa?
-Welchen Namen verdient der Schimmel im Badezimmer? | Welchen Namen verdient die Maus in der WG-Küche?
+Mit wie vielen Leuten hast du schon zusammengewohnt? | In wie vielen Wohnungen hast du schon gelebt?
 Wie eklig ist eine WG-Küche am Montag, von 1 bis 10? | Wie gut bist du im Wegschauen beim Putzen, von 1 bis 10?
 Mit welcher Frage siebst du beim WG-Casting die Irren aus? | Mit welcher Antwort fliegst du aus jedem WG-Casting?
 Wie erklärst du fremde Haare im Nudelsieb? | Wie erklärst du deinen Mitbewohnern die leere Käsepackung?
@@ -1395,12 +1395,12 @@ Was schreibst du der Uni um 23:58 Uhr vor der Abgabe? | Was schreibst du deinen 
 Was ist das Kriminellste an deiner Studentenküche? | Was ist das Teuerste an deinem Studentenzimmer?
 Welches Geräusch macht die WG-Waschmaschine kurz vor dem Tod? | Welches Geräusch macht der Mitbewohner um sechs Uhr morgens?
 Wie viele Tage kann man eine Pfanne stehen lassen, bis sie lebt? | Wie viele Tage kann man dasselbe Nudelgericht essen, bis man weint?
-Welche Straftat rechtfertigt ein leeres Klopapier? | Welche Straftat rechtfertigt ein geklautes Ladekabel?
+Was leihst du dir aus und gibst es nie zurück? | Was verleihst du und siehst es nie wieder?
 Welche Fähigkeit lernt man nur in einer WG? | Welche Krankheit holt man sich nur in einer WG?
 Welche Party-Deko ist bei Studenten eigentlich gestohlen? | Welche Möbel sind bei Studenten eigentlich gestohlen?
 Was findest du nach dem Auszug hinter dem Schrank? | Was lässt du beim Auszug absichtlich für den Nachmieter zurück?
 Worauf würdest du verzichten, um allein zu wohnen? | Worauf könntest du in einer WG nie verzichten?
-Mit welchem Tier würdest du lieber zusammenwohnen als mit Menschen? | Mit welchem Tier könnte man deinen Putzstil vergleichen?
+Was kochst du, wenn Besuch kommt? | Was kochst du, wenn das Geld knapp ist?
 
 # boomer | Boomer-Alarm | boomer
 Was druckt ein Boomer aus? | Was speichert ein Boomer auf dem Desktop?
@@ -1440,7 +1440,7 @@ Wovor hat ein Boomer mehr Angst als vor dem Tod? | Was verteidigt ein Boomer mit
 Welche Nachricht schreibt ein Boomer aus Versehen in die falsche Gruppe? | Welches Foto stellt ein Boomer aus Versehen in den Status?
 Was sagt ein Boomer beim Anblick eines Tattoos? | Was sagt ein Boomer beim Anblick einer Hose mit Löchern?
 Welcher Boomer-Spruch ist dir schon mal selbst rausgerutscht? | Welchen Boomer-Spruch würdest du unter Strafe stellen?
-Welches Tier wäre auf einer Boomer-Radtour der Anführer? | Welches Tier hält sich garantiert an die Mittagsruhe?
+Welchen Spruch sagt dein Vater bei jeder Autofahrt? | Welchen Spruch sagt deine Mutter bei jedem Anruf?
 Was steht auf der Tasse eines Boomers? | Was steht auf der Fußmatte eines Boomers?
 Wer in dieser Gruppe ruft mal wegen Kindern auf dem Rasen die Polizei? | Wer in dieser Gruppe sammelt mal Pfand, obwohl die Rente reicht?
 Wer in dieser Gruppe sagt beim Tanken „Wahnsinn, diese Preise“? | Wer in dieser Gruppe sagt bei jedem Wetter „Zu kalt für die Jahreszeit“?
@@ -1449,7 +1449,7 @@ Wer in dieser Gruppe erklärt dem Handwerker sein Handwerk? | Wer in dieser Grup
 Wer in dieser Gruppe redet mal mit dem Fernseher und bekommt Antwort? | Wer in dieser Gruppe schreibt mal einen Leserbrief über Tauben?
 Welche Krankheit wird beim Boomer-Kaffeetrinken am längsten besprochen? | Welcher Todesfall wird beim Boomer-Kaffeetrinken am längsten besprochen?
 Wie viele Minuten dauert der Abschied eines Boomers an der Haustür? | Wie viele Minuten dauert die Geschichte vom günstigen Gartenschlauch?
-Welchen Titel hätte ein Boomer-Rapalbum? | Welchen Titel hätte ein Boomer-Horrorfilm?
+Was läuft bei deinen Eltern abends im Fernsehen? | Was läuft bei deinen Eltern im Autoradio?
 Was macht ein Boomer mit einem QR-Code? | Was macht ein Boomer mit einem veganen Schnitzel?
 Welche Superkraft hat jede Boomer-Mutter? | Welche Superkraft hat jeder Boomer-Vater?
 Was flüstert ein Boomer, obwohl es jeder hört? | Was brüllt ein Boomer ins Handy, obwohl es jeder hört?
@@ -1485,12 +1485,12 @@ Wen hier würdest du auf alten Fotos nicht erkennen? | Wen hier würdest du auf 
 Welche Lüge über Technik hast du früher geglaubt? | Welche Lüge über Kaugummi hast du früher geglaubt?
 Wie peinlich war deine Frisur mit 14, von 1 bis 10? | Wie peinlich war dein erster Chatname, von 1 bis 10?
 Was hast du beim Anruf auf dem Festnetz gesagt, wenn der Vater dranging? | Was hast du gesagt, wenn Papa wegen des Internets aus der Leitung flog?
-Welcher Klingelton hätte dir heute Hausverbot eingebracht? | Welcher Statusspruch hätte dir heute Hausverbot eingebracht?
+Welchen Klingelton hattest du früher? | Welches Lied lief früher bei dir in Dauerschleife?
 Was hast du früher in ein Poesiealbum gelogen? | Was hast du früher auf Bravo-Tests gelogen?
-Welches Tier wäre ein ehrlicheres Tamagotchi gewesen? | Welches Tier hast du früher in einer Schachtel gehalten?
-Womit hast du als Kind den VHS-Rekorder gefüttert? | Womit hast du als Kind das Aquarium gefüttert?
+Was war dein erstes Handy? | Was war deine erste Spielkonsole?
+Welche Sendung durftest du als Kind nicht schauen? | Welche Sendung hast du als Kind nie verpasst?
 Welche Mutprobe von früher würde heute das Jugendamt interessieren? | Welches Spielgerät von früher würde heute der TÜV sprengen?
-Welche alte Technik würde ein Zehnjähriger heute für eine Waffe halten? | Welche alte Technik würde ein Zehnjähriger heute für Müll halten?
+Was war deine erste CD oder Kassette? | Was war dein erster Film im Kino?
 Welchen Haarschnitt hat dir deine Mutter angetan? | Welche Klamotten hat dir deine Mutter angetan?
 Wer in dieser Gruppe hatte Glitzergel und war stolz drauf? | Wer in dieser Gruppe hatte Blockstreifen in den Haaren?
 Wer in dieser Gruppe hat bei Jamba ein Klingeltonabo abgeschlossen? | Wer in dieser Gruppe hat für das Klingeltonabo Hausarrest bekommen?
@@ -1498,11 +1498,11 @@ Wer in dieser Gruppe hat einen Star aus der Bravo wirklich geküsst, auf Papier?
 Wer in dieser Gruppe trug die Hose unterm Po? | Wer in dieser Gruppe trug die Hose bis unter die Achseln?
 Wer in dieser Gruppe hat die Kassette mit dem Bleistift gerettet? | Wer in dieser Gruppe hat beim Aufnehmen aus dem Radio den Moderator verflucht?
 Was hättest du früher für ein Überraschungsei getan? | Was hättest du früher für fünf Minuten Internet getan?
-Mit welchem Gegenstand von 1999 könntest du heute alle verwirren? | Mit welchem Trick von 1999 könntest du heute alle beeindrucken?
+Was hast du früher gesammelt? | Was hast du früher auf dem Schulhof getauscht?
 Welche Discosünde auf der Tanzfläche hast du begangen? | Welche Modesünde auf dem Klassenfoto hast du begangen?
 Wovon hattest du früher ein Poster und schämst dich heute? | Wovon hattest du früher Bettwäsche und schämst dich heute?
 Welchen Rat würdest du deinem 15-jährigen Ich ins Gesicht brüllen? | Welche Wahrheit würde dein 15-jähriges Ich dir ins Gesicht brüllen?
-Welche Werbefigur von früher wäre heute im Gefängnis? | Welche Werbefigur von früher wäre heute Influencer?
+Welche Süßigkeit von früher vermisst du? | Welches Getränk von früher vermisst du?
 Was hat früher nur mit Draufhauen funktioniert? | Was hat früher nur mit Reinpusten funktioniert?
 Welche Zeitschrift hast du früher heimlich gelesen? | Welche Sendung hast du früher heimlich bei leisem Ton geschaut?
 
@@ -1513,7 +1513,7 @@ Was sieht der Nachbar durch dein Fenster? | Was hört der Nachbar durch deine Wa
 Was vergräbt man nachts im Garten? | Was findet man beim Umgraben im Garten?
 Was leiht man sich vom Nachbarn und gibt es nie zurück? | Was sollte dein Nachbar niemals besitzen?
 Welche Pflanze stirbt bei dir garantiert? | Welche Pflanze überlebt sogar dich?
-Welcher Name passt zu einem Horrornachbarn? | Welcher Name passt zu einem Gartenzwerg mit Alkoholproblem?
+Wie viele deiner Nachbarn kennst du mit Namen? | Wie viele deiner Nachbarn würden dir ein Ei leihen?
 Was macht man nackt im Garten? | Was macht man auf dem Balkon besser nicht nackt?
 Wer in dieser Gruppe wäre der Horrornachbar? | Wer in dieser Gruppe wäre der Traumnachbar?
 Wer in dieser Gruppe stellt sich Gartenzwerge auf? | Wer in dieser Gruppe wäre selbst ein guter Gartenzwerg?
@@ -1534,29 +1534,29 @@ Wer in dieser Gruppe lädt die ganze Straße zum Grillen ein? | Wer in dieser Gr
 Wer in dieser Gruppe führt Krieg gegen Maulwürfe? | Wer in dieser Gruppe gibt Maulwürfen Namen?
 Wer in dieser Gruppe zieht im Alter in den Schrebergarten? | Wer in dieser Gruppe wird mal Vorstand im Schrebergarten?
 Wen hier würdest du als Nachbarn einziehen lassen? | Wen hier würdest du als Nachbarn wegziehen lassen?
-Wie heißt dein Gartenzwerg, und was hat er schon gesehen? | Wie heißt die Schnecke, die deinen Salat frisst?
+Was wächst bei dir zu Hause? | Was würdest du gern selbst anbauen?
 Welche Nachricht hinterlässt du dem Nachbarn auf einem wütenden Zettel? | Welche Nachricht hättest du deinem Nachbarn gern schon mal zugeflüstert?
 Wie neugierig bist du am Fenster, von 1 bis 10? | Wie sehr hasst du Laubbläser, von 1 bis 10?
 Womit würdest du einen Maulwurf zum Auszug bewegen? | Womit würdest du einen Nachbarn mit Trompete zum Auszug bewegen?
 Welche Strafe steht auf Rasenmähen am Sonntag? | Welche Strafe steht auf Grillen, ohne die Nachbarn einzuladen?
 Was denkt der Paketbote über dich? | Was denkt die Nachbarin mit dem Kissen am Fenster über dich?
-Welches Geheimnis kennt nur deine Hecke? | Welches Geheimnis kennt nur dein Komposthaufen?
+Was grillst du am liebsten? | Was gehört für dich nicht auf den Grill?
 Was machst du, wenn dein Fußball durch die Scheibe vom Nachbarn fliegt? | Was machst du, wenn das Huhn vom Nachbarn in deiner Küche steht?
-Welches Lied spielst du zurück, wenn der Nachbar zu laut ist? | Welches Lied stöhnt der Nachbar beim Heimwerken?
-Welche Leiche würdest du unterm Hochbeet verstecken? | Welchen Schatz würdest du unterm Hochbeet verstecken?
+Wie viele Zimmerpflanzen hast du? | Wie viele Paar Schuhe stehen in deinem Flur?
+Wen würdest du nie zum Grillen einladen? | Wen lädst du nur aus Höflichkeit zum Grillen ein?
 Was tust du, wenn die Nachbarn beim Sex zu hören sind? | Was tust du, wenn die Nachbarn dich beim Sex gehört haben?
 Wer in dieser Gruppe hängt die Gardine auf, nur um dahinter zu stehen? | Wer in dieser Gruppe hat noch nie eine Gardine besessen?
 Wer in dieser Gruppe führt einen Kleinkrieg um zehn Zentimeter Hecke? | Wer in dieser Gruppe sprengt aus Versehen den eigenen Pool?
 Wer in dieser Gruppe streichelt Tomaten und nennt sie „meine Kleinen“? | Wer in dieser Gruppe mäht aus Versehen das Blumenbeet?
 Wer in dieser Gruppe zündet beim Grillen die eigenen Augenbrauen an? | Wer in dieser Gruppe grillt im Winter in Badehose?
 Wer in dieser Gruppe hält das Planschbecken für einen Pool? | Wer in dieser Gruppe duscht im Garten vor allen Nachbarn?
-Welchen Titel hat der Krimi über eure Straße? | Welchen Titel hat das Lied über euren Vermieter?
-Welches Gemüse wäre dein Ebenbild? | Welches Unkraut wäre dein Ebenbild?
+Was kannst du zu Hause selbst reparieren? | Was würdest du nie selbst reparieren?
+Welche Blume würdest du verschenken? | Welche Pflanze würdest du deinem Feind schenken?
 Was findet dein Nachbar garantiert unmöglich an dir? | Was findet dein Hund oder deine Katze garantiert unmöglich am Nachbarn?
-Womit würdest du als Gartenzwerg nachts die Welt übernehmen? | Womit würdest du als Eichhörnchen nachts Einbrüche begehen?
+Wie viele Minuten hältst du Gartenarbeit durch? | Wie viele Minuten liegst du am Stück in der Sonne?
 Was sagst du beim Grillen, um wie ein Profi zu wirken? | Was sagst du beim Grillen, wenn alles schwarz ist?
 Mit welcher Lüge erklärst du dem Nachbarn sein kaputtes Werkzeug? | Mit welcher Lüge erklärst du dem Nachbarn den lauten Freitagabend?
-Welches Gartengerät passt zu deinem Charakter? | Welches Gartengerät passt zu deinem Liebesleben?
+Was hast du schon mal über einen Zaun geworfen? | Was ist dir schon mal vom Balkon gefallen?
 
 # stammtisch | Stammtisch & Kneipe | boomer
 Welcher Trinkspruch geht immer? | Welcher Trinkspruch gehört verboten?
@@ -1573,7 +1573,7 @@ Wen hier würde der Wirt als Erstes rauswerfen? | Wen hier würde der Wirt adopt
 Wer in dieser Gruppe sagt „Ich geh gleich“ und bestellt noch eins? | Wer in dieser Gruppe muss immer dann aufs Klo, wenn die Rechnung kommt?
 Was bestellst du, wenn der Wirt „Wie immer?“ fragt? | Was bestellst du nur, wenn ein anderer zahlt?
 Wen hier würdest du zum Stammtisch-Präsidenten wählen? | Wen hier würdest du vom Stammtisch verbannen?
-Welches Tier wäre der perfekte Stammgast? | Welches Tier bist du nach fünf Bier?
+Wie viele Bier sind für dich ein normaler Abend? | Wie viele Bier sind für dich eins zu viel?
 Bei welchem Thema wirst du nach drei Bier zum Experten? | Bei welchem Thema verlässt du den Stammtisch?
 Welche Weisheit steht auf jedem Bierdeckel? | Welche Weisheit bekommst du vom Wirt gratis?
 Wie viele Erdnüsse isst du am Tresen? | Wie viele Soleier schaffst du hintereinander?
@@ -1587,28 +1587,28 @@ Mit welchem Satz löst der Stammtisch alle Weltprobleme? | Mit welchem Satz lös
 Wie gut kannst du Dart nach fünf Bier, von 1 bis 10? | Wie laut wirst du nach fünf Bier, von 1 bis 10?
 Welche Ausrede sagst du zu Hause, wenn „ein Bier“ sechs Stunden dauert? | Welche Ausrede sagst du dem Wirt, wenn das Portemonnaie leer ist?
 Was darf man in der Kneipe auf keinen Fall zur falschen Mannschaft sagen? | Was darf man in der Kneipe auf keinen Fall zum Wirt sagen?
-Welchen Schwur legst du auf einen Bierdeckel ab? | Welchen Vertrag hast du schon auf einem Bierdeckel gemacht?
+Welches Kneipenspiel kannst du richtig gut? | Welches Kneipenspiel solltest du besser lassen?
 Welchen Spitznamen hat der älteste Stammgast? | Welchen Spitznamen hättest du nach 30 Jahren am selben Tresen?
-Was schwimmt in dem Glas mit Eiern am Tresen wirklich? | Was wohnt wirklich in der Erdnussschale am Tresen?
+Was ist dein Stammgetränk? | Was trinkst du, wenn du noch fahren musst?
 Welchen Promi würde der Wirt nach zehn Minuten rauswerfen? | Welchen Promi würde der Stammtisch sofort aufnehmen?
 Worüber hast du schon mal betrunken mit einem Fremden gestritten? | Worüber hast du schon mal betrunken mit einem Fremden geweint?
 Wer in dieser Gruppe spielt am Automaten und hat „ein System“? | Wer in dieser Gruppe bekommt am Automaten Hausverbot?
 Wer in dieser Gruppe würde Bundestrainer nach dem dritten Bier? | Wer in dieser Gruppe würde Bundeskanzler nach dem dritten Bier?
 Wer in dieser Gruppe hat beim Kneipenquiz immer „die Antwort auf der Zunge“? | Wer in dieser Gruppe hat beim Kneipenquiz nur wegen der Snacks mitgemacht?
 Wer in dieser Gruppe singt um Mitternacht „My Way“ und meint es ernst? | Wer in dieser Gruppe tanzt um Mitternacht mit dem Zapfhahn?
-Wer in dieser Gruppe wäre die beste Kneipenschlägerei-Schiedsperson? | Wer in dieser Gruppe versteckt sich bei der Kneipenschlägerei unterm Tisch?
+Wer in dieser Gruppe gibt immer eine Runde aus? | Wer in dieser Gruppe hat noch nie eine Runde ausgegeben?
 Welchen Snack würdest du nur in einer Kneipe um zwei Uhr essen? | Welchen Snack würdest du als Wirt aus Rache servieren?
 Was wäre in deinem Verein die wichtigste Regel? | Wofür fliegt man aus deinem Verein sofort raus?
 Welche erfundene Heldentat erzählst du am Tresen? | Welche erfundene Krankheit erzählst du am Tresen?
 Welchen Satz sagt der Wirt, wenn er dich zur Tür reinkommen sieht? | Welchen Satz sagt der Wirt, wenn du endlich gehst?
 Womit würdest du als Wirt die letzten Gäste loswerden? | Womit würdest du als Wirt ein Vermögen machen?
 Wie viele Runden sind es, bis der Stammtisch „früher war alles besser“ sagt? | Wie viele Runden sind es, bis am Stammtisch jemand weint?
-Welches Tier dürfte in deiner Kneipe anschreiben? | Welches Tier würdest du als Türsteher einstellen?
+Wie viel Euro darf ein Bier in der Kneipe kosten? | Wie viel Euro Trinkgeld gibst du an einem Kneipenabend?
 Was steht auf dem Schild über dem Kneipenklo? | Was steht im Kneipenklo an der Wand über dich?
 Für wie viel Euro würdest du das Glas mit den ältesten Soleiern leer essen? | Für wie viel Euro würdest du die Reste aus allen Gläsern austrinken?
 Welche Beleidigung ist am Stammtisch ein Kompliment? | Welches Kompliment ist am Stammtisch eine Beleidigung?
 Welchen Rat gibst du mit acht Bier völlig ungefragt? | Welchen Rat hast du mit acht Bier leider befolgt?
-Welche Szene passiert jeden Freitag kurz vor der Sperrstunde? | Welche Szene passiert jeden Sonntag beim Frühschoppen?
+Welchen Verein feuerst du an? | Welchen Verein kannst du nicht ausstehen?
 
 # technik | Boomer & Technik | boomer
 Welches Gerät hast du schon mal angeschrien? | Welches Gerät wolltest du schon mal aus dem Fenster werfen?
@@ -1629,7 +1629,7 @@ Was finden Eltern am Handy nie? | Was drücken Eltern am Handy immer aus Versehe
 Wer in dieser Gruppe telefoniert in der Bahn auf Lautsprecher? | Wer in dieser Gruppe hat noch Tastentöne an?
 Wie oft im Monat rufen Eltern wegen Technik an? | Wie oft erklärst du Eltern dasselbe, bis du schreist?
 Welche Taste drückt dein Vater aus Verzweiflung? | Welche Taste hat deine Mutter noch nie gefunden?
-Welches Geräusch macht ein sterbender Computer? | Welches Geräusch macht ein alter Modem-Anschluss?
+Wie viele Jahre ist dein Handy alt? | Wie viele Jahre hat dein ältestes Gerät, das noch läuft?
 Welchen Beruf klaut die KI zuerst? | Welchen Beruf wird die KI nie schaffen?
 Was fragst du die KI heimlich? | Was fragst du den Sprachassistenten nur zum Spaß?
 Für wie viel Euro würdest du eine Woche ohne Handy leben? | Für wie viel Euro würdest du einen Chip im Kopf tragen?
@@ -1642,7 +1642,7 @@ Welche Beleidigung musste sich dein Drucker schon anhören? | Welche Beleidigung
 Was sagst du deinen Eltern, wenn sie „Das Internet ist kaputt“ rufen? | Was sagst du deinen Eltern, wenn sie „Ich hab nichts gedrückt“ rufen?
 Wie viel Geduld hast du beim Handy-Erklären, von 1 bis 10? | Wie gut wärst du als Hacker, von 1 bis 10?
 Welche Entscheidung im Leben würdest du der KI überlassen? | Welche Entscheidung im Leben darf die KI niemals treffen?
-Was würde dein Saugroboter beim Kaffeetrinken über dich erzählen? | Was würde deine Waage beim Kaffeetrinken über dich erzählen?
+Wie viele verschiedene Passwörter benutzt du wirklich? | Wie oft im Jahr setzt du ein Passwort zurück?
 Welche Nachricht hat deine Mutter schon mit völlig falschem Emoji geschickt? | Welche Nachricht hat dein Vater schon mal per Spracheingabe zerstört?
 Bei welchem Gerät hilft nur noch Beten? | Bei welchem Gerät hilft nur noch der Hammer?
 Womit überlistest du deine Eltern, damit sie ein Update machen? | Womit überlistest du eine Hotline, um einen echten Menschen zu bekommen?
@@ -1652,14 +1652,14 @@ Wer in dieser Gruppe hat „Passwort123“ und hält sich für sicher? | Wer in 
 Wer in dieser Gruppe entschuldigt sich beim Navi fürs falsche Abbiegen? | Wer in dieser Gruppe wird von der KI irgendwann verklagt?
 Wer in dieser Gruppe hat im WLAN den Namen „Polizeiüberwachung 3“? | Wer in dieser Gruppe surft seit Jahren im WLAN vom Nachbarn?
 Wer in dieser Gruppe drückt am Aufzug fünfmal, damit er schneller kommt? | Wer in dieser Gruppe drückt an der Ampel, als gäbe es Punkte?
-Welche Funktion hätte ein ehrliches Handy? | Welche Warnung hätte ein ehrlicher Kühlschrank?
-Welchen Namen würdest du deinem Roboter-Butler geben? | Welchen Namen würdest du einem Staubsauger geben, der dich hasst?
-Was lügt jeder beim „Ich habe die Bedingungen gelesen“? | Was lügt jeder bei der Frage „Haben Sie es neu gestartet?“
+Welches Gerät benutzt du jeden Tag am längsten? | Welches Gerät hast du gekauft und nie benutzt?
+Was war das erste Gerät, das dir allein gehört hat? | Was war das teuerste Gerät, das du je gekauft hast?
+Wie heißt dein WLAN? | Wie hieß deine erste Mailadresse?
 Welches Gerät deiner Eltern gehört ins Museum? | Welches Gerät deiner Eltern gehört in den Sondermüll?
-Was würdest du als KI den Menschen als Erstes verbieten? | Was würdest du als Drucker den Menschen aus Rache antun?
+Wie viele Geräte hängen bei dir im WLAN? | Wie viele Fernbedienungen liegen bei dir herum?
 Für wie viel Euro dürfte Alexa alles mithören und deiner Mutter erzählen? | Für wie viel Euro würdest du eine Woche lang nur Sprachbefehlen gehorchen?
 Wie viele Sekunden dauert es, bis du deinem Vater die Maus wegnimmst? | Wie viele Sekunden dauert es, bis du bei „Bitte warten“ fluchst?
-Welche Frage hat deine Oma an Google mit „Bitte“ gestellt? | Welche Frage hast du einer Hotline aus Verzweiflung gestellt?
+Was hast du zuletzt deinen Eltern am Handy erklärt? | Was musstest du zuletzt selbst nachschauen?
 Welche Technik aus Science-Fiction-Filmen brauchst du sofort? | Welche Technik aus Science-Fiction-Filmen würde dich umbringen?
 
 # promis | Promis & Popkultur | popkultur
@@ -1699,18 +1699,18 @@ Welcher Promi googelt sich jeden Morgen selbst? | Welcher Promi hat garantiert e
 Wie arrogant wärst du als Promi, von 1 bis 10? | Wie schnell wärst du als Promi gecancelt, von 1 bis 10?
 Welcher Promi wäre der schlechteste Babysitter? | Welcher Promi wäre der schlechteste Pilot?
 Welchen Promi würdest du zum Umzug einladen? | Welcher Promi würde beim Umzug nur ein Kissen tragen?
-Welcher Promi heult bestimmt beim Zwiebelschneiden? | Welcher Promi heult bestimmt, wenn das WLAN ausfällt?
+Welcher Promi ist dir heimlich sympathisch? | Welcher Promi wird völlig überschätzt?
 Welcher Promi würde deine Schwiegereltern in den Wahnsinn treiben? | Welcher Promi würde sich mit deinen Eltern sofort betrinken?
 Welcher Promi hat garantiert noch nie selbst getankt? | Welcher Promi sammelt garantiert Pfandflaschen?
 Mit welchem Promi würdest du im Gefängnis die Zelle teilen? | Mit welchem Promi würdest du einen Bankraub planen?
 Welche Schlagzeile würde die Klatschpresse über dich erfinden? | Welches Foto von dir würde die Klatschpresse drucken?
 Wer in dieser Gruppe verlangt als Promi nur blaue Schokolinsen? | Wer in dieser Gruppe schmeißt als Promi das Handy nach Paparazzi?
 Wer in dieser Gruppe erzählt seit Jahren von einer Promi-Begegnung am Klo? | Wer in dieser Gruppe würde einen Promi um Kleingeld bitten?
-Wer in dieser Gruppe wird Promi durch einen Unfall mit einer Ziege? | Wer in dieser Gruppe wird Promi durch einen peinlichen Interview-Satz?
-Wer in dieser Gruppe hätte den Promi-Namen „Der Skandal“? | Wer in dieser Gruppe hätte den Promi-Namen „Wer war das noch mal“?
+Wer in dieser Gruppe hat schon mal einen Promi getroffen? | Wer in dieser Gruppe hat schon mal um ein Autogramm gebettelt?
+Wer in dieser Gruppe weiß alles über Promis? | Wer in dieser Gruppe kennt keinen einzigen Namen aus den Charts?
 Welche völlig übertriebene Forderung hättest du als Star in der Garderobe? | Welche völlig übertriebene Forderung hättest du als Star im Flugzeug?
-Welcher Promi wäre als dein Haustier glücklich? | Welcher Promi sieht aus wie sein eigenes Haustier?
-Welches Parfüm würdest du als Promi rausbringen: Name? | Welches Kochbuch würdest du als Promi rausbringen: Name?
+Welchen Promi fandest du als Teenager toll? | Welchen Promi fanden deine Eltern früher toll?
+Welchem Promi folgst du im Netz? | Welchen Promi kannst du nicht mehr sehen?
 Welchen Promi würdest du nachts anrufen, wenn du im Knast sitzt? | Welchen Promi würdest du als Anwalt sofort feuern?
 Welcher Promi hat bestimmt den langweiligsten Suchverlauf? | Welcher Promi hat bestimmt den schlimmsten Suchverlauf?
 
@@ -1741,11 +1741,11 @@ Wer in dieser Gruppe verrät immer das Ende? | Wer in dieser Gruppe schaut sich 
 Wer in dieser Gruppe springt im Kino bei jedem Schreck hoch? | Wer in dieser Gruppe lacht im Kino an den falschen Stellen?
 Wer in dieser Gruppe kennt jeden Schauspieler mit Namen? | Wer in dieser Gruppe sagt bei jedem „den kenn ich irgendwoher“?
 Wen hier würdest du für einen Horrorfilm als Monster casten? | Wen hier würdest du für einen Liebesfilm casten?
-In welchem Horrorfilm würdest du dich über den Mörder beschweren? | In welchem Horrorfilm würdest du dem Mörder Kaffee anbieten?
+Welchen Film hast du am häufigsten gesehen? | Welchen Film hast du im Kino bereut?
 Welche dumme Entscheidung würde dich im Horrorfilm sofort umbringen? | Welche dumme Entscheidung würde dich im Katastrophenfilm sofort umbringen?
 Welche Filmfigur wäre bei dir nach zwei Tagen aus der Wohnung geflogen? | Welche Filmfigur würdest du nie an deinen Kühlschrank lassen?
 Welche Disneyfigur wäre heute in der Therapie? | Welche Disneyfigur wäre heute im Gefängnis?
-Welches Haustier wäre in deinem Film der heimliche Bösewicht? | Welches Möbelstück würde in deinem Film die Hauptrolle spielen?
+Welche Serie schaust du zum Einschlafen? | Welche Serie hast du an einem Wochenende durchgeschaut?
 Wie viele Minuten Film schaffst du, ohne aufs Handy zu schauen? | Wie viele Minuten diskutiert ihr, bevor überhaupt ein Film läuft?
 Welcher Filmtitel beschreibt dein erstes Mal? | Welcher Filmtitel beschreibt deinen Arbeitstag?
 Welchen Filmsatz würdest du beim Bäcker sagen? | Welchen Filmsatz würdest du beim Schlussmachen sagen?
@@ -1759,11 +1759,11 @@ Wer in dieser Gruppe wäre bei „Titanic“ nicht mit auf die Tür gelassen wor
 Wer in dieser Gruppe wäre bei den sieben Zwergen Brummbär? | Wer in dieser Gruppe wäre bei den sieben Zwergen Schlafmütz?
 Wer in dieser Gruppe stirbt im Actionfilm an einer Drehtür? | Wer in dieser Gruppe stirbt im Actionfilm mit einem coolen Spruch?
 Wer in dieser Gruppe raschelt im Kino wie eine Ratte im Laub? | Wer in dieser Gruppe schnarcht im Kino lauter als der Film?
-Welche Figur aus „Harry Potter“ wäre dein Therapeut? | Welche Figur aus „Harry Potter“ wäre dein Türsteher?
+Was isst du im Kino? | Was isst du beim Filmabend auf dem Sofa?
 Welcher Actionheld könnte nicht mal ein Regal aufbauen? | Welche Märchenfigur könnte nicht mal einen Kaffee kochen?
-Was wäre deine Superkraft, wenn der Film ein winziges Budget hätte? | Was wäre dein Kostüm, wenn der Film ein winziges Budget hätte?
+Wie viele Filme schaust du im Monat? | Wie oft gehst du im Jahr ins Kino?
 Mit welchem Spruch stirbst du in deinem Actionfilm? | Mit welchem Spruch besiegst du in deinem Actionfilm den Bösewicht?
-Welche Filmfigur würde dich im Bewerbungsgespräch sofort einstellen? | Welche Filmfigur würde dich im Bewerbungsgespräch auslachen?
+In welcher Serie würdest du gern leben? | In welcher Serie würdest du keine Folge überleben?
 Wie schlecht wäre deine Oscar-Rede, von 1 bis 10? | Wie schnell heulst du bei Tierfilmen, von 1 bis 10?
 
 # trash | Trash-TV | popkultur
@@ -1790,12 +1790,12 @@ Welches Kompliment sagt jeder Bachelor? | Welche Lüge sagt jeder Bachelor?
 Wie viele Kandidaten küsst ein Trash-Star pro Staffel? | Wie viele Kandidaten heulen in der ersten Folge?
 Für wie viel Euro würdest du eine Woche mit deinem Chef in einer Show leben? | Für wie viel Euro würdest du eine Woche mit einem Schlagerstar in einer Show leben?
 Wer in dieser Gruppe würde beim Bachelor die letzte Rose bekommen? | Wer in dieser Gruppe würde beim Bachelor die Rose zurückgeben?
-Wer in dieser Gruppe würde für Ruhm einen Wurm heiraten? | Wer in dieser Gruppe würde für Ruhm die Familie verkaufen?
+Wer in dieser Gruppe wäre der Liebling der Zuschauer? | Wer in dieser Gruppe wäre der Bösewicht der Staffel?
 Wer in dieser Gruppe zeigt im Fernsehen zu viel Haut? | Wer in dieser Gruppe zeigt im Fernsehen zu viel Gefühl?
 Wer in dieser Gruppe würde nach der Show ein Lied veröffentlichen? | Wer in dieser Gruppe würde nach der Show ein Parfüm verkaufen?
 Wen hier würdest du in die Show „Schwiegertochter gesucht“ stecken? | Wen hier würdest du in die Show „Frauentausch“ stecken?
 Wen hier würdest du für die nächste Runde retten? | Wen hier würdest du aus der Villa werfen?
-Mit welchem Schrei verlässt du die Dschungelprüfung? | Mit welchem Schrei rennst du aus dem Container?
+Welches Tier willst du in der Dschungelprüfung nicht treffen? | Welches Tier würdest du für Geld essen?
 Welchen Titel hättest du als Trash-Star: „Bekannt aus …“? | Welchen Titel hätte deine eigene Realityshow?
 Worüber würdest du im Sommerhaus eine Stunde lang schreien? | Worüber würdest du im Container bittere Tränen weinen?
 Wie schnell würdest du in einer Treueshow schwach, von 1 bis 10? | Wie schnell würdest du in einer Realityshow ausrasten, von 1 bis 10?
@@ -1812,10 +1812,10 @@ Wer in dieser Gruppe trennt sich live im Fernsehen? | Wer in dieser Gruppe verlo
 Wer in dieser Gruppe wirft beim Wiedersehen ein Glas Wein? | Wer in dieser Gruppe bekommt beim Wiedersehen das Glas Wein ab?
 Welche Beleidigung wäre dein Markenzeichen in der Realityshow? | Welcher weise Spruch wäre dein Markenzeichen in der Realityshow?
 Welches Getränk fliegt in der Villa am besten durch die Luft? | Welches Möbelstück fliegt in der Villa am besten durch die Luft?
-Für wie viel Euro würdest du dich im Fernsehen vom Partner tauschen lassen? | Für wie viel Euro würdest du im Fernsehen als Gurke verkleidet Blind Dates haben?
+Für wie viel Euro würdest du dich im Fernsehen blamieren? | Für wie viel Euro würdest du im Fernsehen deine Chats zeigen?
 Welches Geheimnis verschweigst du auf der Dating-Insel? | Welches Körperteil versteckst du auf der Dating-Insel zuerst?
-Welche dumme Frage würdest du beim Treueversprechen stellen? | Welche dumme Antwort würdest du beim Trash-TV-Quiz geben?
-Welches Tier wäre in der Villa der klügste Kandidat? | Welches Tier wäre in der Villa der größte Aufreißer?
+Wie viele Folgen Trash-TV schaffst du am Stück? | Wie viele Trash-Shows kennst du mit Namen?
+Welche Show schaust du heimlich? | Welche Show schaust du nur zum Lästern?
 Was wäre dein Luxusproblem nach zwei Tagen im Dschungel? | Was wäre dein erster Satz nach zwei Wochen im Dschungel?
 
 # musik | Musik & Hits | popkultur
@@ -1845,25 +1845,25 @@ Wer in dieser Gruppe würde ein Groupie werden? | Wer in dieser Gruppe hätte se
 Wer in dieser Gruppe klatscht immer im falschen Takt? | Wer in dieser Gruppe trifft auf der Tanzfläche jeden Takt?
 Wen hier würdest du ein Lied widmen? | Wen hier würdest du das Mikrofon abnehmen?
 Welcher Musiker gehört auf einen Geldschein? | Welcher Musiker gehört in den Ruhestand?
-Welches Lied beschreibt deine Verdauung? | Welches Lied beschreibt dein Konto am Monatsende?
+Welches Lied hörst du gerade in Dauerschleife? | Welches Lied kannst du nicht mehr hören?
 Wie schlimm ist deine Singstimme, von 1 bis 10? | Wie heiß findest du dich beim Luftgitarrespielen, von 1 bis 10?
-Welches Tier singt besser als du? | Welches Haushaltsgerät singt besser als du?
+Welches Instrument hast du mal gelernt? | Welches Instrument klingt für dich furchtbar?
 Welcher Songtitel wäre der perfekte Grabspruch? | Welcher Songtitel wäre das perfekte Tattoo auf dem Hintern?
 Bei welchem Lied denkst du an eine Person, die du nie hier erwähnen würdest? | Bei welchem Lied denkst du sofort an deinen schlimmsten Suff?
 Welches Lied lässt dich im Auto zum Rapper werden? | Welches Lied lässt dich in der Dusche zur Diva werden?
 Welcher Liedtext klingt nach einer Straftat? | Welcher Liedtext klingt nach einem Hilferuf?
-Was wäre dein Rappername? | Was wäre dein DJ-Name?
+Was war das erste Lied, das du auswendig konntest? | Was war das letzte Lied, das du gehört hast?
 Worüber würdest du deinen ersten Gangsterrap schreiben? | Worüber würdest du deinen ersten Schlager schreiben?
-Mit welchem Lied würdest du ein Verhör überstehen? | Mit welchem Lied würdest du jeden Einbrecher vertreiben?
+Welche Musik hörst du beim Putzen? | Welche Musik hörst du zum Einschlafen?
 Welcher Schlager läuft heimlich auf deiner Playlist? | Welcher Kindersong läuft heimlich auf deiner Playlist?
 Was singst du statt des richtigen englischen Textes? | Was murmelst du, wenn du den Text nicht kennst?
 Wer in dieser Gruppe spielt Blockflöte wie ein Mordversuch? | Wer in dieser Gruppe spielt Schlagzeug auf fremden Köpfen?
 Wer in dieser Gruppe wird beim Karaoke nach der ersten Strophe weggetragen? | Wer in dieser Gruppe gibt beim Karaoke ungefragt eine Zugabe?
 Wer in dieser Gruppe hat eine eigene Playlist zum Rummachen? | Wer in dieser Gruppe wird beim Rummachen von der Radiowerbung unterbrochen?
 Wer in dieser Gruppe wäre in der Boygroup der Hässliche mit Talent? | Wer in dieser Gruppe wäre in der Boygroup der Hübsche ohne Talent?
-Wer in dieser Gruppe pfeift neben einer Leiche? | Wer in dieser Gruppe tanzt im Supermarkt zur Kaufhausmusik?
+Wer in dieser Gruppe hat den besten Musikgeschmack? | Wer in dieser Gruppe hat den peinlichsten Musikgeschmack?
 Welches Instrument würdest du deinem Feind schenken? | Welches Instrument würdest du dem Kind deines Feindes schenken?
-Welcher Musiker klingt wie eine Katze im Mixer? | Welcher Musiker dürfte sofort zu dir in die Badewanne?
+Welchen Musiker würdest du gern mal treffen? | Welchen Musiker fandest du früher toll und heute peinlich?
 Welches Lied sollte an deinem Grab laufen, damit alle lachen? | Welches Lied sollte auf deiner Hochzeit laufen, damit alle gehen?
 Welchen Song hältst du für romantisch, obwohl er es gar nicht ist? | Welchen Song hältst du für versaut, obwohl er es gar nicht ist?
 Für wie viel Euro würdest du eine Woche lang alles singen statt sprechen? | Für wie viel Euro würdest du eine Woche lang nur Flöte spielen statt sprechen?
@@ -1898,14 +1898,14 @@ Was ist das Beste am Sommer, auch wenn man dabei stinkt? | Was ist das Schlimmst
 Wer in dieser Gruppe verhandelt mit jedem Strandverkäufer? | Wer in dieser Gruppe kauft jedem Strandverkäufer etwas ab?
 Wer in dieser Gruppe bleibt bis Sonnenaufgang an der Poolbar? | Wer in dieser Gruppe steht für den Sonnenaufgang auf?
 Wen hier würdest du im Sand vergraben? | Wen hier würdest du in den Pool schubsen?
-Was denken die Einheimischen, wenn du in Badeschlappen um die Ecke kommst? | Was denkt der Bademeister, wenn du dich dem Becken näherst?
+Wohin ging dein letzter Urlaub? | Wohin geht dein nächster Urlaub?
 Welches Geräusch machst du, wenn das kalte Wasser den Bauch erreicht? | Welches Geräusch machst du, wenn dein nackter Hintern auf heißes Leder trifft?
 Wie elegant kletterst du aus dem Wasser aufs Schlauchboot, von 1 bis 10? | Wie sexy siehst du beim Eincremen aus, von 1 bis 10?
 Welches Tier bist du, wenn du am Strand liegst? | Welches Tier bist du, wenn du aus dem Meer steigst?
-Wie erklärst du, dass du um sechs Uhr Handtücher auf Liegen legst? | Wie erklärst du, dass deine Badehose auf dem Meer treibt?
+Wie viele Kugeln Eis schaffst du an einem heißen Tag? | Wie viele Stunden hältst du es am Strand aus?
 Womit rächst du dich an Leuten, die deine Liege geklaut haben? | Womit rächst du dich an der Familie, die am Strand Techno hört?
 Welche Lüge erzählst du zu Hause über deinen Urlaub? | Welche Lüge erzählst du deinem Urlaubsflirt über dein Leben?
-Was brüllst du einer Möwe hinterher, die deine Pommes hat? | Was brüllst du dem Eiswagen hinterher, der nicht anhält?
+Welches Eis nimmst du immer? | Welches Eis mochtest du als Kind am liebsten?
 Was machst du, wenn am Strand jemand Hübsches vorbeiläuft? | Was machst du, wenn am FKK-Strand dein Chef vorbeiläuft?
 Welchen Beruf erfindest du für dich im Urlaub? | Welchen Namen erfindest du für dich an der Hotelbar?
 Wer in dieser Gruppe zieht am Strand den Bauch ein, bis Ohnmacht droht? | Wer in dieser Gruppe trägt am Strand das Handtuch bis zum letzten Schritt?
@@ -1916,11 +1916,11 @@ Welche Rutsche im Freibad traust du dich nur mit Kind als Ausrede? | Welche Mutp
 Für wie viel Euro würdest du im Tanga Beachvolleyball spielen? | Für wie viel Euro würdest du im Skianzug am Strand liegen?
 Was hast du schon mal ins Meer oder in den See gemacht? | Was hast du schon mal nackt im Wasser gemacht?
 Welchen Gruß schreibst du auf die Postkarte an deinen Chef? | Welchen Gruß schreibst du auf die Postkarte an deine alte Flamme?
-Was rufst du beim Sprung vom Fünfer? | Was rufst du, wenn du beim Sprung vom Fünfer die Hose verlierst?
+Aus wie vielen Metern Höhe springst du noch ins Wasser? | Wie viele Meter weit kannst du tauchen?
 Welches Körperteil vergisst du beim Eincremen immer? | Welches Körperteil sollte am Strand Eintritt kosten?
 Womit hast du dir schon mal den Urlaub selbst versaut? | Womit hast du schon mal allen anderen den Urlaub versaut?
 Wie viele Minuten bleibst du beim All-inclusive nüchtern? | Wie viele Minuten bleibst du im Sommer freiwillig in der Sonne sitzen?
-Was würde der Strandkorb über dich ausplaudern? | Was würde die Hotelminibar über dich ausplaudern?
+Was war dein schönster Urlaub? | Was war dein schlimmster Urlaub?
 
 # reisen | Reisen & Hotels | unterwegs
 Was klaut man aus dem Hotelzimmer? | Was fasst man im Hotelzimmer nicht an?
@@ -1952,13 +1952,13 @@ Wer in dieser Gruppe spricht mit Händen und Füßen? | Wer in dieser Gruppe spr
 Wen hier würdest du im Flugzeug den Mittelplatz geben? | Wen hier würdest du im Flugzeug den Fensterplatz überlassen?
 Wofür wirst du im Ausland garantiert verhaftet? | Wofür wirst du im Ausland garantiert ausgelacht?
 Womit blamierst du ganz Deutschland im Ausland? | Womit blamierst du dich am Hotelpool?
-Was sagt dein Koffer über dich aus, wenn er am Band aufplatzt? | Was sagt dein Hotelzimmer nach zwei Tagen über dich aus?
+In wie vielen Ländern warst du schon? | Wie oft bist du in deinem Leben schon geflogen?
 Was hast du am Hotelbuffet schon mal in die Tasche gesteckt? | Was hast du am Flughafen schon mal vor der Kontrolle runtergeschlungen?
 Wie gut ist dein Englisch nach drei Drinks, von 1 bis 10? | Wie nervig bist du als Reisepartner, von 1 bis 10?
 Welchen Satz willst du beim Start vom Sitznachbarn nicht hören? | Welchen Satz willst du bei der Landung von der Stewardess nicht hören?
 Was tust du, wenn dein Sitznachbar auf deiner Schulter einschläft? | Was tust du, wenn dein Sitznachbar die Socken auszieht?
-Welche Geste hat im Ausland schon mal für Missverständnisse gesorgt? | Welche Geste hilft im Ausland bei Durchfall in der Apotheke?
-Welche Bewertung würde das Hotel über dich schreiben? | Welche Bewertung würdest du deiner eigenen Wohnung geben?
+Welche Stadt hat dich enttäuscht? | Welche Stadt hat dich überrascht?
+Wie viele Sterne braucht ein Hotel für dich mindestens? | Wie viele Sterne hätte deine Wohnung als Hotel?
 Womit bekommt man ein Upgrade geschenkt? | Womit bekommt man Hausverbot im Hotel?
 Was machst du als Erstes, wenn die Hotelzimmertür zufällt? | Was machst du, wenn die Putzfrau reinkommt und du nackt bist?
 Welche Ausrede erzählst du dem Zoll für zehn Stangen Zigaretten? | Welche Ausrede erzählst du der Rezeption für das kaputte Bett?
@@ -1970,9 +1970,9 @@ Was würdest du aus dem Flugzeug werfen, um Gewicht zu sparen? | Was würdest du
 Welche deutsche Eigenart sollte Einreiseverbot haben? | Welche deutsche Eigenart gehört zum Weltkulturerbe?
 Mit welcher Lüge kommst du kostenlos ins Museum? | Mit welcher Lüge kommst du in die VIP-Lounge?
 Für wie viel Euro würdest du im Flugzeug zwischen zwei schreienden Babys sitzen? | Für wie viel Euro würdest du im Flugzeug die ganze Zeit stehen?
-Welches Tier wäre der angenehmste Sitznachbar im Flugzeug? | Welches Tier wäre der schlimmste Sitznachbar im Flugzeug?
+Was machst du auf einem langen Flug? | Was machst du auf einer langen Autofahrt?
 Was hat dich im Ausland schon mal fast umgebracht? | Was hat dich im Ausland schon mal fast zum Heulen gebracht?
-Was denkt die Rezeption, wenn du mit deinem Partner eincheckst? | Was denkt die Rezeption, wenn ihr alle zusammen eincheckt?
+Wohin würdest du sofort auswandern? | Wohin würdest du nie wieder fahren?
 
 # strasse | Straße & Bahn | unterwegs
 Was liegt seit Ewigkeiten in deinem Auto oder Rucksack? | Was findet man unter jedem Autositz?
@@ -1989,7 +1989,7 @@ Was hast du im Auto schon mal gemacht, außer zu fahren? | Was hast du im Zug sc
 Wen hier würdest du nie dein Auto fahren lassen? | Neben wem hier würdest du nie im Zug sitzen?
 Welchen Geruch hast du in der Bahn schon ertragen? | Welches Geräusch hast du in der Bahn schon ertragen?
 Wer in dieser Gruppe trampt und kommt nie an? | Wer in dieser Gruppe nimmt jeden Tramper mit?
-Welchen Namen verdient dein Auto oder Fahrrad? | Welchen Namen verdient die Deutsche Bahn?
+Wie viele Minuten brauchst du zur Arbeit oder Schule? | Wie viele Minuten kommst du normalerweise zu spät?
 Welche Ausrede erzählst du der Polizei bei der Kontrolle? | Welche Ausrede erzählst du dem Schaffner ohne Ticket?
 Was ist das schlechteste Auto für ein erstes Date? | Was ist das beste Auto für einen Banküberfall?
 Was machen Leute in der Bahn, als wären sie allein? | Was machen Leute im Auto, als könnte keiner reinschauen?
@@ -2006,24 +2006,24 @@ Welche Beleidigung benutzt du nur im Auto? | Welche Beleidigung passt zu einem R
 Welches Handzeichen gibst du einem Drängler? | Welches Handzeichen gibst du, wenn du selbst Mist gebaut hast?
 Wie gut fährst du deiner Meinung nach, von 1 bis 10? | Wie gut fährst du laut deinem Beifahrer, von 1 bis 10?
 Was machst du, wenn dich an der Ampel jemand beim Nasebohren sieht? | Was machst du, wenn dich an der Ampel jemand beim Singen sieht?
-Was sagt dein Beifahrer, wenn er Todesangst hat? | Was sagt dein Navi, wenn es ehrlich sein darf?
+Was war dein erstes Auto oder Fahrrad? | Was wäre dein Traumauto?
 Wo hast du dich schon mal komplett verfahren? | Wo hast du schon mal ins Gebüsch gemusst?
-Was würdest du der Deutschen Bahn zum Geburtstag schenken? | Was würdest du der Deutschen Bahn ins Zeugnis schreiben?
+Wie viele Stunden war deine längste Zugverspätung? | Wie viele Stunden war deine längste Autofahrt?
 Welcher Verspätungsgrund wäre wenigstens ehrlich? | Welcher Verspätungsgrund klingt frei erfunden?
 Was tust du, damit sich in der Bahn keiner neben dich setzt? | Was tust du, wenn sich in der leeren Bahn jemand neben dich setzt?
 Womit könnte ein Blitzerfoto von dir peinlich werden? | Womit könnte eine Polizeikontrolle bei dir peinlich werden?
 Was ruft deine Mutter, wenn du fährst? | Was rufst du, wenn deine Mutter fährt?
-Welches Tier fährt gefühlt vor dir auf der Landstraße? | Welches Tier fährt gefühlt deinen Bus?
+Was hörst du beim Autofahren? | Was hörst du in der Bahn?
 Was hast du an der Tankstelle nachts um vier schon gekauft? | Was hast du an der Raststätte aus reiner Verzweiflung gekauft?
 Wer in dieser Gruppe winkt beim Einparken und es kracht trotzdem? | Wer in dieser Gruppe tut nach dem Parkrempler so, als wäre nichts?
 Wer in dieser Gruppe rennt dem Zug nach und winkt dann, als wäre das der Plan? | Wer in dieser Gruppe zieht in der Bahn die Schuhe aus?
 Wer in dieser Gruppe hatte nur aus Mitleid die Führerscheinprüfung bestanden? | Wer in dieser Gruppe wurde schon mal von einer Oma überholt?
 Wer in dieser Gruppe isst im Auto Döner mit den Knien am Lenkrad? | Wer in dieser Gruppe föhnt sich auf dem Beifahrersitz?
-Welchen Titel hätte ein Horrorfilm über die Deutsche Bahn? | Welchen Titel hätte ein Liebesfilm auf der Autobahn?
+Wie viele Anläufe hast du für den Führerschein gebraucht? | Wie viele Fahrräder wurden dir schon geklaut?
 Für wie viel Euro würdest du im Zug allen Fahrgästen ein Lied widmen? | Für wie viel Euro würdest du jeden Tag mit dem Bobbycar zur Arbeit fahren?
 Welche Strafe verdienen Leute, die vor der Zugtür stehen bleiben? | Welche Strafe verdienen Leute, die links auf der Rolltreppe stehen?
 Welche Mitfahrgelegenheit wäre ein Albtraum? | Welche Mitfahrgelegenheit wäre der Beginn einer Liebesgeschichte?
-Welcher Superheld fährt garantiert wie ein Anfänger? | Welcher Promi fährt garantiert wie ein Anfänger?
+Wie schnell bist du höchstens schon gefahren, in km/h? | Wie schnell fährst du auf der Autobahn am liebsten, in km/h?
 Welche Geschichte erzählst du ungefragt über deine Führerscheinprüfung? | Welche Geschichte erzählst du ungefragt über die Bahn?
 
 # restaurant | Restaurant & Imbiss | unterwegs
@@ -2055,23 +2055,23 @@ Wer in dieser Gruppe bestellt für den Tisch und isst alles selbst? | Wer in die
 Wer in dieser Gruppe lässt jedes Mal etwas am Teller übrig? | Wer in dieser Gruppe isst auch noch die Deko?
 Was antwortest du auf „Hat’s geschmeckt?“, wenn es furchtbar war? | Was antwortest du auf „Alles in Ordnung?“, wenn dein Mund voll ist?
 Welche Lüge erzählst du dem Kellner jedes Mal? | Welche Lüge erzählst du beim ersten Date über deinen Appetit?
-Was denkt der Kellner, wenn du zum vierten Mal ans Buffet gehst? | Was denkt der Kellner, wenn ihr „getrennt bitte“ sagt?
+Wie oft im Monat gehst du essen? | Wie oft im Monat lässt du dir Essen liefern?
 Wie peinlich ist dir Geburtstagssingen im Restaurant, von 1 bis 10? | Wie futterneidisch bist du, von 1 bis 10?
 Was kauft man nur am Dönerstand nach zwei Uhr? | Was sagt man nur am Dönerstand nach zwei Uhr?
-Wie heißt das Gericht, das du am besten verbrennst? | Wie hieße das Gericht, das nach dir benannt wird?
+Was bestellst du immer beim Döner? | Was bestellst du immer im Burgerladen?
 Was machst du, wenn der Teller winzig und die Rechnung riesig ist? | Was machst du, wenn dein Date das ganze Essen vom Teller leckt?
 Welches Geräusch machst du beim ersten Bissen, wenn du richtig Hunger hast? | Welches Geräusch macht dein Magen beim ersten Date?
 Womit bringst du einen Sternekoch zum Weinen? | Womit bringst du einen Italiener zum Weinen?
-Welche Reaktion hat der Dönermann, wenn du ihn anflirtest? | Welche Reaktion hat der Dönermann, wenn du „ohne alles“ sagst?
+Welches Gericht bestellst du nie wieder? | Welches Gericht bestellst du jedes Mal?
 Wie erklärst du, dass du „nur einen Salat“ und dann drei Desserts nimmst? | Wie erklärst du, dass du die letzte Pommes der anderen gegessen hast?
 Welche Zutat würdest du als wütender Koch heimlich ins Essen mischen? | Welche Zutat verdächtigst du immer, wenn es komisch schmeckt?
-Welcher Name wäre der ehrlichste für deine Lieblingsimbissbude? | Welcher Name wäre der ehrlichste für deine eigene Küche?
+Wie scharf isst du, von 1 bis 10? | Wie pingelig bist du beim Essen, von 1 bis 10?
 Was tust du, wenn dir im feinen Restaurant ein Pups entwischt? | Was tust du, wenn dir im feinen Restaurant das Steak vom Teller fliegt?
 Wie viel Euro Trinkgeld gibst du bei einer Rechnung von 50 Euro? | Wie viel Euro zahlst du höchstens für einen Döner?
 Wer in dieser Gruppe hat beim Bezahlen immer das Handy am Ohr? | Wer in dieser Gruppe rechnet die Cola der anderen auf den Cent raus?
 Wer in dieser Gruppe wird vom All-you-can-eat gesperrt? | Wer in dieser Gruppe klaut im Restaurant die Salzstreuer?
 Was machen Leute im Restaurant, was einfach peinlich ist? | Was machst du beim Essen nur, wenn du allein bist?
-Welche Restaurantkritik würde deine Mutter schreiben? | Welche Restaurantkritik würdest du über Omas Küche schreiben?
+Was ist das Teuerste, was du je gegessen hast? | Was ist das Seltsamste, was du je gegessen hast?
 Für wie viel Euro würdest du im Sternerestaurant laut nach Ketchup rufen? | Für wie viel Euro würdest du dem Koch persönlich sagen, dass es eklig war?
 Welcher Gast bekommt von dir als Kellner den kleinsten Teller? | Welcher Gast bekommt von dir als Kellner einen Schnaps aufs Haus?
 Welches Kompliment macht den Koch misstrauisch? | Welches Kompliment macht die Bedienung verlegen?
@@ -2122,9 +2122,9 @@ Was kaufst du als Erstes, wenn du im Lotto gewinnst? | Was verkaufst du als Erst
 Wie viele Tage bleibt es geheim, wenn du im Lotto gewinnst? | Wie viele Tage bleibt es geheim, wenn du ein Alien im Keller hast?
 Was wäre der dümmste Weg, eine Million zu verlieren? | Was wäre der dümmste Weg, eine Million zu verdienen?
 Welchen Tag in deinem Leben würdest du gern noch mal erleben? | Welchen Tag in deinem Leben würdest du gern löschen?
-Welches Tier wäre am nervigsten, wenn es reden könnte? | Welches Tier wäre der schlimmste Chef?
+Was würdest du an deinem ersten Tag als Millionär tun? | Was würdest du an deinem letzten Tag auf der Erde tun?
 Mit welchem Tier könntest du es im Zweikampf aufnehmen? | Welches Tier würde dich trotz seiner Größe vermöbeln?
-Welche Fähigkeit steht bei dir auf dem Heldenumhang? | Welche Schwäche besiegt dich als Superheld sofort?
+In welcher Zeit würdest du gern eine Woche leben? | In welche Zeit würdest du auf keinen Fall reisen?
 In welchem Film würdest du gern leben? | In welchem Film wärst du nach fünf Minuten tot?
 Welcher Gegenstand wäre auf einer einsamen Insel dein bester Freund? | Welcher Gegenstand aus deiner Wohnung wäre auf einer Insel völlig nutzlos?
 Welche historische Person würdest du gern mal betrunken erleben? | Mit welcher historischen Person würdest du gern mal einen Tag tauschen?
@@ -2161,14 +2161,14 @@ Wer in dieser Gruppe wird im Alter weise? | Wer in dieser Gruppe wird im Alter n
 Wen hier würdest du als Pfleger im Altersheim wollen? | Wen hier würdest du im Altersheim beim Bingo besiegen?
 Worüber wirst du dich mit 80 beim Pflegeheim beschweren? | Worüber wirst du mit 80 im Bus laut reden?
 Was wird die Menschheit irgendwann ausrotten? | Was wird die Menschheit irgendwann über uns lachen lassen?
-Was denkt ein Archäologe in 1000 Jahren über dein Schlafzimmer? | Was denkt ein Archäologe in 1000 Jahren über deinen Chatverlauf?
+Wo willst du in fünf Jahren wohnen? | Wo willst du mit 70 wohnen?
 Wie peinlich bist du mal deinen Kindern, von 1 bis 10? | Wie peinlich bist du mal deinen Enkeln, von 1 bis 10?
 Welches Geräusch machst du mit 80 beim Aufstehen? | Welches Geräusch machst du heute schon beim Aufstehen?
 Womit wirst du als Opa oder Oma den Enkeln drohen? | Womit wirst du als Opa oder Oma die Enkel bestechen?
 Welchen Skandal löst du mit 85 im Seniorenheim aus? | Welchen Skandal lösen deine Memoiren aus?
 Was willst du auf dem Sterbebett noch zugeben? | Was nimmst du als Geheimnis mit ins Grab?
-Welche Schlagzeile steht über dir, wenn du 100 wirst? | Welche Schlagzeile steht über dir, wenn du mit 90 heiratest?
-Was wird dein Roboter im Alter an dir auszusetzen haben? | Was wird dein Pfleger im Alter an dir auszusetzen haben?
+Was willst du unbedingt noch erleben? | Was willst du auf keinen Fall noch mal erleben?
+Wie viele Kinder willst du mal haben? | Wie viele Haustiere willst du mal haben?
 Worauf wartest du im Leben eigentlich noch? | Womit fängst du „ab Montag“ wirklich an?
 Mit welchem Trick bekommst du mit 80 noch einen Sitzplatz? | Mit welchem Trick bekommst du mit 80 noch ein Date?
 Wer in dieser Gruppe prügelt sich mit 80 um den Fensterplatz? | Wer in dieser Gruppe flirtet mit 80 die ganze Physiotherapie an?
@@ -2177,7 +2177,7 @@ Mit wie viel Jahren ist man alt? | Mit wie viel Jahren sollte man in Rente dürf
 In welchem Alter wärst du gern noch mal für eine Woche? | In welchem Alter warst du am peinlichsten?
 Welche Jugendsünde wirst du mit 80 noch erklären müssen? | Welches Tattoo wäre mit 80 besonders ungünstig?
 Welches heutige Problem ist deinen Enkeln völlig egal? | Welches heutige Wort finden deine Enkel mal peinlich?
-Wie viele Jahre dauert es noch, bis du genau wie deine Eltern bist? | Wie viele Jahre dauert es noch, bis du deine Kreditkarte im Kühlschrank findest?
+Mit wie vielen Jahren warst du am glücklichsten? | Bei wie vielen Jahren würdest du gern stehen bleiben?
 Welchen Spruch lässt du dir auf den Rollator kleben? | Welchen Spruch lässt du dir auf den Grabstein schreiben?
 Für wie viel Euro würdest du dir deine Zukunft komplett zeigen lassen? | Für wie viel Euro würdest du ab sofort so leben wie mit 80?
 Was wirst du mit 70 zum ersten Mal ausprobieren? | Was wirst du mit 70 zum Glück nie wieder machen müssen?
@@ -2199,7 +2199,7 @@ Wem hier traust du einen Mord zu? | Wem hier traust du einen Millionenbetrug zu?
 Was hast du schon mal aus Rache getan? | Was würdest du heute noch aus Rache tun, wenn es keiner erfährt?
 Wen hier würdest du bei Zombies zurücklassen? | Wen hier würdest du bei Zombies unbedingt mitnehmen?
 Was hast du schon mal getan, wofür du in die Hölle kommst? | Was hast du schon mal getan, wofür du in den Himmel kommst?
-Wer in dieser Gruppe würde einem Kind den Lolli klauen? | Wer in dieser Gruppe würde einem Blinden den falschen Bus zeigen?
+Wer in dieser Gruppe würde einem Kind den Lolli klauen? | Wer in dieser Gruppe würde auf einem Kindergeburtstag schummeln?
 Welche Strafe gehört auf lautes Schmatzen? | Welche Strafe gehört aufs Zuspätkommen?
 Wie viele Tage kannst du beleidigt sein? | Wie viele Minuten brauchst du für eine Entschuldigung?
 Für wie viel Euro würdest du einem Kind den Weihnachtsmann ausreden? | Für wie viel Euro würdest du einem Kind das Eis wegessen?
@@ -2217,22 +2217,22 @@ Wem wünschst du für immer einen Stein im Schuh? | Wem wünschst du für immer 
 Wie böse bist du wirklich, von 1 bis 10? | Wie nachtragend bist du, von 1 bis 10?
 Welcher Fluch wäre harmlos, aber richtig fies? | Welcher Fluch liegt eindeutig schon auf dir?
 Womit würde der Teufel dich nach fünf Minuten nerven? | Womit würdest du den Teufel nach fünf Minuten nerven?
-Welche Lüge glaubt dir der Himmel an der Pforte nicht? | Welche Ausrede hast du für die Hölle parat?
+Was hast du gefunden und einfach behalten? | Was hast du gefunden und zurückgegeben?
 Was steht in deiner Akte bei der Polizei? | Was steht in deiner Akte in der Hölle?
 Was hast du schon mal kaputt gemacht und es auf jemand anderen geschoben? | Was hast du schon mal kaputt gemacht und heimlich wieder hingestellt?
 Welche fiese Kleinigkeit würdest du jedem in dieser Stadt antun? | Welche fiese Kleinigkeit würdest du deinem besten Freund antun?
-Womit überzeugst du einen Kidnapper, dich wieder freizulassen? | Womit bringst du einen Geist dazu, bei dir auszuziehen?
+Bei welcher Kleinigkeit wirst du richtig fies? | Bei welcher Kleinigkeit bekommst du ein schlechtes Gewissen?
 Wer in dieser Gruppe wird von Kidnappern gegen Aufpreis zurückgegeben? | Wer in dieser Gruppe freundet sich mit dem Kidnapper an?
 Wer in dieser Gruppe isst das Essen der anderen und hilft dann beim Suchen? | Wer in dieser Gruppe gibt dem Hund die Schuld, obwohl es keinen gibt?
 Wer in dieser Gruppe wäre für einen Mord einfach zu faul? | Wer in dieser Gruppe würde einen Mord vor lauter Reden sofort gestehen?
 Wer in dieser Gruppe betet nur beim Elfmeterschießen? | Wer in dieser Gruppe bringt den Pfarrer im Beichtstuhl zum Lachen?
 Wer in dieser Gruppe tut lieb und hat eine Liste? | Wer in dieser Gruppe tut hart und weint bei Tiervideos?
-Welches Schild hängt an der Tür zur Hölle? | Welches Schild hängt an der Tür zum Himmel?
-Wie heißt dein Bösewichtplan mit dem kleinstmöglichen Budget? | Wie heißt die Gang, die du mit deiner Oma gründest?
+Was war das Gemeinste, was du als Kind getan hast? | Was war das Netteste, was du je für einen Fremden getan hast?
+Wann hast du zuletzt gelogen? | Wann hast du dich zuletzt entschuldigt?
 Für wie viel Euro würdest du deine Großmutter beim Kartenspielen betrügen? | Für wie viel Euro würdest du jemandem hier den Geburtstag verderben?
 Womit vergiftest du auf einer Party ganz nebenbei die Stimmung? | Womit rettest du dich, wenn du beim Lästern erwischt wirst?
-Was würde dein Engel auf der Schulter dir ständig sagen? | Was würde dein Teufel auf der Schulter dir ständig sagen?
-Welches Tier hättest du als Bösewicht auf dem Schoß? | Welches Versteck hättest du als Bösewicht?
+Worüber lästerst du am liebsten? | Worüber regst du dich am liebsten auf?
+Welche Regel hältst du für überflüssig? | Welche Regel müsste es noch geben?
 
 # mystery | Mystery & Verschwörung | kopfkino
 Was macht nachts gruselige Geräusche in der Wohnung? | Was sieht nachts im Dunkeln aus wie ein Mensch?
@@ -2251,7 +2251,7 @@ Was planen Katzen, wenn wir schlafen? | Was planen Tauben auf dem Bahnhofsplatz?
 Welches Tier ist bestimmt ein Spion? | Welches Tier weiß bestimmt mehr, als es zugibt?
 Welcher Promi lebt bestimmt noch? | Welcher Promi wurde bestimmt durch ein Double ersetzt?
 Was versteckt dein Lehrer oder Chef vor allen? | Was versteckt die Nachbarin in der Garage?
-Welches Wesen wohnt unter deinem Bett? | Welches Wesen wohnt in deinem Kühlschrank?
+Wovor hattest du als Kind Angst? | Wovor hast du im Dunkeln heute noch Angst?
 Wie viele Aliens leben schon unter uns? | Wie viele Leute hier sind bestimmt Aliens?
 Für wie viel Euro würdest du auf dem Friedhof zelten? | Für wie viel Euro würdest du in ein Ufo steigen?
 Für wie viel Euro würdest du dir die Zukunft vorhersagen lassen? | Für wie viel Euro würdest du einen verfluchten Ring tragen?
@@ -2263,8 +2263,8 @@ Wer in dieser Gruppe wäre der gruseligste Geist? | Wer in dieser Gruppe wäre d
 Wer in dieser Gruppe führt nachts Selbstgespräche mit dem Mond? | Wer in dieser Gruppe schläft nur mit Licht?
 Wen hier würdest du zum Geisterjagen mitnehmen? | Wen hier würdest du den Geistern als Opfer anbieten?
 Was planen die Nachbarn hinter der Gardine? | Was planen die Hunde im Park?
-Welche Verschwörung steckt hinter fehlenden Einzelsocken? | Welche Verschwörung steckt hinter zehn Würstchen und acht Brötchen?
-Was will die Katze dir wirklich sagen, wenn sie dich anstarrt? | Was will die Taube dir wirklich sagen, wenn sie dich verfolgt?
+An welchen Aberglauben hältst du dich? | Welcher Aberglaube ist kompletter Unsinn?
+Was war dein gruseligstes Erlebnis? | Was war dein seltsamster Traum?
 Welche dumme Verschwörung könntest du auf jeder Party verkaufen? | Welche dumme Verschwörung würde deine Tante sofort weiterleiten?
 Wie leicht könnte man dich in eine Sekte locken, von 1 bis 10? | Wie viel Angst hast du allein im Keller, von 1 bis 10?
 Womit würde man dich in eine Sekte locken? | Womit würdest du Leute in deine eigene Sekte locken?
@@ -2282,9 +2282,9 @@ Wer in dieser Gruppe spricht beim Gläserrücken den Geist mit „Du“ an? | We
 Wer in dieser Gruppe ist im Dunkeln unerträglich mutig? | Wer in dieser Gruppe springt vom Lichtschalter direkt ins Bett?
 Was schreibt der Geheimdienst in deine Akte? | Was schreibt der Geheimdienst in Omas Akte?
 Welchen Namen gibst du dem Geist in deiner Wohnung? | Welchen Namen gibst du dem Monster unter deinem Bett?
-Welchen Preis hätte deine Seele im Sonderangebot? | Welchen Preis würdest du dem Teufel für seine Hörner zahlen?
+Welcher Horrorfilm hat dich am meisten gegruselt? | Welchen Film konntest du nicht zu Ende schauen?
 Für wie viel Euro würdest du jeden Tag mit einer sprechenden Puppe frühstücken? | Für wie viel Euro würdest du eine Nacht mit einer Puppe im Bett schlafen, die blinzelt?
-Mit welchem Beweis zeigst du, dass die Erde eine Pizza ist? | Mit welchem Beweis zeigst du, dass Tauben Kameras sind?
+Welche Verschwörung glaubst du ein kleines bisschen? | Welche Verschwörung glaubt jemand aus deiner Familie?
 
 # geburtstag | Geburtstag | feste
 Ab welchem Alter sollte man aufhören, Geburtstag zu feiern? | Ab welchem Alter sollte man nicht mehr in Clubs gehen?
@@ -2315,14 +2315,14 @@ Wer in dieser Gruppe bringt fremde Kinder zum Kindergeburtstag mit? | Wer in die
 Wer in dieser Gruppe erzählt jedem Kellner vom eigenen Geburtstag? | Wer in dieser Gruppe versteckt den Geburtstag vor allen?
 Worauf stößt du an deinem Geburtstag an? | Worüber jammerst du an deinem Geburtstag?
 Was sagst du beim Auspacken, wenn du es selbst mal verschenkt hast? | Was sagst du beim Auspacken, wenn du nicht weißt, was es ist?
-Welches Gesicht machst du, während alle „Happy Birthday“ singen? | Welches Gesicht machst du, wenn du dein Geschenk hässlich findest?
+Um wie viel Uhr gratuliert dir der Erste? | Um wie viel Uhr ist dein Geburtstag meistens vorbei?
 Wie schlecht spielst du Freude über Socken, von 1 bis 10? | Wie sehr hasst du Überraschungspartys, von 1 bis 10?
 Welches Geschenk würde dir dein ehrlichster Freund machen? | Welches Geschenk würde dir dein größter Feind machen?
 Welchen Text schreibt man auf die Karte, wenn man die Person kaum mag? | Welchen Text schreibt dein Vater auf jede Karte?
-Was würde aus der Torte springen, wenn deine Mutter die Party plant? | Was würde aus der Torte springen, wenn deine Freunde die Party planen?
+Was war dein schönstes Geburtstagsgeschenk? | Was war dein schlimmstes Geburtstagsgeschenk?
 Was wünschst du dir beim Kerzenauspusten wirklich? | Was wünschen sich deine Freunde, wenn du die Kerzen auspustest?
 Welche Ausrede hast du, wenn du einen Geburtstag drei Tage zu spät merkst? | Welche Ausrede hast du, um früh von einem Geburtstag abzuhauen?
-Was passiert, wenn du deinen Geburtstag nicht rechtzeitig planst? | Was passiert auf deinem Geburtstag ab zwei Uhr nachts?
+Welchen Geburtstag würdest du gern noch mal feiern? | Welcher Geburtstag war dein schlimmster?
 Welches Kindergeburtstagsspiel gehört auf jede Erwachsenenparty? | Welches Trinkspiel hätte man auf deinem Kindergeburtstag gebraucht?
 Welcher Gast kommt immer zu früh und hilft nicht? | Welcher Gast geht immer zuletzt und merkt es nicht?
 Womit altert man an einem Abend um zehn Jahre? | Womit fühlt man sich mit 40 wieder wie 16?
@@ -2330,8 +2330,8 @@ Wer in dieser Gruppe schenkt selbst Gebasteltes aus Geldnot? | Wer in dieser Gru
 Wer in dieser Gruppe pustet beim Kerzenausblasen die halbe Torte voll? | Wer in dieser Gruppe fällt rückwärts in die Torte?
 Wer in dieser Gruppe hält eine Geburtstagsrede, die keiner bestellt hat? | Wer in dieser Gruppe wird beim Geburtstagsständchen kurz knallrot?
 Welches Geschenk schreit „Ich war noch schnell an der Tankstelle“? | Welches Geschenk schreit „Ich kenne dich überhaupt nicht“?
-Welchen Beruf sollte dein Geburtstagsclown vorher gehabt haben? | Welchen Beruf sollte dein Geburtstagsstripper vorher gehabt haben?
-Welches Tier wäre der beste Überraschungsgast? | Welches Tier würde deine Torte in zehn Sekunden vernichten?
+Wie viele Gäste kommen zu deinem Geburtstag? | Wie viele Leute gratulieren dir zum Geburtstag?
+Was gab es auf deinem Kindergeburtstag immer zu essen? | Was wünschst du dir zum Geburtstag zu essen?
 Wie viele Tage erzählst du vorher allen von deinem Geburtstag? | Wie viele Tage bist du beleidigt, wenn ihn jemand vergisst?
 Welche Altersangabe machst du im Club? | Welche Altersangabe macht dein Rücken?
 Für wie viel Euro würdest du auf einem Kindergeburtstag den Clown spielen? | Für wie viel Euro würdest du auf Omas Geburtstag strippen?
@@ -2369,14 +2369,14 @@ Welches Geschenk kaufst du am Valentinstag um 19 Uhr? | Welches Geschenk hättes
 Welchen Text schreibst du auf die Karte, wenn dir nichts Romantisches einfällt? | Welchen Text schreibst du auf die Karte an deinen Hund?
 Was sagst du, wenn du den Valentinstag komplett vergessen hast? | Was sagst du, wenn dein Date dir eine selbst gemalte Aktzeichnung schenkt?
 Wie romantisch bist du wirklich, von 1 bis 10? | Wie romantisch findet dich dein letztes Date, von 1 bis 10?
-Welches Tier ist romantischer als du? | Welches Tier benimmt sich wie du beim Flirten?
-Was würde Amor über dein Liebesleben sagen? | Was würde deine Oma über dein Liebesleben sagen?
+Wie viele Valentinstage warst du schon Single? | Wie viele Liebesbriefe hast du schon geschrieben?
+Wie viel Euro gibst du für ein Valentinsgeschenk aus? | Wie viel Euro darf ein Blumenstrauß kosten?
 Womit ruinierst du ein Candle-Light-Dinner in zehn Sekunden? | Womit rettest du ein Candle-Light-Dinner, wenn das Essen verbrannt ist?
 Welche romantische Geste ist eigentlich gruselig? | Welche romantische Geste ist eigentlich nur faul?
 Welches Lebensmittel klingt wie ein guter Kosename? | Welches Werkzeug klingt wie ein guter Kosename?
 Was passiert, wenn du versuchst, sexy zu tanzen? | Was passiert, wenn du versuchst, jemanden über die Schwelle zu tragen?
-Welchen Promi würde Amor für dich aussuchen, wenn er betrunken ist? | Welches Haustier würde Amor für dich aussuchen, wenn er aufgibt?
-Mit welchen Worten machst du deinem Bett eine Liebeserklärung? | Mit welchen Worten machst du deinem Kühlschrank eine Liebeserklärung?
+Was war das schönste Geschenk, das du je gemacht hast? | Was war das einfallsloseste Geschenk, das du je gemacht hast?
+Welches Lied ist für dich das romantischste? | Welches Lied erinnert dich an jemand Bestimmtes?
 Wer in dieser Gruppe schreibt sich die Liebeserklärung auf die Hand? | Wer in dieser Gruppe schickt die Liebeserklärung aus Versehen dem Chef?
 Wer in dieser Gruppe bekommt am Valentinstag nur Post vom Finanzamt? | Wer in dieser Gruppe kauft sich selbst Blumen und tut geheimnisvoll?
 Wer in dieser Gruppe zündet beim Romantischsein die Gardine an? | Wer in dieser Gruppe pupst mitten im Kuschelmoment?
@@ -2387,7 +2387,7 @@ Für wie viel Euro würdest du deiner alten Flamme ein Ständchen am Fenster sin
 Welche Antwort auf „Ich liebe dich“ ist die schlimmste? | Welche Antwort auf „Woran denkst du gerade?“ ist die schlimmste?
 Was findest du an dir selbst unwiderstehlich? | Was findet nur deine Mutter an dir unwiderstehlich?
 Nach wie vielen Minuten Liebesfilm schläfst du ein? | Nach wie vielen Minuten Massage hast du selbst keine Lust mehr?
-Welcher Gegenstand hat dich noch nie enttäuscht, anders als Menschen? | Welcher Gegenstand im Nachttisch wäre dir beim ersten Besuch peinlich?
+Was kochst du, wenn du jemanden beeindrucken willst? | Was kochst du, wenn du allein bist?
 Woran merkt man, dass ein Paar gerade Streit hatte? | Woran merkt man, dass ein Paar gerade Sex hatte?
 
 # karneval | Karneval | feste
@@ -2419,7 +2419,7 @@ Wer in dieser Gruppe ruft in Köln „Helau“? | Wer in dieser Gruppe ruft in D
 Wer in dieser Gruppe bastelt das Kostüm selbst? | Wer in dieser Gruppe klaut das Kostüm aus dem Kinderzimmer?
 Wen hier würdest du im Umzug an der Leine führen? | Wen hier würdest du im Umzug nach fünf Minuten verlieren?
 Welches Kostüm würde deine Mutter für dich aussuchen? | Welches Kostüm würde deine alte Flamme für dich aussuchen?
-Was ruft man, wenn man statt Kamelle eine Zahnbürste fängt? | Was ruft man, wenn einem eine Tafel Schokolade ins Gesicht fliegt?
+Was war dein bestes Kostüm? | Was war dein peinlichstes Kostüm?
 Womit wird aus deinem normalen Outfit ein Kostüm? | Womit verkleidest du dich, wenn nur die Küche zur Verfügung steht?
 Wie peinlich warst du an deinem schlimmsten Karneval, von 1 bis 10? | Wie sehr hasst du Kostümzwang, von 1 bis 10?
 Welche Lüge erzählst du an Karneval beim Flirten? | Welche Lüge erzählst du am Tag nach Karneval dem Chef?
@@ -2433,14 +2433,14 @@ Wer in dieser Gruppe verliebt sich in ein Kostüm und erschrickt morgens? | Wer 
 Wer in dieser Gruppe wird als falscher Polizist vom echten verhaftet? | Wer in dieser Gruppe hält als Nonne die Beichtstunde am Tresen?
 Wer in dieser Gruppe stürzt sich mit Regenschirm auf die Kamelle? | Wer in dieser Gruppe fällt singend vom Umzugswagen?
 Welches Gruppenkostüm wäre für diese Runde eine Beleidigung? | Welches Gruppenkostüm wäre für diese Runde perfekt?
-Welchen Titel hätte dein Karnevalshit? | Welchen Titel hätte deine Büttenrede?
-Welches Motto hätte der Umzugswagen über dein Leben? | Welches Motto hätte der Umzugswagen über deine Arbeit?
+Als was warst du als Kind verkleidet? | Als was gehst du beim nächsten Mal?
+Wie viele Kostüme hast du im Schrank? | Wie viele Tage Karneval hältst du durch?
 Für wie viel Euro würdest du als Riesenbaby in die Kneipe gehen? | Für wie viel Euro würdest du an einem normalen Dienstag als Biene ins Büro gehen?
 Was geht im Ganzkörperkostüm richtig schief? | Was geht im Superheldenanzug richtig schief?
 Welches Detail an Aschermittwoch verrät deine letzte Nacht? | Welches Detail auf den Fotos willst du an Aschermittwoch löschen?
 Wie viele Stunden dauert es, bis du die Schminke wieder los bist? | Wie viele Stunden dauert es, bis dich alle Kneipen kennen?
 Wie viele Schnäpse brauchst du, bis du Polonaise tanzt? | Wie viele Schnäpse brauchst du, bis du im Kostüm Fremde umarmst?
-Was beichtet eine betrunkene Nonne im Kostüm? | Was beichtet ein betrunkener Clown im Kostüm?
+Welches Karnevalslied kannst du auswendig? | Welches Karnevalslied kannst du nicht mehr hören?
 
 # ostern | Ostern | feste
 Wo findet niemand ein Osterei? | Wo würdest du Bargeld verstecken?
@@ -2467,29 +2467,29 @@ Wer in dieser Gruppe malt auf jedes Ei ein Gesicht? | Wer in dieser Gruppe malt 
 Wer in dieser Gruppe versteckt die Eier im Kühlschrank? | Wer in dieser Gruppe versteckt die Eier im Bett?
 Wer in dieser Gruppe würde als Osterhase kündigen? | Wer in dieser Gruppe würde als Osterhase Trinkgeld verlangen?
 Wer in dieser Gruppe gewinnt jedes Eierditschen? | Wer in dieser Gruppe verliert beim Eierlauf auf den ersten Metern?
-Was sagt der Osterhase zum Weihnachtsmann? | Was sagt der Osterhase zum Huhn?
-Was treibt den Osterhasen in die Kündigung? | Was treibt den Osterhasen in den Alkoholismus?
-Was sagt das Huhn, wenn der Hase den ganzen Ruhm bekommt? | Was sagt der Hase, wenn man ihn beim Verstecken erwischt?
+Was isst du an Ostern am liebsten? | Was isst du zum Frühstück am liebsten?
+Wie alt warst du, als du nicht mehr an den Osterhasen geglaubt hast? | Wie alt warst du bei deiner letzten Eiersuche?
+Wie viele Minuten muss dein Frühstücksei kochen? | Wie viele Eier isst du in der Woche?
 Womit würdest du als fauler Osterhase das Nest füllen? | Womit würdest du als wütender Osterhase das Nest füllen?
 Wie gierig warst du als Kind bei der Eiersuche, von 1 bis 10? | Wie gut bist du im Verstecken, von 1 bis 10?
 Welche Ausrede hast du, wenn dich jemand mit dem Schokohasen des Kindes erwischt? | Welche Ausrede hast du gegen den Osterspaziergang?
 Wo wäre ein Osterei erst durch den Geruch zu finden? | Wo wäre ein Osterei richtig unanständig versteckt?
 Welches Verhalten bei der Eiersuche ist nur bei Kindern süß? | Welches Verhalten beim Familienessen ist nur bei Oma süß?
-Was denkt dein Schokohase in seinen letzten Sekunden? | Was denkt dein Schokohase nach einem Jahr im Schrank?
+Welche Süßigkeit isst du immer zuerst aus dem Nest? | Welche Süßigkeit bleibt bei dir bis zum Sommer liegen?
 Welcher Verwandte sollte an Ostern mitversteckt werden? | Welcher Verwandte ist an Ostern zuerst beim Eierlikör?
 Welchen Satz über Eier kann man nicht sagen, ohne dass alle lachen? | Welchen Satz über Hasen kann man nicht sagen, ohne dass alle lachen?
-Was machst du, wenn der echte Osterhase bei dir im Bett sitzt? | Was machst du, wenn der Nachbar im Hasenkostüm in deinem Garten steht?
+Was machst du an den freien Ostertagen? | Was nimmst du dir für die Ostertage vor und machst es nie?
 Wer in dieser Gruppe sucht noch mit 40 Eier und schubst Kinder weg? | Wer in dieser Gruppe versteckt sich bei Omas Osteressen auf dem Klo?
 Wer in dieser Gruppe isst am Ostersonntag das Osterlamm samt Schleife? | Wer in dieser Gruppe trinkt den Eierlikör aus dem Schokobecher und den Becher auch?
 Wer in dieser Gruppe verwechselt beim Eierklopfen roh und gekocht? | Wer in dieser Gruppe zählt nachher, wer mehr Eier hat?
 Wer in dieser Gruppe wäre der heißeste Osterhase? | Wer in dieser Gruppe wäre der gruseligste Osterhase?
 Was gehört auf ein Osterei für den Chef? | Was gehört auf ein Osterei für die Schwiegermutter?
 Welche Nebenwirkung hat zu viel Ei? | Welche Nebenwirkung hat zu viel Eierlikör?
-Welches Fest hätte der Osterhase lieber übernommen? | Welche Arbeitsbedingungen würde der Osterhase bemängeln?
+Welches Fest magst du am liebsten? | Welches Fest könnte man abschaffen?
 Welche Superkraft braucht man für Ostern mit der Familie? | Welche Superkraft hat der Osterhase wirklich?
 Wie viele Eier passen dir in den Mund? | Wie viele Eier kannst du gleichzeitig jonglieren, ohne dass es kracht?
 Für wie viel Euro würdest du zehn gekochte Eier am Stück essen? | Für wie viel Euro würdest du ein halbes Jahr altes Osterei essen?
-Welchen Grund hätte der Osterhase, dich auszulassen? | Welchen Grund hätte der Osterhase, bei dir einzuziehen?
+Wo waren bei euch die Eier immer versteckt? | Wo hat bei euch garantiert nie jemand gesucht?
 Wie viele Minuten vergehen bei euch bis zum ersten Osterstreit? | Wie viele Minuten bleibt ein Schokohase bei dir am Leben?
 Was findet man an Ostern beim Suchen in deinem Schlafzimmer? | Was findet man an Ostern beim Suchen in Omas Wohnzimmer?
 Womit bestichst du Kinder, damit sie ihre Schokolade teilen? | Womit bestichst du Oma, damit das Nest größer wird?
@@ -2510,7 +2510,7 @@ Wen hier muss man nach drei Maß tragen? | Mit wem hier würdest du nach drei Ma
 Wer in dieser Gruppe sticht das Fass mit einem Schlag an? | Wer in dieser Gruppe macht beim Anstich alle nass?
 Wer in dieser Gruppe singt bei jedem „Prosit“ mit? | Wer in dieser Gruppe stößt an, bis der Krug zerbricht?
 Welche Farbe hat dein Dirndl oder deine Lederhose? | Welche Farbe hat dein Gesicht nach drei Maß?
-Welcher Spruch steht auf deinem Lebkuchenherz? | Welcher Spruch steht auf dem Herz deines Chefs?
+Wie viele Stunden hältst du es im Bierzelt aus? | Wie viele Stunden würdest du für einen Tisch anstehen?
 Welches Wort lallt man als Erstes? | Welches Wort versteht im Zelt keiner?
 Für wie viel Euro würdest du einen Tag lang als Bierkrug verkleidet arbeiten? | Für wie viel Euro würdest du eine Woche nach der Wiesn nichts trinken?
 Für wie viel Euro würdest du zehn Maß an den Tisch schleppen? | Für wie viel Euro würdest du im Dirndl oder in Lederhose zur Arbeit gehen?
@@ -2523,7 +2523,7 @@ Wer in dieser Gruppe ist nach einer Maß betrunken? | Wer in dieser Gruppe trink
 Wer in dieser Gruppe wird Wiesnkönig oder Wiesnkönigin? | Wer in dieser Gruppe wird vom Sicherheitsdienst hinausbegleitet?
 Was sagt der Bayer zum Touristen? | Was sagt der Tourist nach drei Maß?
 Was erzählst du dem Fremden, der seit einer Stunde deinen Arm hält? | Was erzählst du dem Taxifahrer nach fünf Maß?
-Welches bayerische Wort lallst du, um dazuzugehören? | Welches bayerische Wort würdest du als Preuße erfinden?
+Welches Essen muss auf dem Volksfest sein? | Welches Essen auf dem Volksfest bereust du jedes Mal?
 Wie sexy bist du nach drei Maß deiner Meinung nach, von 1 bis 10? | Wie sexy bist du nach drei Maß wirklich, von 1 bis 10?
 Welches Tier beschreibt dich beim Schunkeln? | Welches Tier beschreibt dich am Tag nach der Wiesn?
 Womit überredest du die Bedienung zu einem Tisch? | Womit bringst du die Bedienung dazu, dich rauszuwerfen?
@@ -2536,7 +2536,7 @@ Wer in dieser Gruppe spricht nach zwei Maß fließend falsches Bayerisch? | Wer 
 Wer in dieser Gruppe isst das Lebkuchenherz samt Plastikfolie? | Wer in dieser Gruppe wacht mit Lebkuchenherz und ohne Hose auf?
 Wer in dieser Gruppe trägt Tracht vom Discounter und erklärt Tradition? | Wer in dieser Gruppe fragt auf der Wiesn nach einem kleinen Bier?
 Welcher Spruch auf dem Lebkuchenherz sorgt sofort für Streit? | Welcher Spruch auf dem Lebkuchenherz sorgt sofort für Sex?
-Was denkt das Hendl über die Leute im Bierzelt? | Was denkt die Kapelle über die Leute im Bierzelt?
+Wie viel Euro darf eine Maß kosten? | Wie viel Euro gibst du an einem Abend auf dem Volksfest aus?
 Welches Verbot braucht das Bierzelt? | Welches Verbot im Bierzelt ignorieren alle?
 Welchen Gegenstand sucht man auf der Wiesn verzweifelt? | Welchen Gegenstand findet man morgens in der Lederhose?
 Für wie viel Euro würdest du im Bierzelt laut „Alkoholfrei für alle!“ rufen? | Für wie viel Euro würdest du die Reste vom ganzen Tisch austrinken?
@@ -2553,7 +2553,7 @@ Mit welchem Kostüm fliegt man überall raus? | Mit welchem Kostüm hat man gara
 Wer in dieser Gruppe schreit im Geisterhaus am lautesten? | Wer in dieser Gruppe schlägt im Geisterhaus den Schauspieler?
 Wer in dieser Gruppe braucht zu Halloween keine Maske? | Wer in dieser Gruppe trägt das knappste Halloweenkostüm?
 Wer in dieser Gruppe wäre ein Vampir mit Blutphobie? | Wer in dieser Gruppe würde für die Unsterblichkeit alle hier opfern?
-Welches Monster ist deine Schwiegermutter? | Welches Monster ist dein Chef?
+Welchen Horrorfilm hast du als Kind heimlich geschaut? | Welcher Film hat dir als Kind Albträume gemacht?
 Was ist an deinem Keller das Gruseligste? | Was ist an deinem Gesicht am Morgen das Gruseligste?
 Wer in dieser Gruppe schubst uns dem Killer entgegen, um zu fliehen? | Wer in dieser Gruppe macht mit dem Killer noch ein Selfie?
 Wer in dieser Gruppe isst die Halloween-Süßigkeiten selbst? | Wer in dieser Gruppe tut an Halloween so, als sei niemand da?
@@ -2575,14 +2575,14 @@ Wer in dieser Gruppe würde den Zombie zum Essen einladen? | Wer in dieser Grupp
 Wer in dieser Gruppe schminkt sich blutig und merkt es nicht mehr? | Wer in dieser Gruppe hat an Halloween Kunstblut auf dem Sofa?
 Wer in dieser Gruppe hat das beste Halloweenlachen? | Wer in dieser Gruppe hat die gruseligste Stimme am Telefon?
 Was sagst du, wenn das Skelett sich bewegt? | Was sagst du, wenn der Clown klingelt?
-Welche Hexe wäre deine Chefin? | Welches Monster wäre dein Bürokollege?
+Als was hast du dich zuletzt verkleidet? | Als was würdest du nie gehen?
 Womit erschreckt man deine Mutter am besten? | Womit erschreckt man deinen Chef am besten?
 Was rufst du beim Erschrecken ganz ohne Kontrolle? | Was rufst du dem Killer zu, um Zeit zu gewinnen?
 Wie viel Angsthase steckt in dir, von 1 bis 10? | Wie gruselig siehst du ungeschminkt aus, von 1 bis 10?
 Welche alltägliche Sache wäre das gruseligste Kostüm? | Welche Person aus dem Alltag wäre das gruseligste Kostüm?
-Was macht ein Vampir beim Zahnarzt? | Was macht ein Vampir beim ersten Date?
-Was würde ein Zombie über dein Gehirn meckern? | Was würde ein Vampir über dein Blut meckern?
-Was steht im Lebenslauf eines Gespensts? | Was steht im Datingprofil eines Werwolfs?
+Welche Süßigkeit würdest du an der Tür verteilen? | Welche Süßigkeit würdest du selbst behalten?
+Wovor ekelst du dich mehr als vor allem anderen? | Wovor gruselt es dich im eigenen Zuhause?
+Wie alt warst du bei deinem ersten Horrorfilm? | Bis zu welchem Alter hast du mit Licht geschlafen?
 Welches Haushaltsgerät würdest du dem Killer entgegenwerfen? | Welches Familienmitglied würdest du dem Killer vorstellen?
 Was antwortest du auf „Süßes oder Saures“, wenn du pleite bist? | Was antwortest du auf „Süßes oder Saures“, wenn du nackt bist?
 Bei welchem Geräusch rennst du nachts sofort los? | Bei welchem Geräusch stellst du dich nachts einfach tot?
@@ -2625,27 +2625,27 @@ Wer in dieser Gruppe plündert den Adventskalender der anderen? | Wer in dieser 
 Wer in dieser Gruppe glaubt noch an den Weihnachtsmann? | Wer in dieser Gruppe hat allen den Weihnachtsmann verraten?
 Wer in dieser Gruppe wird an Heiligabend zum Grinch? | Wer in dieser Gruppe weint beim Weihnachtsfilm?
 Wen hier würdest du als Wichtel verschenken? | Wen hier würdest du beim Wichteln bitte nicht ziehen?
-Was macht der Grinch in deinem Wohnzimmer? | Was macht das Christkind in deiner Küche?
+Was war dein schönstes Weihnachtsgeschenk als Kind? | Was war dein enttäuschendstes Weihnachtsgeschenk?
 Was sagst du, wenn du Socken auspackst und alle dich anstarren? | Was sagst du, wenn Oma dir zum dritten Mal denselben Pullover schenkt?
 Welches Thema beendet jedes friedliche Weihnachtsessen? | Welches Thema meidet ihr an Heiligabend wie die Pest?
 Welchen Satz sagt der betrunkene Onkel an Heiligabend? | Welchen Satz sagt deine Mutter an Heiligabend zu oft?
 Wie sehr eskaliert Heiligabend bei euch, von 1 bis 10? | Wie schlecht packst du Geschenke ein, von 1 bis 10?
 Womit hast du als Kind die Bescherung beschleunigt? | Womit hast du dir als Kind fast die Bescherung versaut?
 Welches Geschenk hast du dir selbst gekauft und „vom Partner“ genannt? | Welches Geschenk hast du heimlich umgetauscht?
-Was treiben die Rentiere, wenn der Weihnachtsmann nicht hinschaut? | Was treiben die Wichtel, wenn der Weihnachtsmann nicht hinschaut?
+Um wie viel Uhr ist bei euch Bescherung? | Um wie viel Uhr gehst du an Heiligabend ins Bett?
 Welche Ausrede hast du, um an Heiligabend früher abzuhauen? | Welche Ausrede hast du, warum du kein Geschenk dabeihast?
-Was würde der Weihnachtsmann in deine Akte schreiben? | Was würde der Weihnachtsmann über deinen Kamin oder Balkon fluchen?
+Wie viele Geschenke kaufst du jedes Jahr? | Wie viele Sorten Plätzchen gibt es bei euch?
 Mit welchem Geschenk zettelst du an Heiligabend einen Streit an? | Mit welchem Geschenk bringst du Oma zum Erröten?
-Was hat euer Weihnachtsbaum schon alles erlebt? | Was hat euer Kartoffelsalat schon alles erlebt?
+Welches Weihnachtslied magst du wirklich? | Welches Weihnachtslied kannst du nicht mehr hören?
 Wer in dieser Gruppe isst den Adventskalender am ersten Tag leer? | Wer in dieser Gruppe klebt die Türchen wieder zu, als wäre nichts?
 Wer in dieser Gruppe fällt mit dem Glühwein in die Krippe? | Wer in dieser Gruppe bekommt auf dem Weihnachtsmarkt Hausverbot?
 Wer in dieser Gruppe bringt beim Wichteln eine halb leere Kerze mit? | Wer in dieser Gruppe heult, weil das Wichtelgeschenk so schlimm ist?
 Wer in dieser Gruppe singt „Last Christmas“ und denkt an jemand Bestimmtes? | Wer in dieser Gruppe wird unterm Mistelzweig von der Katze geküsst?
 Welche Szene aus „Kevin allein zu Haus“ könnte bei euch passieren? | Welche Szene bei euch an Heiligabend gehört ins Fernsehen?
-Was machst du, wenn der Weihnachtsmann nackt aus dem Kamin kommt? | Was machst du, wenn der Weihnachtsmann dein Bier austrinkt?
+Welchen Weihnachtsfilm schaust du jedes Jahr? | Welchen Film schaust du, wenn du krank bist?
 Für wie viel Euro würdest du Oma sagen, dass ihre Gans trocken ist? | Für wie viel Euro würdest du an Heiligabend im Tangaslip servieren?
 Welche Familienregel gilt nur an Weihnachten? | Welche Familienlüge gilt nur an Weihnachten?
-Welchen Beruf hätte das Christkind im Rest des Jahres? | Welchen Beruf hätte Knecht Ruprecht im Rest des Jahres?
+Was wünschst du dir dieses Jahr? | Was hast du dir als Kind immer gewünscht und nie bekommen?
 Nach wie vielen Minuten Familie brauchst du den ersten Schnaps? | Nach wie vielen Minuten Bescherung streitet ihr das erste Mal?
 Welches Weihnachtsessen endet garantiert mit offenem Hosenknopf? | Welches Weihnachtsessen endet garantiert mit der Feuerwehr?
 Womit könnte man die Weihnachtsfeier in der Firma sprengen? | Womit hat sich schon mal jemand auf der Weihnachtsfeier blamiert?
@@ -2684,10 +2684,10 @@ Wie viele Stunden hält dein Vorsatz, weniger zu trinken? | Wie viele Stunden h�
 Wie schlimm war dein letztes Silvester, von 1 bis 10? | Wie schlimm ist dein Neujahrskater, von 1 bis 10?
 Welche Nachricht um 0:15 Uhr hättest du nie schicken sollen? | Welche Nachricht um 0:15 Uhr würdest du gern bekommen?
 Was machst du, wenn um Mitternacht alle knutschen und du allein dastehst? | Was machst du, wenn um Mitternacht dein Chef auf dich zukommt?
-Welche Form hat dein Glück beim Bleigießen jedes Jahr? | Welche Form hat dein Bauch nach den Feiertagen?
+Wo hast du dein bestes Silvester gefeiert? | Wo hast du dein langweiligstes Silvester verbracht?
 Worüber fangt ihr beim Raclette einen Streit an? | Worüber fangt ihr beim Spieleabend einen Streit an?
 Was hast du an Silvester schon mal angezündet, was nicht brennen sollte? | Was hast du an Silvester schon mal verloren, was wichtig war?
-Welche Schlagzeile von dir gibt es am Neujahrsmorgen? | Welche Schlagzeile hättest du dieses Jahr verdient?
+Was war dein Höhepunkt in diesem Jahr? | Was war dein Tiefpunkt in diesem Jahr?
 Womit wecken dich an Neujahr deine Freunde? | Womit vertreibst du an Neujahr die letzten Gäste?
 Welches Zeugnis bekommt dein Jahr in der Liebe? | Welches Zeugnis bekommt dein Jahr im Job?
 Wer in dieser Gruppe sagt um 22 Uhr „Ich leg mich nur kurz hin“? | Wer in dieser Gruppe wünscht um 18 Uhr lallend ein frohes Neues?
@@ -2698,8 +2698,8 @@ Welchen Rat gibst du deinem Ich vom letzten Silvester? | Welchen Rat gibt dir de
 Welche Szene aus „Dinner for One“ passiert bei euch wirklich? | Welche Szene von euren Partys gehört jedes Jahr ins Fernsehen?
 Welche Person schreibt dir nur an Silvester? | Welche Person würdest du im alten Jahr lassen?
 Für wie viel Euro würdest du an Neujahr um sechs Uhr joggen gehen? | Für wie viel Euro würdest du an Neujahr allen Kontakten „Ich liebe dich“ schreiben?
-Was würdest du ins Bleigießen hineindeuten, um alle zu schocken? | Was würdest du in deinen Jahresrückblick lieber nicht reinschreiben?
-Welches Tier hat an Silvester mehr Spaß als du? | Welches Tier bist du am Neujahrsmorgen?
+Was nimmst du dir fürs neue Jahr vor? | Was hast du dir letztes Jahr vorgenommen und nie gemacht?
+Um wie viel Uhr warst du letztes Silvester im Bett? | Um wie viel Uhr bist du an Neujahr aufgestanden?
 Welche schlechte Angewohnheit war dieses Jahr deine beste Entscheidung? | Welche gute Angewohnheit hast du dieses Jahr nach einer Woche beendet?
 
 # hochzeit | Hochzeit & JGA | feste
@@ -2723,7 +2723,7 @@ Was darf beim Junggesellenabschied niemand der Braut erzählen? | Was darf in de
 Wen hier würdest du nie zum Trauzeugen machen? | Wen hier würdest du nicht mal zur Hochzeit einladen?
 Für wie viel Euro würdest du am Altar Nein sagen? | Für wie viel Euro würdest du einen 90-jährigen Millionär heiraten?
 Wer in dieser Gruppe heult schon beim Einzug der Braut? | Wer in dieser Gruppe ist schon vor der Torte betrunken?
-Was sagt die Schwiegermutter vor der Trauung? | Was sagt die Schwiegermutter nach drei Gläsern Sekt?
+Wie viele Gäste sind für eine Hochzeit perfekt? | Wie viel Euro steckst du in den Umschlag fürs Brautpaar?
 Für wie viel Euro würdest du einen Fremden in Las Vegas heiraten? | Für wie viel Euro würdest du auf der Hochzeit deines Chefs strippen?
 Wer in dieser Gruppe heiratet dreimal? | Wer in dieser Gruppe heiratet dieselbe Person zweimal?
 Wer in dieser Gruppe verpasst die eigene Hochzeit? | Wer in dieser Gruppe kommt mit dem falschen Partner zur Hochzeit?
@@ -2734,9 +2734,9 @@ Was rufst du, wenn jemand Einspruch gegen die Ehe hat? | Was rufst du, wenn der 
 Mit welcher Ausrede kommst du zehn Minuten zu spät zur eigenen Trauung? | Mit welcher Ausrede verschwindest du von einer langweiligen Hochzeit?
 Welchen Satz willst du in deiner Hochzeitsrede nicht hören? | Welchen Satz willst du in der Hochzeitsnacht nicht hören?
 Wie betrunken warst du auf der letzten Hochzeit, von 1 bis 10? | Wie sehr nerven dich Hochzeitsspiele, von 1 bis 10?
-Was schreibst du in den Ehevertrag über den Abwasch? | Was schreibst du in den Ehevertrag über Socken auf dem Boden?
+Wo würdest du am liebsten heiraten? | Wo würdest du deine Flitterwochen verbringen?
 Welche peinliche Aufgabe gibt man dem Bräutigam beim Junggesellenabschied? | Welche peinliche Aufgabe gibt man der Braut beim Junggesellinnenabschied?
-Was macht ihr, wenn der Bräutigam beim Junggesellenabschied verschwindet? | Was macht ihr, wenn der Pfarrer betrunken ist?
+Welches Lied holt auf jeder Hochzeit alle auf die Tanzfläche? | Welches Lied sollte auf Hochzeiten verboten sein?
 Welcher Verwandte tanzt auf der Hochzeit viel zu eng? | Welcher Verwandte singt auf der Hochzeit ungefragt?
 Welches Lied wäre beim Einzug in die Kirche ein Skandal? | Welches Lied wäre beim Ringetausch zum Totlachen?
 Was tust du, wenn deine alte Flamme auf deiner Hochzeit auftaucht? | Was tust du, wenn die Braut dasselbe trägt wie du?
@@ -2746,10 +2746,10 @@ Welcher Kosename im Ehegelübde wäre furchtbar? | Welcher Versprecher im Ehegel
 Wer in dieser Gruppe reißt beim Tanzen die Hochzeitstorte um? | Wer in dieser Gruppe schläft bei der Trauung ein und schnarcht?
 Wer in dieser Gruppe sagt am Altar „Moment, ich muss kurz aufs Klo“? | Wer in dieser Gruppe sagt am Altar aus Versehen den falschen Namen?
 Wer in dieser Gruppe geht auf jede Hochzeit nur wegen des Buffets? | Wer in dieser Gruppe heult und kennt das Brautpaar gar nicht?
-Welches Tier sollte die Ringe bringen? | Welches Tier wäre der schlechteste Trauzeuge?
+In welchem Alter sollte man frühestens heiraten? | In welchem Alter wird es für eine Hochzeit langsam spät?
 Welcher Promi würde deine Hochzeit crashen? | Welcher Promi wäre der schlechteste Trauredner?
 Welche ehrliche Zeile fehlt in jedem Ehegelübde? | Welche ehrliche Zeile fehlt in jeder Einladung?
 Für wie viel Euro würdest du im Hühnerkostüm heiraten? | Für wie viel Euro würdest du als Trauzeuge die Hochzeitsnacht verraten?
 Nach wie vielen Ehejahren pupst man ohne Entschuldigung? | Nach wie vielen Ehejahren redet man nur noch über den Müll?
-Was macht der Alleinunterhalter, wenn keiner tanzt? | Was macht der Fotograf, wenn der Onkel in jedem Bild steht?
+Was war das Peinlichste, was du auf einer Hochzeit erlebt hast? | Was war das Schönste, was du auf einer Hochzeit erlebt hast?
 Womit punktet man bei der Schwiegermutter? | Womit fliegt man bei der Schwiegermutter sofort raus?

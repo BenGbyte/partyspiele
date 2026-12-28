@@ -4,6 +4,8 @@
 
 Keine offen. Stand der Inhalte seit 1.7: 2.650 Fragenpaare (50 je Kategorie, knapp die Hälfte neu geschrieben, die schwächsten gestrichen) und 4.800 Wörter (80 je Kategorie).
 
+Seit 1.9.1 (28.12.2026): alle 2.650 Paare gegen die Prüfliste des Auftraggebers gelesen, 266 ersetzt, etwa 5 je Kategorie. Auf GitHub lag bis dahin noch kein einziges Issue mit Bewertungen.
+
 Laufend: Bewertungen auswerten, sobald welche auf GitHub liegen, siehe „Bewertungen“ in `technik.md`.
 
 Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nicht einzeln bestätigt: realistische statt absurder Szenarien, keine Fragen, die mit „und“ zwei Dinge verbinden.
