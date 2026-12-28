@@ -79,7 +79,7 @@ Von Claude festgelegt: keine Pointen über den Holocaust, sexuelle Inhalte mit M
 - **Host sieht, wer dabei ist (27.12.2026):** Anzahl und Liste der Handys mit den Namen, die dort spielen.
 - **Beitreten:** nach seinen Bildern vom 27.12.2026. Karte „Code von einem Freund?“ oben auf der Startseite, dann sechs Kästchen für den Code. Kein Namensfeld.
 - **Verbindung:** Er hat am 27.12.2026 den Weg über das Internet gewählt, damit auch iPhones Host sein können.
-- **Voting in beiden Spielen:** läuft wie das Antworten. Namen in beliebiger Reihenfolge antippen, halten, geheim wählen. Jeder wählt 2 Personen, außer im Chaos-Modus. Vorher keine Angabe, wie viele Imposter es gibt. Dass man zuerst den eigenen Namen antippt, sagt zu Beginn ein kurz eingeblendeter, animierter Titel. Keine dauerhaften Hinweise dazu, die waren zu aufdringlich. Abschaltbar, gibt Punkte.
+- **Voting in beiden Spielen (28.12.2026):** Jeder wählt so viele Personen, wie es Imposter gibt. Ist die Anzahl zufällig und wird nicht angezeigt, wählt jeder beliebig viele. Keine Namensauswahl vorher und kein Halten: Es geht direkt in der Reihenfolge weiter, in der geantwortet wurde. Abschaltbar, gibt Punkte. Dauerhafte Hinweise zum Ablauf waren ihm zu aufdringlich.
 - Updates: Knopf und automatisch.
 - App-Icon: Figur mit Kapuze (`symbole/app-icon.jpg`), fürs iPhone bewusst mit mehr Rand.
 - Für das iPhone gibt es nur die Web-App, keine eigene iPhone-App.

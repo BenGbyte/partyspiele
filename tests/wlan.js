@@ -39,8 +39,9 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     await tippe(p, A + '[data-act=answer]');
   };
   const lese = async (p, n) => { await name(p, n); await bis(p, 'hold'); await warte(500); await halte(p, '.hold:not([inert])'); await bis(p, 'card'); await tippe(p, A + '[data-act=done]') };
+  // Beim Voting kommt jeder von selbst dran, an dem Handy, an dem er geantwortet hat
   const waehle = async (p, n) => {
-    await name(p, n); await bis(p, 'hold'); await warte(500); await halte(p, '.hold:not([inert])'); await bis(p, 'vote');
+    await p.waitForFunction(n => V == 'vote' && R.players[R.cur].label == n, n, { timeout: 25000 }); await warte(500);
     // Das Fragenspiel läuft hier im Chaos-Modus: freie Wahl von niemandem bis zu allen
     const k = await p.evaluate(n => freiW() ? { Ada: 0, Ben: 1, Cem: 2, Dia: 3 }[n] : picks(), n); for (let i = 0; i < k; i++) await tippe(p, A + `.pick >> nth=${i}`); await tippe(p, A + '[data-act=cast]');
   };
@@ -94,8 +95,16 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
       await tippe(a, A + 'h1'); assert.deepStrictEqual(await Promise.all(alle.map(p => p.evaluate(() => R.t))), [1, 1, 1]);
       ok('w: jedes Handy kann weitertippen');
     }
-    await tippe(host, A + '[data-act=toVote]'); for (const p of alle) await bis(p, 'pass'); await warte(500);
-    await Promise.all([waehle(host, 'Ada'), waehle(a, 'Ben'), waehle(b, 'Cem')]); await bild(a, 'voting-' + spiel); await waehle(a, 'Dia');
+    await tippe(host, A + '[data-act=toVote]'); for (const p of alle) await bis(p, 'vote');
+    await Promise.all([waehle(host, 'Ada'), waehle(a, 'Ben'), waehle(b, 'Cem')]);
+    if (spiel == 'q') await waehle(b, 'Dia');
+    else {
+      // Fehlt ein Handy, stimmt man woanders ab
+      await bis(b, 'vote'); await tippe(b, A + '[data-act=back]'); await tippe(b, '.sheet [data-act=close]'); await bis(a, 'pass'); await bild(a, 'voting-warten');
+      assert.equal(await a.locator(A + '.ps.done:has-text("Dia")').count(), 1);
+      await host.evaluate(() => { R.players.find(p => p.label == 'Dia').dev = 'weg' }); await b.evaluate(() => { gibFrei(); go('pass') }); await warte(3000);
+      await name(a, 'Dia'); await waehle(a, 'Dia'); ok('w: Voting an einem anderen Handy übernehmen');
+    }
     for (const p of alle) await bis(p, 'voted'); await warte(700);
     if (spiel == 'q') assert.deepStrictEqual(await host.evaluate(() => R.players.map(p => R.votes[p.id].length)), [0, 1, 2, 3]), ok('q: freie Wahl im Chaos-Modus auf mehreren Handys');
     await halte(host, A + '.red');

@@ -2,7 +2,7 @@
    Der Host führt die Runde und schickt nach jeder Änderung den ganzen Stand (snap) an alle. Gäste zeigen ihn an und melden nur,
    was sie antippen. PeerJS bringt die Handys über das Internet zusammen, danach reden sie direkt miteinander (WebRTC).
    N.role: '' aus, 'h' Host, 'g' Gast. N.st: 'verb' verbindet, 'da' verbunden, 'weg' unterbrochen. NV bei unverträglichen Änderungen erhöhen. */
-const NV=2,NKEY=KEY+'n',PRE='partyspiele-wlan-',ICE={iceServers:[{urls:'stun:stun.l.google.com:19302'}]};
+const NV=3,NKEY=KEY+'n',PRE='partyspiele-wlan-',ICE={iceServers:[{urls:'stun:stun.l.google.com:19302'}]};
 const N={role:'',st:'',code:'',me:'h',peer:null,conn:null,devs:new Map,pl:[],sc:{},stage:'',last:0,since:0,try:0,want:'',sent:new Map,raw:'',neu:false,wer:{},pi:[]};
 const netz=()=>!!N.role,gast=()=>N.role=='g',punkte=()=>gast()?N.sc:S.scores;
 const nDevs=()=>[...N.devs.values()].filter(d=>d.c).length;
@@ -37,14 +37,14 @@ function hoste(code){trenne();N.role='h';N.me='h';N.neu=!code&&!N.code;N.code=co
  p.on('error',e=>{if(N.peer!==p)return;if(e.type=='unavailable-id'&&N.neu){N.code='';return hoste()}if(!p.open&&N.st!='da'){N.st='weg';netUi()}})}
 /* Vergebene, noch nicht fertige Namen eines Geräts wieder freigeben */
 function frei(dev){if(!R)return;let x=false;for(const p of R.players)if(p.lock==dev){p.lock='';x=true}if(x)geaendert()}
-const geaendert=()=>{if(V=='pass')refresh();else push()};
+const geaendert=()=>{if(nachholen())return;if(V=='pass')refresh();else push()};
 function vonGast(dev,m){
  if(m.t=='wer'){if(!S.players.some(p=>p.id==m.id)||N.wer[m.id]&&N.wer[m.id]!=dev)return push();if(m.an)N.wer[m.id]=dev;else delete N.wer[m.id];netUi();return push()}
  if(!R||m.rid!==R.rid||m.ph!==R.phase)return push();
  const p=R.players.find(x=>x.id==m.id),liste=lage().startsWith('l:'),darf=p&&liste&&!fertig(p)&&(!p.lock||p.lock==dev);
  if(m.t=='nimm'){if(darf){for(const x of R.players)if(x.lock==dev)x.lock='';p.lock=dev}return geaendert()}
  if(m.t=='frei')return frei(dev);
- if(m.t=='ans'&&darf&&R.phase!='vote'){if(R.phase=='read')p.read=true;else{p.ans=str(m.ans,140);p.done=true}p.lock='';spielt(p.id,dev);return vorbei()||geaendert()}
+ if(m.t=='ans'&&darf&&R.phase!='vote'){if(R.phase=='read')p.read=true;else{p.ans=str(m.ans,140);p.done=true;gab(p,dev)}p.lock='';spielt(p.id,dev);return vorbei()||geaendert()}
  if(m.t=='cast'&&darf&&R.phase=='vote'){const v=Array.isArray(m.sel)?[...new Set(m.sel)].filter(x=>x!=p.id&&R.players.some(y=>y.id==x)):[];if(!wahlOk(v))return push();R.votes[p.id]=v;p.lock='';spielt(p.id,dev);return vorbei()||geaendert()}
  if(m.t=='skip'&&liste&&R.phase!='vote'){closeAll();if(deal()){go('pass','back');toast(neuT())}return}
  if(m.t=='next'&&V=='talk'&&G=='w'&&m.k==ringK())return A.next();
@@ -77,7 +77,7 @@ function vonHost(m){
  if(m.nv!==NV){netAus();R=null;closeAll();if(V!='home')go('home','back');return toast('Bitte aktualisiert die App auf beiden Handys.')}
  N.last=Date.now();if(N.st!='da'){N.st='da';N.since=0;awake(true);try{localStorage.setItem(NKEY,JSON.stringify({code:N.code,me:N.me,at:Date.now()}))}catch(e){}netUi()}
  const{now,...rest}=m,raw=JSON.stringify(rest);
- if(m.r)for(const[id,x]of N.sent){const p=m.r.players.find(y=>y.id==id);if(x.rid!==m.r.rid||x.ph!==m.r.phase||!p)N.sent.delete(id);else if(!(x.ph=='vote'?m.r.votes[id]:x.ph=='read'?p.read:p.done)&&Date.now()-x.at>1500){x.at=Date.now();raus_(N.conn,x)}}
+ if(m.r)for(const[id,x]of N.sent){const p=m.r.players.find(y=>y.id==id);if(x.rid!==m.r.rid||x.ph!==m.r.phase||!p||x.sel&&x.sel.some(y=>!m.r.players.some(z=>z.id==y)))N.sent.delete(id);else if(!(x.ph=='vote'?m.r.votes[id]:x.ph=='read'?p.read:p.done)&&Date.now()-x.at>1500){x.at=Date.now();raus_(N.conn,x)}}
  if(raw==N.raw)return;N.raw=raw;
  const alt=R,st0=N.stage,r=m.r,d=Date.now()-now,gleich=alt&&r&&alt.rid==r.rid&&alt.phase==r.phase&&st0==m.st;
  if(G!=m.g){G=m.g;document.body.dataset.game=G}
@@ -88,11 +88,13 @@ function vonHost(m){
   if(gleich){const me=alt.players[alt.cur];r.cur=me?r.players.findIndex(p=>p.id==me.id):0;r.aend=alt.aend;r.open=alt.open;r.bew=alt.bew}}
  if(m.st=='lobby'){N.want='';if(V=='lobby')return refresh();closeAll();return go('lobby','up')}
  if(m.st.startsWith('l:')){
-  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll();N.want='';U.ans='';U.pick=null;U.sel=[];go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());if(r.phase=='vote'&&!Object.keys(r.votes).length)titel('Tippe auf deinen Namen');return}
+  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll();N.want='';U.ans='';U.pick=null;U.sel=[];if(r.phase=='vote'){r.cur=0;stimmen()}else go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());return}
   if(V=='pass'){const p=N.want&&r.players.find(x=>x.id==N.want);
-   if(p&&p.lock==N.me&&!fertig(p)){N.want='';r.cur=r.players.indexOf(p);return go('hold','up')}
-   if(p&&(p.lock||fertig(p))){N.want='';toast(`${p.label} ist schon vergeben`)}return refresh()}
-  const p=r.players[r.cur];if(!p||fertig(p)||p.lock!=N.me){closeAll();r.cur=0;go('pass','back')}return}
+   if(p&&p.lock==N.me&&!fertig(p)){N.want='';r.cur=r.players.indexOf(p);return r.phase=='vote'?waehlt(r.cur,'up'):go('hold','up')}
+   if(p&&(p.lock||fertig(p))){N.want='';toast(`${p.label} ist schon vergeben`)}return nachholen()||refresh()}
+  const p=r.players[r.cur];const wahl=r.phase=='vote'&&V=='vote';
+  if(!p||fertig(p)||p.lock!=N.me&&(p.lock||!wahl)){closeAll();r.cur=0;if(r.phase=='vote')stimmen('back');else go('pass','back')}
+  else if(wahl){U.sel=U.sel.filter(x=>r.players.some(y=>y.id==x));refresh()}return}
  if(!gleich||V!=m.st){closeAll();U.ans='';go(m.st,'burst');if(m.st=='reveal')setTimeout(confetti,D(420));return}
  refresh();if(V=='talk'&&G=='w'&&alt.t!=r.t)A.hop()}
 /* Lebenszeichen und neue Versuche, auch nach gesperrtem Bildschirm */
@@ -100,7 +102,7 @@ setInterval(()=>{const t=Date.now();
  if(N.role=='h'){const p=N.peer;
   if(p.destroyed){if(t-N.try>4e3)hoste(N.code)}else if(p.disconnected&&t-N.try>4e3){N.try=t;try{p.reconnect()}catch(e){}}
   for(const[id,d]of N.devs){if(d.c&&t-d.last>12e3){const c=d.c;d.c=null;d.last=t;try{c.close()}catch(e){}netUi()}else if(!d.c&&t-d.last>2e4){N.devs.delete(id);frei(id)}}
-  push()}
+  nachholen();push()}
  else if(gast()){raus_(N.conn,{t:'p'});
   if(N.st=='verb'){if(t-N.try>15e3){netAus();toast('Keine Verbindung. Seid ihr im selben WLAN?')}}
   else if(!N.conn&&t-N.try>2500||t-N.last>9e3&&t-N.try>9e3){if(N.st!='weg'){N.st='weg';N.since=t;netUi()}
