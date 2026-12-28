@@ -2,7 +2,7 @@
    Der Host führt die Runde und schickt nach jeder Änderung den ganzen Stand (snap) an alle. Gäste zeigen ihn an und melden nur,
    was sie antippen. PeerJS bringt die Handys über das Internet zusammen, danach reden sie direkt miteinander (WebRTC).
    N.role: '' aus, 'h' Host, 'g' Gast. N.st: 'verb' verbindet, 'da' verbunden, 'weg' unterbrochen. NV bei unverträglichen Änderungen erhöhen. */
-const NV=1,NKEY=KEY+'n',PRE='partyspiele-wlan-',ICE={iceServers:[{urls:'stun:stun.l.google.com:19302'}]};
+const NV=2,NKEY=KEY+'n',PRE='partyspiele-wlan-',ICE={iceServers:[{urls:'stun:stun.l.google.com:19302'}]};
 const N={role:'',st:'',code:'',me:'h',peer:null,conn:null,devs:new Map,pl:[],sc:{},stage:'',last:0,since:0,try:0,want:'',sent:new Map,raw:'',neu:false,wer:{},pi:[]};
 const netz=()=>!!N.role,gast=()=>N.role=='g',punkte=()=>gast()?N.sc:S.scores;
 const nDevs=()=>[...N.devs.values()].filter(d=>d.c).length;
@@ -45,7 +45,7 @@ function vonGast(dev,m){
  if(m.t=='nimm'){if(darf){for(const x of R.players)if(x.lock==dev)x.lock='';p.lock=dev}return geaendert()}
  if(m.t=='frei')return frei(dev);
  if(m.t=='ans'&&darf&&R.phase!='vote'){if(R.phase=='read')p.read=true;else{p.ans=str(m.ans,140);p.done=true}p.lock='';spielt(p.id,dev);return vorbei()||geaendert()}
- if(m.t=='cast'&&darf&&R.phase=='vote'){const v=Array.isArray(m.sel)?[...new Set(m.sel)].filter(x=>x!=p.id&&R.players.some(y=>y.id==x)):[];if(v.length!=picks())return push();R.votes[p.id]=v;p.lock='';spielt(p.id,dev);return vorbei()||geaendert()}
+ if(m.t=='cast'&&darf&&R.phase=='vote'){const v=Array.isArray(m.sel)?[...new Set(m.sel)].filter(x=>x!=p.id&&R.players.some(y=>y.id==x)):[];if(!wahlOk(v))return push();R.votes[p.id]=v;p.lock='';spielt(p.id,dev);return vorbei()||geaendert()}
  if(m.t=='skip'&&liste&&R.phase!='vote'){closeAll();if(deal()){go('pass','back');toast(neuT())}return}
  if(m.t=='next'&&V=='talk'&&G=='w'&&m.k==ringK())return A.next();
  if(m.t=='tipp'&&V=='guess'&&str(m.v,60))return tippe(m.v);

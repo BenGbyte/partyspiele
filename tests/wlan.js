@@ -41,12 +41,13 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   const lese = async (p, n) => { await name(p, n); await bis(p, 'hold'); await warte(500); await halte(p, '.hold:not([inert])'); await bis(p, 'card'); await tippe(p, A + '[data-act=done]') };
   const waehle = async (p, n) => {
     await name(p, n); await bis(p, 'hold'); await warte(500); await halte(p, '.hold:not([inert])'); await bis(p, 'vote');
-    const k = await p.evaluate(() => picks()); for (let i = 0; i < k; i++) await tippe(p, A + `.pick >> nth=${i}`); await tippe(p, A + '[data-act=cast]');
+    // Das Fragenspiel läuft hier im Chaos-Modus: freie Wahl von niemandem bis zu allen
+    const k = await p.evaluate(n => freiW() ? { Ada: 0, Ben: 1, Cem: 2, Dia: 3 }[n] : picks(), n); for (let i = 0; i < k; i++) await tippe(p, A + `.pick >> nth=${i}`); await tippe(p, A + '[data-act=cast]');
   };
   const bild = (p, n) => process.env.BILDER && p.screenshot({ path: path.join(process.env.BILDER, n + '.png') });
 
   const host = await handy('Host'), a = await handy('A', 359, 802), b = await handy('B', 320, 568), alle = [host, a, b];
-  await host.evaluate(() => { S.players = ['Ada', 'Ben', 'Cem', 'Dia'].map((name, i) => ({ id: 'p' + i, name, hat: i })); S.q.skip = S.q.read = true; save() });
+  await host.evaluate(() => { S.players = ['Ada', 'Ben', 'Cem', 'Dia'].map((name, i) => ({ id: 'p' + i, name, hat: i })); S.q.skip = S.q.read = true; S.q.mode = 'chaos'; save() });
   await a.evaluate(() => { S.players[0].name = 'Privat'; save() });
   await bild(a, 'start');
   await tippe(host, A + '[data-game=q]'); await tippe(host, A + '[data-act=netz]'); await host.waitForFunction(() => N.st == 'da');
@@ -96,6 +97,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     await tippe(host, A + '[data-act=toVote]'); for (const p of alle) await bis(p, 'pass'); await warte(500);
     await Promise.all([waehle(host, 'Ada'), waehle(a, 'Ben'), waehle(b, 'Cem')]); await bild(a, 'voting-' + spiel); await waehle(a, 'Dia');
     for (const p of alle) await bis(p, 'voted'); await warte(700);
+    if (spiel == 'q') assert.deepStrictEqual(await host.evaluate(() => R.players.map(p => R.votes[p.id].length)), [0, 1, 2, 3]), ok('q: freie Wahl im Chaos-Modus auf mehreren Handys');
     await halte(host, A + '.red');
     if (spiel == 'w') {
       for (const p of alle) await bis(p, 'guess'); await warte(700); await bild(b, 'erraten');
