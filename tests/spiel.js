@@ -77,6 +77,32 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   }), ['1', '3', '2', '123', '0', '0123']);
   ok('Anzahl der Stimmen passt zum Modus');
 
+  // Jede wählbare Einstellung muss für die Crew gewinnbar sein, auch wenn die Imposter gemeinsam auf die Crew tippen
+  const regeln = await page.evaluate(() => {
+    const sp = S.players, sc = S.scores, gr = S.groups, g = G, q = { ...S.q }, w = { ...S.w }, rounds = S.rounds, timer = S.timer, turn = S.turn, o = {};
+    const leute = n => S.players = Array.from({ length: n }, (_, i) => ({ id: 'p' + i, name: 'N' + i, hat: i })), text = s => document.querySelector('.screen:not([inert]) ' + s)?.textContent.trim();
+    G = 'q'; S.q.mode = 'fest'; S.q.show = false; o.fest = []; o.max = [];
+    for (let n = 3; n <= 9; n++) for (let k = 1; k < n; k++) {
+      leute(n); S.q.n = k; deal(); const im = R.players.filter(p => p.imp).map(p => p.id), cr = R.players.filter(p => !p.imp).map(p => p.id);
+      for (const p of R.players) R.votes[p.id] = (p.imp ? [...cr, ...im] : [...im, ...cr]).filter(x => x != p.id).slice(0, picks());
+      settle(); o.fest.push(R.vote.res); if (k == n - 1) o.max.push(im.length);
+    }
+    // Steigt der einzige Imposter aus, kostet das niemanden Punkte
+    leute(4); S.q.mode = 'zufall'; S.scores = {}; deal(); R.players.forEach((p, i) => p.imp = !i); mitRaus('p0'); R.votes = { p1: ['p2'], p2: ['p1'], p3: ['p1'] }; settle(); o.weg = [R.vote.res, S.scores];
+    // Wissen alle, dass es keinen Imposter gibt, gibt es kein Voting
+    leute(4); S.q.mode = 'eigen'; S.q.show = true; S.q.w = { 0: 1, 1: 0, 2: 0 }; deal(); o.null = abst(); S.q.w = {}; o.eigen = pct().map(x => +x.toFixed(2));
+    // Zurück aus dem Voting: keine „Runde 3 von 2“. Die Diskussionszeit gilt nur im Fragenspiel
+    G = 'w'; leute(3); S.w.mode = 'fest'; S.rounds = 2; S.turn = 0; S.timer = 3; deal(); R.players.forEach((p, i) => { p.done = true; p.nr = i }); vorbei(); o.zeit = !!R.end;
+    for (let i = 0; i < 6; i++) { R.lt = 0; A.next() } o.voting = V; back(); o.zurueck = text('.rn');
+    // Doppelte Namen
+    S.players[0].name = 'Ben'; S.groups = [{ id: 'g', players: ['Ben', 'Ben', 'Cem'] }]; A.loadGroup('g'); o.ids = new Set(S.players.map(p => p.id)).size; go('setup'); A.start(); o.doppelt = V;
+    S.players = sp; S.scores = sc; S.groups = gr; G = g; Object.assign(S.q, q); Object.assign(S.w, w); S.rounds = rounds; S.timer = timer; S.turn = turn; R = null; save(); go('home', 'back'); return o;
+  });
+  assert(regeln.fest.every(x => x == 'Enttarnt'), regeln.fest.join()); delete regeln.fest;
+  assert.deepStrictEqual(regeln, { max: [1, 2, 2, 3, 3, 4, 4], weg: ['', {}], null: false, eigen: [.33, .33, .33, 0, 0], zeit: false, voting: 'vote', zurueck: 'Alle Runden gespielt', ids: 3, doppelt: 'setup' });
+  await warte(600);
+  ok('Regeln sind in jeder Einstellung spielbar');
+
   // Anonyme Antworten: Namen erst nach dem Voting, mit der zweiten Einstellung gar nicht. Die gibt es nur, wenn die erste an ist
   await page.evaluate(() => { G = 'q'; go('setup') }); await warte(600);
   await tippe(A + '[data-act=sheet][data-arg=extra]');

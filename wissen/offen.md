@@ -17,10 +17,11 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 - Seit 1.8.8: Im Chaos-Modus kommt eine Runde ganz ohne Imposter so oft vor wie bisher (bei 4 Spielern jede fünfte), sonst ist jede Anzahl bis zur halben Gruppe gleich wahrscheinlich.
 - Seit 1.9: Bei freier Wahl (Chaos, oder Zufällig und Benutzerdefiniert ohne angezeigte Anzahl) ist gewählt, wen mehr als die Hälfte der anderen verdächtigt. Jeder falsche Tipp kostet die Crew 1 Punkt. Gibt es keinen Imposter, bringt „Es gibt keinen Imposter“ 1 Punkt. Bei „Zufällig“ muss man mindestens eine Person wählen, weil es dort immer einen Imposter gibt. Punktestände können unter null fallen. Tipps der Imposter zählen nicht.
 - Seit 1.9 im WLAN-Modus: Jeder stimmt an dem Handy ab, an dem er geantwortet hat. Fehlt ein Handy, tippt man auf einem anderen den Namen an. Zurück beim Abstimmen bricht das ganze Voting nach Nachfrage ab.
+- Seit 1.10.1: Auch bei „Fest“ ist höchstens die halbe Gruppe Imposter. Bei „Benutzerdefiniert“ stehen die Balken darüber anfangs auf null, lassen sich aber hochziehen. Wird die Anzahl angezeigt und gibt es keinen Imposter oder müsste jeder jeden wählen, fällt das Voting aus. Steigt der einzige Imposter aus, gibt es keine Punkte. Zwei gleiche Namen lassen sich nicht starten.
 - Seit 1.10, anonyme Antworten: Die Antworten sind gemischt. Gewählt werden weiter Personen, nicht Antworten, beim Voting steht keine Antwort unter dem Namen. Bleiben die Namen auch danach geheim, wird trotzdem gezeigt, wer Imposter war, aber nicht, welche Antwort von ihm ist.
 - Zeit abgelaufen: Handy vibriert, der Nächste ist dran, keine Strafe.
 - Punkte: 1 für jeden richtig getippten Imposter, 2 für einen nicht gewählten Imposter.
-- Sich selbst kann man nicht wählen. Bei bekannter Anzahl gilt bei Gleichstand niemand als gewählt.
+- Sich selbst kann man nicht wählen. Bei bekannter Anzahl entscheiden bei Gleichstand die Stimmen der Crew (seit 1.10.1), sonst könnten sich die Imposter bei halb und halb immer selbst retten. Hilft auch das nicht, gilt niemand als gewählt.
 - Standard: 2 Runden, Voting an.
 - Seit 1.6: Wort erraten kommt nach dem Auflösen des Imposters und vor dem Wort, ein Versuch, bei mehreren Impostern gemeinsam, richtig gibt jedem Imposter 1 Punkt. Normalerweise an. Die Runde kann das Urteil der App mit „Doch richtig“ oder „Doch falsch“ umdrehen.
 - Seit 1.6: In der Leserunde läuft keine Antwortzeit. Gespeicherte alte Zeiten springen auf die nächste Stufe (15 auf 20, 30 auf 40, 120 auf 90 Sekunden).
