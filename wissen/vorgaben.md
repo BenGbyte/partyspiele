@@ -79,8 +79,10 @@ Von Claude festgelegt: keine Pointen über den Holocaust, sexuelle Inhalte mit M
 - **Wort erraten (Imposter):** Der Imposter darf das geheime Wort eintippen. Leerzeichen, Bindestriche, Groß- und Kleinschreibung und Rechtschreibfehler werden verziehen.
 - **Chaos-Modus (27.12.2026):** Mindestens die Hälfte der Runde ist nie Imposter, sonst wäre die Frage der Imposter die häufigere. Niemand als Imposter bleibt möglich. Beim Voting wählt dort jeder frei, auch niemanden, und jeder falsche Tipp kostet die Crew 1 Punkt (28.12.2026).
 - **WLAN-Modus:** Eine Runde auf mehreren Handys. Genau ein Host erstellt sie, trägt die Namen ein und kann jederzeit Namen entfernen oder hinzufügen. Ein Handy gehört nicht zu einem Namen: 9 Leute können auch mit 3 Handys spielen. Hat ein Gerät einen Namen angetippt, ist er auf allen anderen durchgestrichen. Sind alle Namen fertig, gehen alle Handys zusammen mit einer Animation weiter.
-- **Host sieht, wer dabei ist (27.12.2026):** Anzahl und Liste der Handys mit den Namen, die dort spielen.
-- **Beitreten:** nach seinen Bildern vom 27.12.2026. Karte „Code von einem Freund?“ oben auf der Startseite, dann sechs Kästchen für den Code. Kein Namensfeld.
+- **Host sieht, wer dabei ist (27.12.2026):** Anzahl und Liste der Handys mit den Namen, die dort spielen. Der Host verwaltet das auch: Personen einem anderen Handy zuordnen, Handys entfernen (28.12.2026).
+- **Gerätename (28.12.2026):** Jedes Handy hat einen Namen, damit klar ist, welches gemeint ist. Einstellbar ganz oben in den Einstellungen und beim Beitreten, bleibt gespeichert.
+- **Warten beim Voting (28.12.2026):** Hat ein Handy alle Stimmen abgegeben, zeigt es, wer noch fehlt. Jedes Handy kann eine fehlende Stimme übernehmen, nicht nur der Host. Das Fenster lässt sich ohne Stimme schließen, dann ist das ursprüngliche Handy wieder dran.
+- **Beitreten:** nach seinen Bildern vom 27.12.2026. Karte „Code von einem Freund?“ oben auf der Startseite, dann sechs Kästchen für den Code. Kein Feld für den Namen eines Spielers, nur für den Gerätenamen.
 - **Verbindung:** Er hat am 27.12.2026 den Weg über das Internet gewählt, damit auch iPhones Host sein können.
 - **Voting in beiden Spielen (28.12.2026):** Jeder wählt so viele Personen, wie es Imposter gibt. Ist die Anzahl zufällig und wird nicht angezeigt, wählt jeder beliebig viele. Keine Namensauswahl vorher und kein Halten: Es geht direkt in der Reihenfolge weiter, in der geantwortet wurde. Abschaltbar, gibt Punkte. Dauerhafte Hinweise zum Ablauf waren ihm zu aufdringlich.
 - Updates: Knopf und automatisch.

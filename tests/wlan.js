@@ -58,15 +58,20 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   await a.waitForFunction(() => !N.role && document.querySelector('#toast').textContent.includes('läuft gerade keine Runde'));
   ok('Falscher Code wird gemeldet');
   await bild(a, 'beitreten');
-  await a.fill('#ncode', code); await tippe(a, A + '[data-act=join]'); await bis(a, 'lobby');
+  await a.fill('#ncode', code); await a.fill(A + '#gname', 'Ninas Handy'); await tippe(a, A + '[data-act=join]'); await bis(a, 'lobby');
   await b.goto(SEITE + '#r=' + code); await bis(b, 'lobby');
   await host.waitForFunction(() => nDevs() == 2); await warte(400);
   ok('Beitreten mit Code und mit QR-Link');
   await tippe(a, A + '.wer .chip:has-text("Ben")'); await tippe(a, A + '.wer .chip:has-text("Cem")'); await warte(300);
   assert(await b.locator(A + '.wer .chip:has-text("Ben")').isDisabled());
-  assert.deepStrictEqual(await host.locator('.sheet .hy b').allInnerTexts(), ['Dieses Handy', 'Ben, Cem', 'Computer 2']);
-  await tippe(a, A + '.wer .chip:has-text("Cem")'); await warte(300); assert.equal(await host.locator('.sheet .hy b >> nth=1').innerText(), 'Ben');
-  await bild(host, 'wer'); await bild(a, 'lobby'); await tippe(host, '.sheet [data-act=close]'); await bild(host, 'einrichten'); ok('Host sieht, wie viele Handys und wer dabei ist');
+  const geraete = () => host.evaluate(() => Object.fromEntries([...document.querySelectorAll('.sheet .hy')].map(h => [h.querySelector('b').innerText, [...h.querySelectorAll('.chip')].map(c => c.innerText.trim())])));
+  assert.deepStrictEqual(await geraete(), { 'Host-Handy': [], 'Ninas Handy': ['Ben', 'Cem'], 'Computer': [], 'Noch keinem Handy zugeordnet': ['Ada', 'Dia'] });
+  await b.locator(A + '#gname').pressSequentially('Tims Tablet'); await host.waitForFunction(() => document.querySelector('.sheet').innerText.includes('Tims Tablet'));
+  assert.equal(await b.inputValue(A + '#gname'), 'Tims Tablet'); assert.equal(await a.evaluate(() => S.geraet), 'Ninas Handy'); ok('Gerätename beim Beitreten und danach');
+  await tippe(host, '.sheet .hy .chip:has-text("Dia")'); await bild(host, 'wohin'); await tippe(host, '.sheet [data-act=wohin]:has-text("Tims Tablet")'); await warte(300);
+  assert.deepStrictEqual((await geraete())['Tims Tablet'], ['Dia']); assert.equal(await b.locator(A + '.wer .on').innerText(), 'Dia'); ok('Host ordnet Spieler einem Handy zu');
+  await tippe(a, A + '.wer .chip:has-text("Cem")'); await warte(300); assert.deepStrictEqual((await geraete())['Ninas Handy'], ['Ben']);
+  await bild(host, 'wer'); await bild(a, 'lobby'); await tippe(host, '.sheet [data-act=close]'); await bild(host, 'einrichten'); await b.evaluate(() => document.activeElement.blur()); ok('Host sieht, wie viele Handys und wer dabei ist');
 
   for (const spiel of ['q', 'w']) {
     if (spiel == 'w') { await tippe(host, A + '[data-act=back]'); await tippe(host, '.sheet [data-act=rated]'); await tippe(host, A + '[data-act=back]'); await tippe(host, A + '[data-game=w]'); await bis(a, 'lobby') }
@@ -100,14 +105,21 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
       ok('w: jedes Handy kann weitertippen');
     }
     await tippe(host, A + '[data-act=toVote]'); for (const p of alle) await bis(p, 'vote');
-    await Promise.all([waehle(host, 'Ada'), waehle(a, 'Ben'), waehle(b, 'Cem')]);
-    if (spiel == 'q') await waehle(b, 'Dia');
+    if (spiel == 'q') { await Promise.all([waehle(host, 'Ada'), waehle(a, 'Ben'), waehle(b, 'Cem')]); await waehle(b, 'Dia') }
     else {
-      // Fehlt ein Handy, stimmt man woanders ab
-      await bis(b, 'vote'); await tippe(b, A + '[data-act=back]'); await tippe(b, '.sheet [data-act=close]'); await bis(a, 'pass'); await bild(a, 'voting-warten');
-      assert.equal(await a.locator(A + '.ps.done:has-text("Dia")').count(), 1);
-      await host.evaluate(() => { R.players.find(p => p.label == 'Dia').dev = 'weg' }); await b.evaluate(() => { gibFrei(); go('pass') }); await warte(3000);
-      await name(a, 'Dia'); await waehle(a, 'Dia'); ok('w: Voting an einem anderen Handy übernehmen');
+      const waehlt = (p, n) => p.waitForFunction(n => V == 'vote' && R.players[R.cur].label == n, n, { timeout: 25000 }), zeile = (p, n) => p.locator(A + `.ps:has-text("${n}") small`).innerText();
+      await waehle(a, 'Ben'); await bis(a, 'pass'); await warte(500); await bild(a, 'voting-warten');
+      assert.deepStrictEqual(await a.locator(A + '.ps').count(), 3); assert.equal(await zeile(a, 'Cem'), 'Stimmt gerade ab: Tims Tablet'); assert.equal(await zeile(a, 'Dia'), 'Kommt noch dran: Tims Tablet'); ok('w: Wartebildschirm zeigt, wer noch fehlt');
+      // Gast übernimmt eine offene Stimme vom Host und gibt sie ohne abzustimmen zurück
+      await name(a, 'Ada'); await waehlt(a, 'Ada'); await bis(host, 'pass'); await warte(500); await bild(a, 'voting-fremd');
+      assert.equal(await zeile(host, 'Ada'), 'Stimmt gerade ab: Ninas Handy'); await tippe(a, A + '.txt[data-act=back]'); await bis(a, 'pass'); await waehlt(host, 'Ada');
+      // Gast übernimmt von Gast, der andere macht mit dem Nächsten weiter und holt sich die Stimme danach zurück
+      await name(a, 'Cem'); await waehlt(a, 'Cem'); await waehle(b, 'Dia'); await bis(b, 'pass'); await warte(500);
+      await name(b, 'Cem'); await waehlt(b, 'Cem'); await bis(a, 'pass'); ok('w: Stimme übernehmen, zurückgeben und zurückholen');
+      // Host übernimmt vom Gast, der Host ordnet mitten im Voting neu zu
+      await waehle(host, 'Ada'); await bis(host, 'pass'); await warte(500); await name(host, 'Cem'); await waehlt(host, 'Cem'); await bis(b, 'pass'); await tippe(host, A + '.txt[data-act=back]'); await waehlt(b, 'Cem');
+      await tippe(host, A + '[data-arg=net]'); await tippe(host, '.sheet .hy .chip:has-text("Cem")'); await tippe(host, '.sheet [data-act=wohin]:has-text("Ninas Handy")'); await waehlt(a, 'Cem'); await bis(b, 'pass'); await tippe(host, '.sheet [data-act=close]');
+      await waehle(a, 'Cem'); ok('w: Host übernimmt und ordnet mitten im Voting neu zu');
     }
     for (const p of alle) await bis(p, 'voted'); await warte(700);
     if (spiel == 'q') assert.deepStrictEqual(await host.evaluate(() => R.players.map(p => R.votes[p.id].length)), [0, 1, 2, 3]), ok('q: freie Wahl im Chaos-Modus auf mehreren Handys');
@@ -153,6 +165,13 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   assert.equal(await host.evaluate(() => N.code), code);
   for (const [p, n] of [[a, 'Cem'], [b, 'Dia'], [host, 'Eva']]) await antworte(p, n);
   for (const p of alle) await bis(p, 'talk'); ok('Runde geht weiter, nachdem der Host neu gestartet hat');
+
+  // Host entfernt ein Handy mitten im Voting, dessen Spieler kommen beim Host dran
+  await tippe(host, A + '[data-act=toVote]'); await bis(b, 'vote'); await bis(host, 'vote');
+  await tippe(host, A + '[data-arg=net]'); await tippe(host, '.sheet [data-act=geraetWeg][aria-label^="Tims Tablet"]'); await tippe(host, '.sheet:last-of-type [data-act=yes]'); await bis(b, 'home');
+  assert.equal(await b.evaluate(() => N.role + localStorage.getItem(NKEY)), 'null'); assert.equal(await host.evaluate(() => R.players.find(p => p.label == 'Dia').dev + nDevs()), 'h1'); await tippe(host, '.sheet [data-act=close]');
+  await tippe(host, A + '[data-act=back]'); await bis(host, 'talk'); ok('Host entfernt ein Handy');
+  await b.goto(SEITE + '#r=' + code); await b.reload(); await warte(900); if (await b.evaluate(() => !N.role)) { await b.goto(SEITE + '?x#r=' + code) } await bis(b, 'talk');
 
   // Gast geht, Host beendet
   await tippe(b, A + '[data-act=back]'); await tippe(b, '.sheet [data-act=yes]'); assert.equal(await V(b), 'home'); await host.waitForFunction(() => nDevs() == 1);
