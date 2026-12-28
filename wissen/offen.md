@@ -12,11 +12,11 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 
 ## 2. Von Claude entschieden, noch nicht bestätigt
 
-- Seit 1.8.1: Wer an welchem Handy spielt, tippt man freiwillig nach dem Beitreten an. Sonst lernt es die App beim Antworten. Es bindet niemanden, jedes Handy kann weiter jeden freien Namen nehmen.
+- Seit 1.10: Die Zuordnung von Personen zu Handys bleibt, weil sie bestimmt, wo jemand beim Voting von selbst dran ist. Sie ist freiwillig, sonst zählt, wo jemand antwortet. Entfernt der Host ein Handy, kommen dessen Spieler auf sein eigenes.
 - Seit 1.8: Im WLAN-Modus startet nur der Host das Voting, die Auflösung und die nächste Runde. Weitertippen beim Imposter, Überspringen und Worterraten geht an jedem Handy. Der Host kann einen vergebenen Namen wieder freigeben.
 - Seit 1.8.8: Im Chaos-Modus kommt eine Runde ganz ohne Imposter so oft vor wie bisher (bei 4 Spielern jede fünfte), sonst ist jede Anzahl bis zur halben Gruppe gleich wahrscheinlich.
 - Seit 1.9: Bei freier Wahl (Chaos, oder Zufällig und Benutzerdefiniert ohne angezeigte Anzahl) ist gewählt, wen mehr als die Hälfte der anderen verdächtigt. Jeder falsche Tipp kostet die Crew 1 Punkt. Gibt es keinen Imposter, bringt „Es gibt keinen Imposter“ 1 Punkt. Bei „Zufällig“ muss man mindestens eine Person wählen, weil es dort immer einen Imposter gibt. Punktestände können unter null fallen. Tipps der Imposter zählen nicht.
-- Seit 1.9 im WLAN-Modus: Jeder stimmt an dem Handy ab, an dem er geantwortet hat. Fehlt ein Handy, tippt man auf einem anderen den Namen an. Zurück beim Abstimmen bricht das ganze Voting nach Nachfrage ab.
+- Seit 1.9 im WLAN-Modus: Jeder stimmt an dem Handy ab, an dem er geantwortet hat. Zurück beim Abstimmen bricht beim Host das ganze Voting nach Nachfrage ab.
 - Zeit abgelaufen: Handy vibriert, der Nächste ist dran, keine Strafe.
 - Punkte: 1 für jeden richtig getippten Imposter, 2 für einen nicht gewählten Imposter.
 - Sich selbst kann man nicht wählen. Bei bekannter Anzahl gilt bei Gleichstand niemand als gewählt.
@@ -30,7 +30,7 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 
 ## 3. Noch ungetestet
 
-- 1.8: WLAN-Modus nur mit drei Browserfenstern geprüft, das Beitreten auch über den echten Dienst PeerJS. Offen: echte Handys, vor allem iPhone mit Android gemischt, und WLANs, die Geräte voneinander trennen (Gäste-WLAN).
+- 1.8 und 1.10: WLAN-Modus nur mit drei Browserfenstern geprüft, das Beitreten auch über den echten Dienst PeerJS. Offen: echte Handys, vor allem iPhone mit Android gemischt, und WLANs, die Geräte voneinander trennen (Gäste-WLAN).
 - 1.7: „Auf GitHub abschicken“ auf echten Handys, vor allem in der Android-App, als iPhone-Web-App und wenn die GitHub-App installiert ist. Klappt es nicht, bleibt „Kopieren“.
 - 1.6: Verschieben der Spieler nur mit nachgestelltem Finger in Chromium geprüft, nicht auf echten Handys, vor allem nicht auf dem iPhone.
 - 1.4.1: Eingabefelder über der iPhone-Tastatur. Nur mit nachgestellter Tastatur geprüft, Bestätigung vom echten iPhone steht aus.
