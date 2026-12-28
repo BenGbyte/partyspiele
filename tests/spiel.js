@@ -43,6 +43,31 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   for (const [m, n, min, max] of anzahl) assert.deepStrictEqual([min, max], [m == 'chaos' ? 0 : 1, Math.floor(n / 2)], `${m} mit ${n} Spielern`);
   ok('Höchstens die halbe Gruppe Imposter');
 
+  // Chaos-Modus: freie Wahl, Minuspunkte, Mehrheit der anderen
+  const chaos = await page.evaluate(() => {
+    const sp = S.players, sc = S.scores, g = G, mo = S.q.mode, r = []; G = 'q'; S.q.mode = 'chaos';
+    S.players = ['a', 'b', 'c', 'd', 'e'].map((id, i) => ({ id, name: id, hat: i }));
+    for (const [imp, votes] of [[['a', 'b'], { a: ['c'], b: [], c: ['a', 'b'], d: ['a', 'e'], e: ['a', 'c', 'd'] }], [[], { a: [], b: ['a'], c: ['a', 'b'], d: [], e: [] }]]) {
+      S.scores = {}; deal(); R.players.forEach(p => p.imp = imp.includes(p.id)); R.votes = votes; settle(); r.push([R.vote.out.join(), R.vote.res, S.scores]);
+    }
+    S.players = sp; S.scores = sc; S.q.mode = mo; G = g; R = null; save(); return r;
+  });
+  assert.deepStrictEqual(chaos, [['a', '1 von 2 enttarnt', { b: 2, c: 2, e: -1 }], ['', 'Gut erkannt', { a: 1, b: -1, c: -2, d: 1, e: 1 }]]);
+  await page.evaluate(() => { G = 'q'; S.q.mode = 'chaos'; deal(); R.players.forEach(p => p.imp = false); R.phase = 'vote'; R.cur = 0; U.sel = []; go('vote') }); await warte(600);
+  assert.equal(await page.textContent(A + '[data-act=cast]'), 'Es gibt keinen Imposter');
+  if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/chaos-leer.png' });
+  for (const i of [0, 1, 2]) await tippe(A + `.pick >> nth=${i}`);
+  assert.equal(await page.evaluate(() => U.sel.length), 3); assert.equal(await page.textContent(A + '[data-act=cast]'), 'Stimme abgeben');
+  if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/chaos-drei.png' });
+  for (const i of [0, 1, 2]) await tippe(A + `.pick >> nth=${i}`);
+  await tippe(A + '[data-act=cast]'); assert.equal(await page.evaluate(() => R.votes[R.players[0].id].length), 0);
+  await page.evaluate(() => { R.players.forEach((p, i) => R.votes[p.id] = i ? [] : [R.players[1].id, R.players[2].id, R.players[3].id]); go('voted') }); await warte(600);
+  if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/chaos-wahl.png' });
+  await page.evaluate(() => { const s = { ...S.scores }; settle(); S.scores = s; go('reveal') }); await warte(900);
+  if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/chaos-ende.png', fullPage: true });
+  await page.evaluate(() => { S.q.mode = 'fest'; R = null; localStorage.removeItem('partyspiele1r'); save(); go('home', 'back') }); await warte(600);
+  ok('Freie Wahl im Chaos-Modus');
+
   for (const spiel of ['q', 'w']) {
     await tippe(A + `[data-act=game][data-arg=${spiel}]`);
     if (spiel == 'q') await page.evaluate(() => { S.q.read = true });

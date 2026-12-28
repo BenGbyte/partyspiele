@@ -13,6 +13,7 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 - Seit 1.8.1: Wer an welchem Handy spielt, tippt man freiwillig nach dem Beitreten an. Sonst lernt es die App beim Antworten. Es bindet niemanden, jedes Handy kann weiter jeden freien Namen nehmen.
 - Seit 1.8: Im WLAN-Modus startet nur der Host das Voting, die Auflösung und die nächste Runde. Weitertippen beim Imposter, Überspringen und Worterraten geht an jedem Handy. Der Host kann einen vergebenen Namen wieder freigeben.
 - Seit 1.8.8: Im Chaos-Modus kommt eine Runde ganz ohne Imposter so oft vor wie bisher (bei 4 Spielern jede fünfte), sonst ist jede Anzahl bis zur halben Gruppe gleich wahrscheinlich.
+- Seit 1.8.9, nur im Chaos-Modus: Gewählt ist, wen mehr als die Hälfte der anderen verdächtigt. Gibt es keinen Imposter, bringt „Es gibt keinen Imposter“ 1 Punkt. Punktestände können unter null fallen. Tipps der Imposter zählen wie überall nicht.
 - Zeit abgelaufen: Handy vibriert, der Nächste ist dran, keine Strafe.
 - Punkte: 1 für jeden richtig getippten Imposter, 2 für einen nicht gewählten Imposter.
 - Zu dritt hat jeder nur 1 Stimme. Sich selbst kann man nicht wählen. Bei Gleichstand gilt niemand als gewählt.
