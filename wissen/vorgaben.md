@@ -73,6 +73,7 @@ Von Claude festgelegt: keine Pointen über den Holocaust, sexuelle Inhalte mit M
 - **Fragenspiel:** Antwortzeit ist einstellbar (20 bis 90 Sekunden) und normalerweise aus. Diskussionszeit bis 15 Minuten, für große Runden.
 - **Namensauswahl (Fragenspiel):** Jede Frage nach jemandem aus der Runde bekommt die Namen der Mitspieler zum Antippen, nie ein Textfeld. Das gilt auch für eigene Decks.
 - **Leserunde (Fragenspiel, abschaltbar, normalerweise aus):** Vor der Antwortrunde geht das Handy einmal herum und jeder liest nur seine Frage.
+- **Anonyme Antworten (Fragenspiel, 28.12.2026, abschaltbar, normalerweise aus):** In der Auswertung stehen nur die Antworten, ohne Namen. Eine zweite Einstellung, die nur dann erscheint, legt fest, ob die Namen nach dem Voting gezeigt werden oder geheim bleiben.
 - **Bewerten (Fragenspiel):** Nach jeder Frage und beim Überspringen 1 bis 5 Sterne in einem Fenster, danach freiwillig eine Begründung. Die Bewertungen landen auf GitHub, damit Claude daraus lernt.
 - **Imposter:** keine Diskussionszeit, dafür Antwortzeit pro Wort mit denselben Stufen wie im Fragenspiel, höchstens 90 Sekunden. Tippen aufs Display = der Nächste. Feste Rundenzahl oder beliebig viele, danach Voting.
 - **Wort erraten (Imposter):** Der Imposter darf das geheime Wort eintippen. Leerzeichen, Bindestriche, Groß- und Kleinschreibung und Rechtschreibfehler werden verziehen.

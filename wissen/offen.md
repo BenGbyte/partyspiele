@@ -17,6 +17,7 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 - Seit 1.8.8: Im Chaos-Modus kommt eine Runde ganz ohne Imposter so oft vor wie bisher (bei 4 Spielern jede fünfte), sonst ist jede Anzahl bis zur halben Gruppe gleich wahrscheinlich.
 - Seit 1.9: Bei freier Wahl (Chaos, oder Zufällig und Benutzerdefiniert ohne angezeigte Anzahl) ist gewählt, wen mehr als die Hälfte der anderen verdächtigt. Jeder falsche Tipp kostet die Crew 1 Punkt. Gibt es keinen Imposter, bringt „Es gibt keinen Imposter“ 1 Punkt. Bei „Zufällig“ muss man mindestens eine Person wählen, weil es dort immer einen Imposter gibt. Punktestände können unter null fallen. Tipps der Imposter zählen nicht.
 - Seit 1.9 im WLAN-Modus: Jeder stimmt an dem Handy ab, an dem er geantwortet hat. Fehlt ein Handy, tippt man auf einem anderen den Namen an. Zurück beim Abstimmen bricht das ganze Voting nach Nachfrage ab.
+- Seit 1.10, anonyme Antworten: Die Antworten sind gemischt. Gewählt werden weiter Personen, nicht Antworten, beim Voting steht keine Antwort unter dem Namen. Bleiben die Namen auch danach geheim, wird trotzdem gezeigt, wer Imposter war, aber nicht, welche Antwort von ihm ist.
 - Zeit abgelaufen: Handy vibriert, der Nächste ist dran, keine Strafe.
 - Punkte: 1 für jeden richtig getippten Imposter, 2 für einen nicht gewählten Imposter.
 - Sich selbst kann man nicht wählen. Bei bekannter Anzahl gilt bei Gleichstand niemand als gewählt.

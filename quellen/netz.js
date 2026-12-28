@@ -2,7 +2,7 @@
    Der Host führt die Runde und schickt nach jeder Änderung den ganzen Stand (snap) an alle. Gäste zeigen ihn an und melden nur,
    was sie antippen. PeerJS bringt die Handys über das Internet zusammen, danach reden sie direkt miteinander (WebRTC).
    N.role: '' aus, 'h' Host, 'g' Gast. N.st: 'verb' verbindet, 'da' verbunden, 'weg' unterbrochen. NV bei unverträglichen Änderungen erhöhen. */
-const NV=3,NKEY=KEY+'n',PRE='partyspiele-wlan-',ICE={iceServers:[{urls:'stun:stun.l.google.com:19302'}]};
+const NV=4,NKEY=KEY+'n',PRE='partyspiele-wlan-',ICE={iceServers:[{urls:'stun:stun.l.google.com:19302'}]};
 const N={role:'',st:'',code:'',me:'h',peer:null,conn:null,devs:new Map,pl:[],sc:{},stage:'',last:0,since:0,try:0,want:'',sent:new Map,raw:'',neu:false,wer:{},pi:[]};
 const netz=()=>!!N.role,gast=()=>N.role=='g',punkte=()=>gast()?N.sc:S.scores;
 const nDevs=()=>[...N.devs.values()].filter(d=>d.c).length;
@@ -63,7 +63,7 @@ function mitRaus(id){if(nR()<=3)return toast('Mindestens 3 Spieler braucht ihr.'
  save();if(!(V=='pass'&&vorbei()))refresh()}
 function mitRein(name){if(nP()>=20)return toast('Mehr als 20 passen nicht um ein Handy.');
  const h=S.players.map(p=>p.hat);let i=0;while(h.includes(i)&&i<23)i++;const p={id:uid(),name:str(name,18),hat:i};S.players.push(p);save();
- if(V=='pass'&&R.phase!='vote')R.players.push({id:p.id,label:pname(p,nP()-1),hat:i,imp:false,read:false,done:false,ans:'',lock:''});else toast(`${p.name} ist ab der nächsten Runde dabei`);refresh()}
+ if(V=='pass'&&R.phase!='vote')R.players.push({id:p.id,label:pname(p,nP()-1),hat:i,imp:false,read:false,done:false,ans:'',lock:'',mix:Math.random()});else toast(`${p.name} ist ab der nächsten Runde dabei`);refresh()}
 /* ----- Gast ----- */
 function beitreten(code,neu=true){trenne();if(neu){let alt;try{alt=JSON.parse(localStorage.getItem(NKEY))}catch(e){}N.role='g';N.me=alt&&/^\w+$/.test(alt.me)?alt.me:uid();N.code=code;N.st='verb';N.since=Date.now();N.raw='';N.stage='';N.sent.clear()}
  N.try=Date.now();const p=N.peer=new Peer(PRE+'g-'+uid()+uid(),{config:ICE,debug:0});
