@@ -67,6 +67,15 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/chaos-ende.png', fullPage: true });
   await page.evaluate(() => { S.q.mode = 'fest'; R = null; localStorage.removeItem('partyspiele1r'); save(); go('home', 'back') }); await warte(600);
   ok('Freie Wahl im Chaos-Modus');
+  // So viele Stimmen, wie es Imposter gibt. Ohne angezeigte Anzahl beliebig viele, bei „Zufällig“ mindestens eine
+  assert.deepStrictEqual(await page.evaluate(() => {
+    const r = []; G = 'q'; deal();
+    for (const [mode, show, n] of [['fest', false, 1], ['fest', false, 3], ['zufall', true, 2], ['zufall', false, 2], ['eigen', true, 0], ['eigen', false, 0]]) {
+      R.mode = mode; R.show = show; R.players.forEach((p, i) => p.imp = i < n); r.push([0, 1, 2, 3].filter(k => wahlOk(Array(k).fill('x'))).join(''));
+    }
+    R = null; return r;
+  }), ['1', '3', '2', '123', '0', '0123']);
+  ok('Anzahl der Stimmen passt zum Modus');
 
   for (const spiel of ['q', 'w']) {
     await tippe(A + `[data-act=game][data-arg=${spiel}]`);
@@ -83,21 +92,24 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
       assert.deepStrictEqual(await page.evaluate(() => [V, R.phase, R.players.some(p => p.done)]), ['pass', 'ans', false]);
       ok('Leserunde vor der Antwortrunde');
     }
+    const folge = [];
     for (let i = 0; i < 4; i++) {
-      await tippe(A + '.ps:not(.done) >> nth=0');
-      await halte('.hold:not([inert])');
+      // Reihenfolge egal: von hinten nach vorn
+      await tippe(A + '.ps:not(.done) >> nth=-1');
+      await halte('.hold:not([inert])'); folge.push(await page.evaluate(() => R.players[R.cur].label));
       if (spiel == 'q') await (await page.evaluate(() => R.who) ? tippe(A + '.pick >> nth=0') : page.fill('#ans', 'Antwort ' + i));
       await tippe(A + '[data-act=answer]');
     }
     assert.equal(await ansicht(), 'talk');
     await tippe(A + '[data-act=toVote]');
-    assert.equal(await ansicht(), 'pass');
-    for (let i = 0; i < 4; i++) {
-      // Reihenfolge egal: von hinten nach vorn
-      await tippe(A + '.ps:not(.done) >> nth=-1'); await halte('.hold:not([inert])');
-      await tippe(A + '.pick >> nth=0'); await tippe(A + '.pick >> nth=1'); await tippe(A + '[data-act=cast]');
+    // Ohne Namensliste und ohne Halten, in der Reihenfolge der Antworten. Bei einem Imposter genau eine Person
+    for (const n of folge) {
+      assert.deepStrictEqual(await page.evaluate(() => [V, R.players[R.cur].label, picks()]), ['vote', n, 1]);
+      await tippe(A + '.pick >> nth=0'); await tippe(A + '.pick >> nth=1');
+      assert.equal(await page.evaluate(() => U.sel.length), 1); await tippe(A + '[data-act=cast]');
     }
-    assert.equal(await ansicht(), 'voted');
+    // Erst wenn der Übergang ganz fertig ist, liegt der Knopf frei
+    assert.equal(await ansicht(), 'voted'); await warte(300);
     await halte(A + '.red');
     if (spiel == 'w') {
       assert.equal(await ansicht(), 'guess');
@@ -189,7 +201,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   ok('Spieler lassen sich verschieben');
 
   // Runde fortsetzen: mitten beim Weitergeben, in der Diskussion und im Voting
-  for (const [von, nach] of [['card', 'pass'], ['talk', 'talk'], ['vote', 'pass']]) {
+  for (const [von, nach] of [['card', 'pass'], ['talk', 'talk'], ['vote', 'vote']]) {
     await page.evaluate(v => { G = 'q'; deal(); R.players[0].done = true; R.players[0].ans = 'X'; R.cur = 1; go(v) }, von);
     await neuLaden(); await tippe('.sheet [data-act=yes]');
     assert.deepStrictEqual(await page.evaluate(() => [V, R.players[0].ans]), [nach, 'X']);
