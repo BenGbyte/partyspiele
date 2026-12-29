@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /bewertungen/{id} {
+      allow read: if true;
+      allow create: if gut(request.resource.data);
+      function gut(d) {
+        return d.keys().hasOnly(['q', 'k', 's', 'w', 'f', 'v'])
+          && d.keys().hasAll(['q', 'k', 's', 'w', 'f', 'v'])
+          && d.q is string && d.q.size() <= 410
+          && d.k is string && d.k.size() <= 30
+          && d.w is string && d.w.size() <= 200
+          && d.s is int && d.s >= 1 && d.s <= 5
+          && d.f is int && d.f >= 0 && d.f <= 2
+          && d.v is int;
+      }
+    }
+  }
+}
