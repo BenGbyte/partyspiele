@@ -19,7 +19,7 @@ Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nich
 - Seit 1.9 im WLAN-Modus: Jeder stimmt an dem Handy ab, an dem er geantwortet hat. Zurück beim Abstimmen bricht beim Host das ganze Voting nach Nachfrage ab.
 - Seit 1.10.1: Auch bei „Fest“ ist höchstens die halbe Gruppe Imposter. Bei „Benutzerdefiniert“ stehen die Balken darüber anfangs auf null, lassen sich aber hochziehen. Wird die Anzahl angezeigt und gibt es keinen Imposter oder müsste jeder jeden wählen, fällt das Voting aus. Steigt der einzige Imposter aus, gibt es keine Punkte. Zwei gleiche Namen lassen sich nicht starten.
 - Seit 1.12, anonyme Antworten: Bleiben die Namen auch nach dem Voting geheim, zeigt die Auflösung nur die Antwort des Imposters, nicht seinen Namen, und es gibt keine Punkte, weil sie ihn verraten würden. Ausgeschlossen sind auch Fragen, deren Antwort den Schreiber verrät (eigener Spitzname, Beruf, Sitznachbar). Schreiben zwei dasselbe, stehen beide Texte einzeln da, dann entscheidet das Glück.
-- Zeit abgelaufen: Handy vibriert, der Nächste ist dran, keine Strafe.
+- Zeit pro Wort im Imposter abgelaufen: Handy vibriert, der Nächste ist dran, keine Strafe.
 - Punkte: 1 für jeden richtig getippten Imposter, 2 für einen nicht gewählten Imposter.
 - Sich selbst kann man nicht wählen. Bei bekannter Anzahl entscheiden bei Gleichstand die Stimmen der Crew (seit 1.10.1), sonst könnten sich die Imposter bei halb und halb immer selbst retten. Hilft auch das nicht, gilt niemand als gewählt.
 - Standard: 2 Runden, Voting an.

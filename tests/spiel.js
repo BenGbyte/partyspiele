@@ -251,8 +251,17 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     await page.evaluate(paar => { G = 'q'; S.own = [{ id: 'own:t', type: 'q', name: 'T', items: [paar] }]; const d = S.q.decks; S.q.decks = ['own:t']; S.q.skip = S.q.read = false; deal(); S.q.decks = d; S.own = []; go('card') }, paar); await warte(600);
     assert.deepStrictEqual([await page.locator(A + '.pick').count(), await page.locator(A + '#ans').count()], wahl ? [4, 0] : [0, 1]);
   }
-  await page.evaluate(() => { R = null; go('home') }); await warte(600);
   ok('Namensauswahl bei Fragen nach Mitspielern');
+
+  // Antwortzeit um: einmal Bescheid sagen, die Frage bleibt offen und die Antwort zählt
+  await page.evaluate(() => { window.__t = 0; new MutationObserver(l => l.forEach(m => m.addedNodes.forEach(n => { if (n.className == 'flash') window.__t++ }))).observe(document.body, { childList: true }); R.aend = Date.now() + 700; U.ans = ''; go('card') });
+  await warte(1800);
+  assert.deepStrictEqual(await page.evaluate(() => [V, R.players[R.cur].done, window.__t, $('#clk').textContent, $('.clock').classList.contains('low')]), ['card', false, 1, 'Zeit ist um', true]);
+  if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/zeit.png' });
+  await page.fill('#ans', 'Doch noch'); await tippe(A + '[data-act=answer]');
+  assert.deepStrictEqual(await page.evaluate(() => [V, R.players[0].done, R.players[0].ans, R.aend]), ['pass', true, 'Doch noch', 0]);
+  await page.evaluate(() => { R = null; go('home') }); await warte(600);
+  ok('Abgelaufene Antwortzeit schließt niemanden aus');
 
   // Spieler verschieben: Finger liegen lassen, dann ziehen. Kurzes Tippen wählt weiter das Namensfeld aus
   await tippe(A + '[data-act=game][data-arg=q]');

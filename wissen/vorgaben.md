@@ -70,7 +70,7 @@ Von Claude festgelegt: keine Pointen über den Holocaust, sexuelle Inhalte mit M
 - Das Fragezeichen erklärt nur das gewählte Spiel. Beide Erklärungen zusammen gibt es nur in den Einstellungen.
 - Die Reihenfolge bestimmt die Gruppe. Überspringen fragt immer nach. Nach der letzten Antwort öffnet sich die Auswertung von selbst.
 - Spieler lassen sich durch langes Drücken und Ziehen in der Namensliste umsortieren.
-- **Fragenspiel:** Antwortzeit ist einstellbar (20 bis 90 Sekunden) und normalerweise aus. Diskussionszeit bis 15 Minuten, für große Runden.
+- **Fragenspiel:** Antwortzeit ist einstellbar (20 bis 90 Sekunden) und normalerweise aus. Ist sie um, wird man nur darauf hingewiesen und kann weiter antworten: kein Ausschluss, keine Strafe (29.12.2026). Diskussionszeit bis 15 Minuten, für große Runden.
 - **Namensauswahl (Fragenspiel):** Jede Frage nach jemandem aus der Runde bekommt die Namen der Mitspieler zum Antippen, nie ein Textfeld. Das gilt auch für eigene Decks.
 - **Leserunde (Fragenspiel, abschaltbar, normalerweise aus):** Vor der Antwortrunde geht das Handy einmal herum und jeder liest nur seine Frage.
 - **Anonyme Antworten (Fragenspiel, 28.12.2026, abschaltbar, normalerweise aus):** In der Auswertung stehen nur die Antworten, ohne Namen. Eine zweite Einstellung, die nur dann erscheint, legt fest, ob die Namen nach dem Voting gezeigt werden oder geheim bleiben. Gewählt werden dabei die Texte, nicht die Personen. Fragen, bei denen man jemanden aus der Runde auswählt, und andere, die dort nicht passen, kommen nicht dran (29.12.2026).
