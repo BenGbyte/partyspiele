@@ -228,18 +228,23 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
         await page.evaluate(() => finish()); await warte(600);
       }
       ok('Übersprungene Frage bewerten');
-      // Abschicken: Adresse bleibt kurz genug, abgehakt wird nur, was wirklich drin war
-      await page.evaluate(() => { S.rate = DECKS.q.flatMap(d => d.items).slice(0, 300).map(x => ({ q: x.join(' | '), k: 'Test', s: 3, w: 'Größe & Übermut', f: 0 })); go('settings') }); await warte(600);
-      await tippe(A + '[data-act=sheet][data-arg=rates]');
-      await page.context().route('https://github.com/**', r => r.fulfill({ body: 'ok' }));
-      const [neu] = await Promise.all([page.waitForEvent('popup'), tippe('.sheet [data-act=rateHub]')]); await neu.waitForLoadState();
-      const u = new URL(neu.url()), n = u.searchParams.get('body').split('\n').length;
-      assert(u.href.length <= 6000 && n > 10 && u.searchParams.get('body').includes('Grund: Größe & Übermut'), `${u.href.length} Zeichen, ${n} Bewertungen`);
-      await neu.close(); await tippe('.sheet >> nth=-1 >> [data-act=yes]');
-      assert.equal(await page.evaluate(() => S.rate.length), 300 - n);
+      // Hochladen: was abgelehnt wird, bleibt liegen, bei gestörtem Dienst bleibt der ganze Rest
+      const da = []; let sperre = 0;
+      await page.route('https://firestore.googleapis.com/**', r => {
+        if (r.request().method() != 'POST') return r.fulfill({ status: 200, headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': '*' } });
+        const f = r.request().postDataJSON().fields, status = sperre || (f.s.integerValue == '1' ? 400 : 200); if (status == 200) da.push(f);
+        r.fulfill({ status, headers: { 'Access-Control-Allow-Origin': '*' }, json: {} });
+      });
+      const hoch = () => page.evaluate(async () => { await rateHoch(); return S.rate.map(x => x.s) });
+      await page.evaluate(() => { S.rate = [3, 1, 5].map(s => ({ q: 'A? | B?', k: 'Test', s, w: 'Größe & Übermut', f: 2 })); ABLAGE = ''; go('settings') });
+      assert.deepStrictEqual(await hoch(), [3, 1, 5]);
+      sperre = 503; await page.evaluate(() => { ABLAGE = 'test' }); assert.deepStrictEqual(await hoch(), [3, 1, 5]);
+      sperre = 0; assert.deepStrictEqual(await hoch(), [1]);
+      assert.deepStrictEqual(da[0], { q: { stringValue: 'A? | B?' }, k: { stringValue: 'Test' }, s: { integerValue: '3' }, w: { stringValue: 'Größe & Übermut' }, f: { integerValue: '2' }, v: { integerValue: String(await page.evaluate(() => APPV)) } });
+      await warte(600); await tippe(A + '[data-act=sheet][data-arg=rates]'); await tippe('.sheet [data-act=unrate]'); assert.equal(await page.evaluate(() => S.rate.length), 0);
       await page.evaluate(() => { S.rate = [{ q: 5 }, null, { q: 'A? | B?', s: 9 }, { q: 'A? | B?', s: 2 }]; save() }); await neuLaden();
       assert.deepStrictEqual(await page.evaluate(() => S.rate), [{ q: 'A? | B?', k: '', s: 2, w: '', f: 0 }]);
-      ok('Bewertungen abschicken');
+      ok('Bewertungen hochladen');
     } else await tippe(A + '[data-act=back]');
   }
 

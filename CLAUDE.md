@@ -2,7 +2,7 @@
 
 Partyspiele ist eine App mit zwei Spielen, **Imposter** und **Fragenspiel**, zum Herumreichen auf einem Handy oder im WLAN-Modus auf mehreren. Alles steckt in einer `index.html`, ohne eigenen Server, Konto oder Framework. Sie läuft als Website, Web-App und Android-App.
 
-Dieses Repository enthält das ganze Projektwissen. Ein früherer Chat ist nicht nötig. Stand: Version 1.12.4 (`APPV` 31), 29.12.2026.
+Dieses Repository enthält das ganze Projektwissen. Ein früherer Chat ist nicht nötig. Stand: Version 1.13 (`APPV` 32), 29.12.2026.
 
 ## Zuerst lesen
 
@@ -12,6 +12,8 @@ Dieses Repository enthält das ganze Projektwissen. Ein früherer Chat ist nicht
 | `wissen/vorgaben.md` | vor jeder Änderung an Fragen, Wörtern oder Bedienung |
 | `wissen/technik.md` | vor Änderungen am Code und vor dem Ausliefern |
 | `wissen/inspiration-ki.txt` | Ideensammlung, für 1.4 bereits ausgewertet |
+
+**Bei jedem Auftrag kurz nach neuen Bewertungen schauen** (Wunsch vom 29.12.2026): `python3 quellen/bewertungen.py <Zeitpunkt>`, der Zeitpunkt steht in `wissen/offen.md`. Gibt es neue, in der Antwort in einem Satz erwähnen. Eingearbeitet werden sie, wenn er darum bittet oder der Auftrag die Fragen betrifft, siehe „Bewertungen“ in `wissen/technik.md`.
 
 `git log` und die beschriebenen Pull Requests zeigen den Verlauf.
 
@@ -30,7 +32,7 @@ Dieses Repository enthält das ganze Projektwissen. Ein früherer Chat ist nicht
 - Android-Kennung `de.partyspiele.app`, von ihm gewählt. Sonst ist es für Android eine andere App.
 - Den Signaturschlüssel. Er liegt nur als Secret `PARTYSPIELE_KEYSTORE` auf GitHub und als Sicherung beim Auftraggeber. Inhalt und Passwort nie ausgeben, speichern oder in Logs schreiben. Den Schlüssel einer anderen App nicht verwenden.
 - Den Speicherschlüssel `partyspiele1` und die Bedeutung vorhandener Felder. Neue Felder nur ergänzen und in `load()` absichern. Spielernamen, Punkte und eigene Decks dürfen durch ein Update nie verloren gehen.
-- Die Schreibweise `const APPV=31,NATV=1,VN='1.12.4',BETA=0;`. App und Bauskripte suchen genau danach.
+- Die Schreibweise `const APPV=32,NATV=1,VN='1.13',BETA=0;`. App und Bauskripte suchen genau danach.
 - Die Halte-Animation beim Aufdecken. Sie gefällt ihm.
 
 Das Repository ist öffentlich: keine Zugangsdaten und nichts Persönliches hineinschreiben.
