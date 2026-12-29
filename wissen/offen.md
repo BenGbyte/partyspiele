@@ -6,7 +6,7 @@ Keine offen. Stand der Inhalte seit 1.7: 2.650 Fragenpaare (50 je Kategorie, kna
 
 Seit 1.9.1 (28.12.2026): alle 2.650 Paare gegen die Prüfliste des Auftraggebers gelesen, 266 ersetzt, etwa 5 je Kategorie. Auf GitHub lag bis dahin noch kein einziges Issue mit Bewertungen. Seit 1.12.2 (29.12.2026): weitere 320 merkwürdige, nicht selbsterklärende Paare ersetzt, gezielt und ohne alle 2.650 neu zu lesen. Wenn ihm noch welche auffallen: Beispiele nennen lassen und gleich die ganze Art ersetzen. Seit 1.12.3: erste Sternebewertungen (im Chat geschickt, nicht als Issue) eingearbeitet, siehe `vorgaben.md`.
 
-Laufend: neue Bewertungen, siehe „Bewertungen“ in `technik.md`. **Ausgewertet bis: noch nichts** (dann `bewertungen.py` ohne Zeitpunkt aufrufen).
+Laufend: neue Bewertungen, siehe „Bewertungen“ in `technik.md`. **Ausgewertet bis: 2026-12-29T23:03:11** (die 9 Einträge davor stammen aus Tests, keine echten Meinungen).
 
 Diese Punkte aus der Wunschliste der anderen KI (`inspiration-ki.txt`) sind nicht einzeln bestätigt: realistische statt absurder Szenarien, keine Fragen, die mit „und“ zwei Dinge verbinden.
 

@@ -290,7 +290,9 @@ let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on')
    Eine Zeile je Bewertung: Sterne, Kategorie, erste Seite des Paars (daran erkennt man es in fragen.txt), Begründung.
    Sie gehen ohne Konto und ohne Schlüssel in eine Firestore-Datenbank des Auftraggebers. Deren Regeln (ablage.rules) erlauben nur Anlegen und Lesen.
    ABLAGE ist die Projekt-ID. Ist sie leer, bleibt alles auf dem Gerät. */
-let ABLAGE='',laedt=false;
+let ABLAGE='partyspiele-bengbyte',laedt=false;
+/* tests/ laufen unter 127.0.0.1 und dürfen nichts in die echte Datenbank schreiben. „localhost“ ist dagegen die Android-App. */
+if(location.hostname=='127.0.0.1')ABLAGE='';
 const rateZ=x=>`${x.s}/5 | ${x.k} | ${x.q.split(' | ')[0]}${x.f?` | übersprungen bei Seite ${x.f}`:''}${x.w?` | Grund: ${x.w}`:''}`;
 /* Eine nach der anderen. Was nicht klappt, bleibt in S.rate und kommt beim nächsten Mal wieder dran. */
 async function rateHoch(){if(!ABLAGE||laedt||EMB)return;laedt=true;const dran=new Set;let x;

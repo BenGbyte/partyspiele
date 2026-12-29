@@ -9,7 +9,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   const server = http.createServer((q, a) => q.url.startsWith('/sw.js') ? a.writeHead(404).end() : a.setHeader('Content-Type', 'text/html; charset=utf-8').end(fs.readFileSync(HTML)));
   await new Promise(f => server.listen(0, '127.0.0.1', f));
   const SEITE = `http://127.0.0.1:${server.address().port}/`;
-  const browser = await chromium.launch({ args: ['--host-resolver-rules=MAP firestore.googleapis.com ~NOTFOUND'] });
+  const browser = await chromium.launch();
   const page = await (await browser.newContext({ viewport: { width: 359, height: 802 }, hasTouch: true, isMobile: true })).newPage();
   const fehler = [];
   page.on('pageerror', e => fehler.push(e.message));

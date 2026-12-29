@@ -8,7 +8,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   const server = http.createServer((q, a) => q.url.startsWith('/sw.js') ? a.writeHead(404).end() : a.setHeader('Content-Type', 'text/html; charset=utf-8').end(fs.readFileSync(HTML)));
   await new Promise(f => server.listen(0, '127.0.0.1', f));
   const SEITE = `http://127.0.0.1:${server.address().port}/`;
-  const browser = await chromium.launch({ args: ['--disable-features=WebRtcHideLocalIpsWithMdns', '--host-resolver-rules=MAP firestore.googleapis.com ~NOTFOUND'] });
+  const browser = await chromium.launch({ args: ['--disable-features=WebRtcHideLocalIpsWithMdns'] });
   const fehler = [], dienst = new Map, warte = t => new Promise(f => setTimeout(f, t)), ok = t => console.log('ok  ' + t);
   // Vermittlung: reicht Nachrichten zwischen den Kennungen weiter, wie der echte Dienst
   const vermittle = ws => {
