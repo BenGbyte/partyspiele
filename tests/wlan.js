@@ -144,12 +144,14 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
   // Spieler während der Runde dazu und weg
   await host.evaluate(() => { S.q.read = false; save() });
   await tippe(host, A + '[data-act=start]'); for (const p of alle) await bis(p, 'pass'); await warte(500);
-  // Gast überspringt im Fragenspiel: erst nach dem Bewertungsfenster bekommen alle die neue Frage
+  // Gast überspringt im Fragenspiel: nach dem Bestätigen bekommen alle die neue Frage, sein Bewertungsfenster bleibt offen
   await host.evaluate(() => { G = 'q'; document.body.dataset.game = G; deal(); go('pass') }); await a.waitForFunction(() => G == 'q' && V == 'pass'); await warte(500);
   const vorher = await host.evaluate(() => R.rid);
   await name(a, 'Cem'); await bis(a, 'hold'); await warte(500); await halte(a, '.hold:not([inert])'); await tippe(a, A + '[data-act=skip]');
   await warte(300); assert.equal(await host.evaluate(() => R.rid), vorher);
-  await tippe(a, '.sheet [data-act=rated]'); for (const p of alle) await p.waitForFunction(x => R.rid != x && V == 'pass', vorher); await warte(500); ok('q: Gast überspringt eine Frage');
+  await tippe(a, '.sheet [data-act=yes]'); for (const p of alle) await p.waitForFunction(x => R.rid != x && V == 'pass', vorher); await warte(500); await warte(3000);
+  assert.deepStrictEqual(await Promise.all(alle.map(p => p.evaluate(() => sheets.map(x => x.n).join()))), ['', 'rate', '']);
+  await tippe(a, '.sheet [data-arg="2"]'); await tippe(a, '.sheet:not([inert]) [data-act=rated]'); assert.deepStrictEqual(await a.evaluate(() => [S.rate.length, S.rate[1].s, sheets.length, V]), [2, 2, 0, 'pass']); ok('q: Gast überspringt eine Frage und bewertet sie danach');
   await tippe(host, A + '[data-arg=net]'); await host.fill('#nadd', 'Eva'); await tippe(host, '.sheet [data-act=mitRein]'); await warte(300); await bild(host, 'mitspieler');
   assert.equal(await a.locator(A + '.ps').count(), 5);
   await tippe(host, '.sheet .item:has-text("Ada") [data-act=mitRaus]'); await warte(300);

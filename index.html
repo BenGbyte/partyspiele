@@ -517,10 +517,10 @@ ${S.vote&&Object.values(S.scores).some(Boolean)?`<div data-key="sc">${[...S.play
 <hr style="margin:10px 0 20px">${togs()}</div>`;
 SH.stored=()=>top_('Was gespeichert wird')+`<div class="body"><p class="note" style="margin:0">Spielernamen, Gruppen, Punkte, deine Einstellungen, eigene Decks, eure Bewertungen und welche Fragen ihr schon hattet oder aussortiert habt. Eine laufende Runde wird nur gemerkt, bis sie vorbei ist. Alles bleibt auf diesem Gerät. Nur Bewertungen kannst du selbst abschicken, die sind dann öffentlich. Sonst fragt die App nur auf GitHub nach, ob es eine neue Version gibt.</p><p class="note" style="margin:12px 0 0">Im WLAN-Modus bringen die Dienste PeerJS und Google STUN eure Handys zusammen. Sie sehen dabei die Internetadressen, aber keine Namen, Fragen oder Antworten. Die gehen verschlüsselt direkt von Handy zu Handy.</p></div>`;
 SH.bans=()=>top_('Aussortiert')+`<div class="body"><p class="note">Das kommt nicht mehr dran. Tippe auf das X, um etwas zurückzuholen.</p>${Object.entries(S.ban).map(([k,t])=>{const[a,b]=t.split(' | ');return`<div class="pair" data-key="b${k}"><div style="flex:1;min-width:0"><b>${esc(a)}</b>${b?`<span>${esc(b)}</span>`:''}</div><button class="ib tap" data-act="unban" data-arg="${k}" aria-label="Zurückholen">${ic('x')}</button></div>`}).join('')}${Object.keys(S.ban).length?`<button class="btn sm pl2 tap" data-act="copyBans">${ic('copy')}Liste kopieren</button>`:''}</div>`;
-/* Bewerten: U.rate gehört zum offenen Fenster. Beim Überspringen steht das Paar absichtlich nicht da, sonst wäre es verraten. */
-SH.rate=()=>{const r=U.rate;return top_(r.skip?'Frage überspringen?':'Wie war die Frage?','')+`<div class="body">${r.skip?`<p class="note">Alle bekommen eine neue Frage, und ihr fangt wieder von vorn an.${r.own?'':' Wie fandest du diese?'}</p>`:`<div class="qs cr">${r.q.split(' | ').map(esc).join('<hr>')}</div>`}
-${r.own?'':`<div class="stars" role="group" aria-label="Sterne">${[1,2,3,4,5].map(i=>`<button class="tap${i<=r.s?' on':''}" data-act="star" data-arg="${i}" aria-pressed="${i==r.s}" aria-label="${i} ${i>1?'Sterne':'Stern'}">${ic('star')}</button>`).join('')}</div>${r.s?`<input class="field" data-key="why" id="why" value="${esc(r.w)}" placeholder="Warum? (freiwillig)" maxlength="200" autocomplete="off" enterkeyhint="done">`:''}`}
-<div class="rowb">${r.skip?'<button class="btn sm pl2 tap" data-act="close">Abbrechen</button>':''}<button class="btn sm tap${r.s||r.skip?'':' pl2'}" data-keep data-act="rated">${r.skip?'Überspringen':r.s?'Speichern und weiter':'Ohne Bewertung weiter'}</button></div></div>`};
+/* Bewerten: U.rate gehört zum offenen Fenster. Beim Überspringen (skip) geht es erst auf, wenn die neue Runde schon läuft. Vorher wären beide Fragen verraten. */
+SH.rate=()=>{const r=U.rate;return top_('Wie war die Frage?','')+`<div class="body">${r.skip?'<p class="note">Übersprungen. Das waren die beiden Fragen:</p>':''}<div class="qs cr">${r.q.split(' | ').map(esc).join('<hr>')}</div>
+<div class="stars" role="group" aria-label="Sterne">${[1,2,3,4,5].map(i=>`<button class="tap${i<=r.s?' on':''}" data-act="star" data-arg="${i}" aria-pressed="${i==r.s}" aria-label="${i} ${i>1?'Sterne':'Stern'}">${ic('star')}</button>`).join('')}</div>${r.s?`<input class="field" data-key="why" id="why" value="${esc(r.w)}" placeholder="Warum? (freiwillig)" maxlength="200" autocomplete="off" enterkeyhint="done">`:''}
+<div class="rowb"><button class="btn sm tap${r.s?'':' pl2'}" data-keep data-act="rated">${r.s?'Speichern und weiter':'Ohne Bewertung weiter'}</button></div></div>`};
 SH.rates=()=>top_('Bewertungen')+`<div class="body"><p class="note">Schick sie an GitHub, damit die Fragen besser werden. Dafür brauchst du dort ein Konto. Dort kann sie jeder lesen, also keine Namen in die Begründung schreiben.</p>${S.rate.length?`<button class="btn sm tap" data-act="rateHub">${ic('up')}Auf GitHub abschicken</button><div class="rowb" style="margin:10px 0 18px"><button class="btn sm pl2 tap" data-act="rateOut" data-arg="copy">${ic('copy')}Kopieren</button>${(navigator.share||APK())&&!EMB?`<button class="btn sm pl2 tap" data-act="rateOut" data-arg="send">${ic('share')}Teilen</button>`:''}</div>`:'<p class="note">Gerade ist nichts offen.</p>'}${S.rate.map((x,i)=>`<div class="pair"><div style="flex:1;min-width:0"><b>${'★'.repeat(x.s)} ${esc(x.q.split(' | ')[x.f==2?1:0])}</b>${x.w?`<span>${esc(x.w)}</span>`:''}</div><button class="ib tap" data-act="unrate" data-arg="${i}" aria-label="Löschen">${ic('x')}</button></div>`).reverse().join('')}</div>`;
 SH.groups=()=>{const now=S.players.map(p=>p.name.trim()).filter(Boolean),ok=now.length>2,same=S.groups.some(g=>g.players.join('|')==now.join('|'));return top_('Gruppen')+`<div class="body">${S.groups.map(g=>`<div class="item" data-key="g${g.id}"><button class="tap" data-act="loadGroup" data-arg="${g.id}">${g.players.length} Spieler<small>${esc(g.players.join(', '))}</small></button><button class="ib tap" data-act="delGroup" data-arg="${g.id}" aria-label="Löschen">${ic('trash')}</button></div>`).join('')}${same?'':`<button class="savg tap" data-key="save" data-act="saveGroup" ${ok?'':'disabled'}><i class="sq">${ic('plus')}</i><div><b>${ok?`Diese ${now.length} Spieler speichern`:'Diese Spieler speichern'}</b><small>${ok?esc(now.join(', ')):'Erst mindestens 3 Namen eintragen'}</small></div></button>`}<button class="txt tap" data-key="ng" style="display:flex;align-items:center;gap:10px;margin:12px auto 0" data-act="newGroup">${ic('plus')}Neue Gruppe</button></div>`};
 SH.mine=()=>top_('Deine eigenen')+`<div class="body">${S.own.map(d=>`<div class="item" data-key="${d.id}"><button class="tap" data-act="editDeck" data-arg="${d.id}">${esc(d.name)}<small>${GAME[d.type]} · ${d.items.length} ${d.type=='q'?(d.items.length==1?'Fragenpaar':'Fragenpaare'):(d.items.length==1?'Wort':'Wörter')}</small></button><span style="color:var(--mut);padding-right:8px">${ic('next')}</span></div>`).join('')||'<p class="note">Schreib eigene Fragen oder Wörter. Fertige Decks kannst du als Code an Freunde schicken.</p>'}<div class="rowb"><button class="btn sm tap" data-act="newDeck" data-arg="q">${ic('plus')}Fragen</button><button class="btn sm tap" data-game="w" data-act="newDeck" data-arg="w">${ic('plus')}Wörter</button></div></div>`;
@@ -550,7 +550,8 @@ function close(){const s=sheets.pop();if(!s)return;s.el.inert=true;s.sc.style.po
  s.sc.animate([{opacity:1},{opacity:0}],{duration:D(270),fill:'forwards'}).onfinish=()=>s.sc.remove();
  if(!sheets.length)stage.animate([{scale:.95},{scale:1}],{duration:D(360),easing:'cubic-bezier(.2,.85,.25,1)'}).onfinish=()=>stage.getAnimations().forEach(a=>a.cancel());
  U.editBars=false;if(['rules','extra','groups','mine','code','peek','bans','net','rates'].includes(s.n)&&V!='card')refresh()}
-const closeAll=()=>{while(sheets.length)close()};
+/* bew: Bewertung einer übersprungenen Frage offen lassen, wenn im WLAN-Modus derweil die neue Runde kommt */
+const closeAll=bew=>{while(sheets.length&&!(bew===true&&sheets[sheets.length-1].n=='rate'&&U.rate.skip))close()};
 const ask=(t,p,y,f,safe,n)=>{U.ask={t,p,y,f,safe,n};open('ask')};
 let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2300)};
 /* ===== Bewertungen =====
@@ -647,8 +648,9 @@ const A={
   const u=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='partyspiele-sicherung.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),4000);toast('Sicherung gespeichert')},
  import(){const i=document.createElement('input');i.type='file';i.accept='.json,application/json';i.onchange=async()=>{try{const o=JSON.parse(await i.files[0].text());if(!o||![1,2].includes(o.v)||!o.q)throw 0;ask('Sicherung einspielen?','Deine jetzigen Daten werden dadurch ersetzt.','Einspielen',()=>{S=load(o);save();theme();closeAll();refresh();toast('Sicherung eingespielt')},true)}catch(e){toast('Diese Datei ist keine Sicherung.')}};i.click()},
  start(){if(V=='reveal'&&!R.bew)return bewerten(()=>{R.bew=true;A.start()});if(!C().decks.length){go('decks',V=='setup'?'fwd':'back');return toast('Wähle zuerst mindestens eine Kategorie')}const dop=doppelt();if(dop)return toast(`„${dop}“ gibt es zweimal. Beim Antworten und Wählen müsst ihr euch unterscheiden können.`);if(!deal())return toast(G=='q'&&C().anon?'Für anonyme Antworten passt keine Frage aus dieser Auswahl. Nimm ein anderes Deck dazu.':'In dieser Auswahl gibt es keine passenden Einträge.');U.editChips=false;const n=S.players.map(p=>p.name.trim()).filter(Boolean);S.recent=[...new Set([...n,...S.recent])].slice(0,14);save();awake(true);go('pass','up')},
- skip(){const f=()=>{if(gast())return melde('skip');if(deal())go('pass','back')};if(G=='w')return ask('Wort überspringen?','Alle bekommen ein neues Wort, und ihr fangt wieder von vorn an.','Überspringen',f,true);
-  const seite=R.players[R.cur].imp?R.imp:R.crew;U.rate={skip:true,own:R.own||!S.bew,q:R.txt,k:R.deck,s:0,w:'',f:R.txt.startsWith(seite+' | ')?1:2,then:f};open('rate')},
+ skip(){const q=G=='q';ask(q?'Frage überspringen?':'Wort überspringen?',`Alle bekommen ${q?'eine neue Frage':'ein neues Wort'}, und ihr fangt wieder von vorn an.`,'Überspringen',()=>{
+  const seite=R.players[R.cur].imp?R.imp:R.crew,r=q&&S.bew&&!R.own&&{skip:true,q:R.txt,k:R.deck,s:0,w:'',f:R.txt.startsWith(seite+' | ')?1:2,then(){}};
+  if(gast())melde('skip');else if(deal())go('pass','back');else return;if(r){U.rate=r;open('rate')}},true)},
  star(a){U.rate.s=+a;buzz(8);refresh()},
  rated(){const{q,k,s,w,f,then}=U.rate;if(s){S.rate=[...S.rate,{q,k,s,w:w.trim(),f}].slice(-500);save()}close();then()},
  unrate(a){S.rate.splice(+a,1);save();refresh()},
@@ -807,7 +809,7 @@ let sw=null;document.addEventListener('touchstart',e=>{const t=e.touches[0];sw=V
 document.addEventListener('touchend',e=>{if(!sw)return;const t=e.changedTouches[0],x=t.clientX-sw[0],y=t.clientY-sw[1];sw=null;if(Math.abs(x)<55||Math.abs(x)<Math.abs(y)*1.8)return;const l=secsOf().map(s=>s[0]),n=l[l.indexOf(U.tab[G])-Math.sign(x)];if(n){skipClick=true;setTimeout(()=>skipClick=false,60);A.tab(n)}});
 let rs;addEventListener('resize',()=>{clearTimeout(rs);rs=setTimeout(()=>{if(V=='talk'&&G=='w'||V=='card'&&G=='w')refresh()},150)});
 /* Uhr und Startkarten */
-let rang=null,gemahnt=0;setInterval(()=>{if(V=='card'&&R&&R.aend){if(!zeitUm()&&sheets.some(x=>x.n=='rate')){R.aend+=250;return}const l=R.aend-Date.now(),c=$('#clk');if(c){c.textContent=clock();c.parentNode.classList.toggle('low',l<6e3)}if(l<=0)A.timeup();return}
+let rang=null,gemahnt=0;setInterval(()=>{if(V=='card'&&R&&R.aend){if(!zeitUm()&&sheets.some(x=>x.n=='ask')){R.aend+=250;return}const l=R.aend-Date.now(),c=$('#clk');if(c){c.textContent=clock();c.parentNode.classList.toggle('low',l<6e3)}if(l<=0)A.timeup();return}
  if(V=='talk'&&R&&R.tend){if(sheets.length&&!netz()){R.tend+=250;return}const l=R.tend-Date.now(),c=$('#clk');if(c){c.textContent=clock();c.parentNode.classList.toggle('low',l<5500)}if(l<=0&&!gast()){blitz();A.next('zeit');if(V=='talk'&&!R.fin)toast('Zeit ist um. Weiter geht’s.')}return}
  if(V=='talk'&&R&&R.end&&R.pause==null){const c=$('#clk');if(!c)return;c.textContent=clock();const l=R.end-Date.now();c.parentNode.classList.toggle('low',l<11e3);if(l<=0&&rang!==R.rid){rang=R.rid;buzz([200,100,200]);toast('Zeit ist um. Wer war’s?')}}},250);
 setInterval(()=>{if(V!='home'&&V!='how'||document.hidden||still()||sheets.length)return;fi=(fi+1)%4;$$('.fan').forEach(f=>{const c=FAN[f.dataset.fan][fi];[c[0],c[2],c[1]].forEach((w,i)=>{const b=f.children[i].querySelector('b');if(b.textContent==w)return;b.animate([{opacity:1,scale:1,translate:'0 0'},{opacity:0,scale:.7,translate:'0 -8px'}],{duration:220,delay:i*70,fill:'both'}).onfinish=e=>{b.textContent=w;e.target.cancel();b.animate([{opacity:0,scale:.7,translate:'0 8px'},{opacity:1,scale:1,translate:'0 0'}],{duration:340,easing:'cubic-bezier(.34,1.5,.64,1)'})}})})},3200);
@@ -877,13 +879,13 @@ function vonGast(dev,m){
  if(m.t=='frei')return frei(dev);
  if(m.t=='ans'&&darf&&R.phase!='vote'){if(R.phase=='read')p.read=true;else{p.ans=str(m.ans,140);p.done=true;gab(p,dev)}p.lock='';spielt(p.id,dev);return vorbei()||geaendert()}
  if(m.t=='cast'&&p&&liste&&!fertig(p)&&R.phase=='vote'){const v=Array.isArray(m.sel)?[...new Set(m.sel)].filter(x=>x!=p.id&&R.players.some(y=>y.id==x)):[];if(!wahlOk(v))return push();R.votes[p.id]=v;p.lock='';return vorbei()||geaendert()}
- if(m.t=='skip'&&liste&&R.phase!='vote'){closeAll();if(deal()){go('pass','back');toast(neuT())}return}
+ if(m.t=='skip'&&liste&&R.phase!='vote'){closeAll(true);if(deal()){go('pass','back');toast(neuT())}return}
  if(m.t=='next'&&V=='talk'&&G=='w'&&m.k==ringK())return A.next();
  if(m.t=='tipp'&&V=='guess'&&str(m.v,60))return tippe(m.v);
  push()}
 const ringK=()=>R.t+'/'+R.go,neuT=()=>G=='q'?'Neue Frage für alle':'Neues Wort für alle';
 /* Sind alle fertig, geht es auf jedem Handy gleichzeitig weiter */
-function vorbei(){if(!R.players.every(fertig))return false;closeAll();if(R.phase=='vote')go('voted','burst');else if(R.phase=='read'){R.phase='ans';go('pass','burst')}else{if(G=='q'&&S.timer)R.end=Date.now()+S.timer*6e4;go('talk','burst')}return true}
+function vorbei(){if(!R.players.every(fertig))return false;closeAll(true);if(R.phase=='vote')go('voted','burst');else if(R.phase=='read'){R.phase='ans';go('pass','burst')}else{if(G=='q'&&S.timer)R.end=Date.now()+S.timer*6e4;go('talk','burst')}return true}
 /* Mitspieler während der Runde entfernen oder dazunehmen */
 function mitRaus(id){if(nR()<=3)return toast('Mindestens 3 Spieler braucht ihr.');
  const j=R.players.findIndex(p=>p.id==id);if(j<0)return;const p=R.players[j],k=nR(),pos=R.t%k,rd=Math.floor(R.t/k),pj=(j-R.first+k)%k,zwei=picks();
@@ -921,14 +923,14 @@ function vonHost(m){
   if(gleich){const me=alt.players[alt.cur];r.cur=me?r.players.findIndex(p=>p.id==me.id):0;r.aend=alt.aend;r.open=alt.open;r.bew=alt.bew}}
  if(m.st=='lobby'){N.want='';if(V=='lobby')return refresh();closeAll();return go('lobby','up')}
  if(m.st.startsWith('l:')){
-  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll();N.want='';U.ans='';U.pick=null;U.sel=[];if(r.phase=='vote'){r.cur=0;stimmen()}else go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());return}
+  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll(true);N.want='';U.ans='';U.pick=null;U.sel=[];if(r.phase=='vote'){r.cur=0;stimmen()}else go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());return}
   if(V=='pass'){const p=N.want&&r.players.find(x=>x.id==N.want);
    if(p&&p.lock==N.me&&!fertig(p)){N.want='';r.cur=r.players.indexOf(p);return r.phase=='vote'?waehlt(r.cur,'up'):go('hold','up')}
    if(p&&(p.lock&&r.phase!='vote'||fertig(p))){N.want='';toast(r.phase=='vote'?woandersT(p):`${p.label} ist schon vergeben`)}return nachholen()||refresh()}
   const p=r.players[r.cur];const wahl=r.phase=='vote'&&V=='vote';
-  if(!p||fertig(p)||p.lock!=N.me&&(p.lock||!wahl)){closeAll();r.cur=0;if(r.phase=='vote'){stimmen('back');if(p&&wahl)toast(woandersT(p))}else go('pass','back')}
+  if(!p||fertig(p)||p.lock!=N.me&&(p.lock||!wahl)){closeAll(true);r.cur=0;if(r.phase=='vote'){stimmen('back');if(p&&wahl)toast(woandersT(p))}else go('pass','back')}
   else if(wahl){U.sel=U.sel.filter(x=>r.players.some(y=>y.id==x));refresh()}return}
- if(!gleich||V!=m.st){closeAll();U.ans='';go(m.st,'burst');if(m.st=='reveal')setTimeout(confetti,D(420));return}
+ if(!gleich||V!=m.st){closeAll(true);U.ans='';go(m.st,'burst');if(m.st=='reveal')setTimeout(confetti,D(420));return}
  refresh();if(V=='talk'&&G=='w'&&alt.t!=r.t)A.hop()}
 /* Lebenszeichen und neue Versuche, auch nach gesperrtem Bildschirm */
 setInterval(()=>{const t=Date.now();
@@ -993,7 +995,7 @@ function qrSvg(t){const n=29,b=[...new TextEncoder().encode(t)],bits=[],put=(v,l
 /* ===== Gerät: Version, Updates, Installation, Android-App =====
    Kennungen: Schreibweise genau so lassen, App und GitHub lesen die Zahlen per Textsuche.
    APPV bei jeder Auslieferung + 1. NATV (= NAT in LiveUpdatePlugin.java) nur bei Änderungen am Android-Teil. */
-const APPV=30,NATV=1,VN='1.12.3',BETA=0;
+const APPV=31,NATV=1,VN='1.12.4',BETA=0;
 const SITE='https://bengbyte.github.io/partyspiele/',RAW='https://raw.githubusercontent.com/BenGbyte/partyspiele/main/',APKU='https://github.com/BenGbyte/partyspiele/releases/download/latest/Partyspiele.apk';
 const CAP=window.Capacitor,APK=()=>!!(CAP&&CAP.getPlatform&&CAP.getPlatform()=='android'),plug=n=>CAP&&CAP.Plugins&&CAP.Plugins[n];
 const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1;

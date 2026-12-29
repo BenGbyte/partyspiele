@@ -62,13 +62,13 @@ function vonGast(dev,m){
  if(m.t=='frei')return frei(dev);
  if(m.t=='ans'&&darf&&R.phase!='vote'){if(R.phase=='read')p.read=true;else{p.ans=str(m.ans,140);p.done=true;gab(p,dev)}p.lock='';spielt(p.id,dev);return vorbei()||geaendert()}
  if(m.t=='cast'&&p&&liste&&!fertig(p)&&R.phase=='vote'){const v=Array.isArray(m.sel)?[...new Set(m.sel)].filter(x=>x!=p.id&&R.players.some(y=>y.id==x)):[];if(!wahlOk(v))return push();R.votes[p.id]=v;p.lock='';return vorbei()||geaendert()}
- if(m.t=='skip'&&liste&&R.phase!='vote'){closeAll();if(deal()){go('pass','back');toast(neuT())}return}
+ if(m.t=='skip'&&liste&&R.phase!='vote'){closeAll(true);if(deal()){go('pass','back');toast(neuT())}return}
  if(m.t=='next'&&V=='talk'&&G=='w'&&m.k==ringK())return A.next();
  if(m.t=='tipp'&&V=='guess'&&str(m.v,60))return tippe(m.v);
  push()}
 const ringK=()=>R.t+'/'+R.go,neuT=()=>G=='q'?'Neue Frage für alle':'Neues Wort für alle';
 /* Sind alle fertig, geht es auf jedem Handy gleichzeitig weiter */
-function vorbei(){if(!R.players.every(fertig))return false;closeAll();if(R.phase=='vote')go('voted','burst');else if(R.phase=='read'){R.phase='ans';go('pass','burst')}else{if(G=='q'&&S.timer)R.end=Date.now()+S.timer*6e4;go('talk','burst')}return true}
+function vorbei(){if(!R.players.every(fertig))return false;closeAll(true);if(R.phase=='vote')go('voted','burst');else if(R.phase=='read'){R.phase='ans';go('pass','burst')}else{if(G=='q'&&S.timer)R.end=Date.now()+S.timer*6e4;go('talk','burst')}return true}
 /* Mitspieler während der Runde entfernen oder dazunehmen */
 function mitRaus(id){if(nR()<=3)return toast('Mindestens 3 Spieler braucht ihr.');
  const j=R.players.findIndex(p=>p.id==id);if(j<0)return;const p=R.players[j],k=nR(),pos=R.t%k,rd=Math.floor(R.t/k),pj=(j-R.first+k)%k,zwei=picks();
@@ -106,14 +106,14 @@ function vonHost(m){
   if(gleich){const me=alt.players[alt.cur];r.cur=me?r.players.findIndex(p=>p.id==me.id):0;r.aend=alt.aend;r.open=alt.open;r.bew=alt.bew}}
  if(m.st=='lobby'){N.want='';if(V=='lobby')return refresh();closeAll();return go('lobby','up')}
  if(m.st.startsWith('l:')){
-  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll();N.want='';U.ans='';U.pick=null;U.sel=[];if(r.phase=='vote'){r.cur=0;stimmen()}else go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());return}
+  if(!gleich){const neu=alt&&st0==m.st&&alt.rid!=r.rid;closeAll(true);N.want='';U.ans='';U.pick=null;U.sel=[];if(r.phase=='vote'){r.cur=0;stimmen()}else go('pass',st0.startsWith('l:')&&!neu?'burst':'up');if(neu)toast(neuT());return}
   if(V=='pass'){const p=N.want&&r.players.find(x=>x.id==N.want);
    if(p&&p.lock==N.me&&!fertig(p)){N.want='';r.cur=r.players.indexOf(p);return r.phase=='vote'?waehlt(r.cur,'up'):go('hold','up')}
    if(p&&(p.lock&&r.phase!='vote'||fertig(p))){N.want='';toast(r.phase=='vote'?woandersT(p):`${p.label} ist schon vergeben`)}return nachholen()||refresh()}
   const p=r.players[r.cur];const wahl=r.phase=='vote'&&V=='vote';
-  if(!p||fertig(p)||p.lock!=N.me&&(p.lock||!wahl)){closeAll();r.cur=0;if(r.phase=='vote'){stimmen('back');if(p&&wahl)toast(woandersT(p))}else go('pass','back')}
+  if(!p||fertig(p)||p.lock!=N.me&&(p.lock||!wahl)){closeAll(true);r.cur=0;if(r.phase=='vote'){stimmen('back');if(p&&wahl)toast(woandersT(p))}else go('pass','back')}
   else if(wahl){U.sel=U.sel.filter(x=>r.players.some(y=>y.id==x));refresh()}return}
- if(!gleich||V!=m.st){closeAll();U.ans='';go(m.st,'burst');if(m.st=='reveal')setTimeout(confetti,D(420));return}
+ if(!gleich||V!=m.st){closeAll(true);U.ans='';go(m.st,'burst');if(m.st=='reveal')setTimeout(confetti,D(420));return}
  refresh();if(V=='talk'&&G=='w'&&alt.t!=r.t)A.hop()}
 /* Lebenszeichen und neue Versuche, auch nach gesperrtem Bildschirm */
 setInterval(()=>{const t=Date.now();
