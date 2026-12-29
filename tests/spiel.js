@@ -117,14 +117,36 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     let t = await text(); assert.equal(hatNamen(t), 0); assert.equal(t.match(/Antwort \d/g).length, 4);
     assert.equal(await page.locator(A + '.an .hat').count(), 0);
     if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/anonym-auswertung.png' });
-    await tippe(A + '[data-act=toVote]'); assert(!(await text()).includes('Antwort'));
+    // Gewählt werden Texte in derselben Reihenfolge, ohne Namen und ohne den eigenen
+    const reihe = t.match(/Antwort \d/g);
+    await tippe(A + '[data-act=toVote]'); const eigene = await page.evaluate(() => R.players[R.cur].ans);
+    assert.deepStrictEqual((await page.locator(A + '.pick').allInnerTexts()).map(x => x.trim()), reihe.filter(x => x != eigene));
     if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/anonym-voting.png' });
-    await page.evaluate(() => { const s = { ...S.scores }; R.players.forEach((p, i) => R.votes[p.id] = [R.players[i ? 0 : 1].id]); settle(); S.scores = s; go('reveal') }); await warte(900);
-    // Zeilen mit Antworten: mit Namen oder ohne, und ohne Hinweis darauf, welche vom Imposter ist
+    await page.evaluate(() => { R.players.forEach((p, i) => R.votes[p.id] = [R.players[i ? 0 : 1].id]); go('voted') }); await warte(600);
+    t = await text(); assert.equal(hatNamen(t), 0); assert(t.includes('Antwort 0') && t.includes('3 Stimmen'));
+    if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + '/anonym-wahl.png' });
+    const gleich = await page.evaluate(() => { const s = { ...S.scores }; settle(); const g = JSON.stringify(s) == JSON.stringify(S.scores); S.scores = s; go('reveal'); return g }); await warte(900);
+    // Ganz anonym gibt es keine Punkte und keinen einzigen Namen, nur die Antwort des Imposters ist markiert
+    assert.equal(gleich, geheim); assert.equal(hatNamen(await text()), geheim ? 0 : 4);
     const zeilen = await page.locator(A + '.rw:not(.pt)').allInnerTexts(); assert.equal(zeilen.length, 4);
-    assert.equal(zeilen.filter(hatNamen).length, geheim ? 0 : 4); assert.equal(await page.locator(A + '.rw.im').count(), geheim ? 0 : 1);
-    assert((await page.textContent(A + '.res')).includes('Ada'));
+    assert.equal(zeilen.filter(hatNamen).length, geheim ? 0 : 4); assert.equal(await page.locator(A + '.rw.im').count(), 1);
+    assert((await page.textContent(A + '.res')).includes(geheim ? '„Antwort 0“' : 'Ada'));
     if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + `/anonym-ende-${geheim ? 'geheim' : 'namen'}.png` });
+  }
+  // Fragen nach Mitspielern und solche, die den Schreiber verraten, kommen anonym nie dran
+  assert.deepStrictEqual(await page.evaluate(() => {
+    const d = S.q.decks, se = S.seen, raus = []; S.seen = {}; S.q.anon = true;
+    for (const x of DECKS.q) { S.q.decks = [x.id]; for (let i = 0; i < 60; i++) { const y = pickItem(); if (y ? y[1].some(verrat) : x.id != 'q:wervonuns') raus.push(x.id) } }
+    S.q.decks = d; S.seen = se; return raus;
+  }), []);
+  assert.deepStrictEqual(await page.evaluate(() => ['Welchen Spitznamen hattest du als Kind?', 'Welcher Pornotitel passt zu deinem Beruf?', 'Wie heißt dein WLAN?', 'Wie alt bist du?', 'Welchen Fetisch dichtest du der Person links von dir an?', 'Wen hier magst du?'].filter(x => !verrat(x))), []);
+  assert.deepStrictEqual(await page.evaluate(() => ['Welchen Spitznamen hättest du gern?', 'Wie alt warst du bei deinem ersten Kuss?', 'Für wie viel Euro würdest du deinen Vornamen ändern?', 'Was sagst du, wenn jemand Schönes neben dir im Aufzug steht?'].filter(verrat)), []);
+  // Lange Antworten stehen im Voting ganz da, mit und ohne Namen, auch auf kleinen Handys
+  for (const anon of [false, true]) for (const [width, height] of [[320, 568], [359, 802]]) {
+    await page.setViewportSize({ width, height });
+    await page.evaluate(an => { S.q.anon = an; deal(); R.who = false; R.players.forEach((p, i) => p.ans = i % 2 ? 'Donaudampfschifffahrtsgesellschaftskapitänsmützenhalter und noch viel mehr Text, damit es bis zu den 140 Zeichen reicht, die man eintippen kann.'.slice(0, 140) : 'Kurz'); R.phase = 'vote'; R.cur = 0; go('vote') }, anon); await warte(600);
+    assert.deepStrictEqual(await page.evaluate(() => [...document.querySelectorAll('.screen:not([inert]) .pick')].filter(b => { const e = b.querySelector('small,b'), r = e.getBoundingClientRect(), q = b.getBoundingClientRect(); return e.scrollWidth > e.clientWidth + 1 || e.scrollHeight > e.clientHeight + 1 || r.top < q.top || r.bottom > q.bottom || r.right > q.right }).length), 0);
+    if (process.env.BILDER) await page.screenshot({ path: process.env.BILDER + `/lang-${anon}-${width}.png` });
   }
   await page.evaluate(() => { S.q.anon = S.q.anon2 = false; R = null; localStorage.removeItem('partyspiele1r'); save(); go('home', 'back') }); await warte(600);
   ok('Anonyme Antworten');

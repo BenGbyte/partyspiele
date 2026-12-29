@@ -227,3 +227,7 @@ hr{border:0;height:1px;background:var(--line);margin:21px 0}
 .ps .n small{display:block;color:var(--mut);font-size:13.5px;font-weight:400;overflow:hidden;text-overflow:ellipsis}.hyk{display:flex;align-items:center;gap:13px}.hyk>svg{color:var(--a);flex:none}.hyk>div{flex:1}.hy.weg .hyk>svg{color:var(--red)}.hyk .ib{margin:-4px -8px -4px 0}.hy .chips{margin-top:10px}.hy .chip{background:var(--tile2)}
 .hy{background:var(--tile);border-radius:18px;padding:10px 14px;margin-bottom:8px}.hy div{min-width:0}.hy b{display:block;overflow-wrap:anywhere}.hy small{color:var(--mut);font-size:14px}.hy.weg{opacity:.6}
 .wer .chip{height:44px;border-radius:22px;padding:0 16px 0 13px}.wer .on{background:var(--a);color:var(--on)}.wer .on svg{color:inherit}.wer .weg{color:var(--dim);background:none;text-decoration:line-through}.wer .weg svg{visibility:hidden;width:0;margin-right:-8px}
+/* Voting: Antworten immer ganz zeigen, anonym untereinander statt in Kacheln */
+.vg .pick,.vt .pick{height:auto;min-height:78px}.vg .pick small{white-space:normal;overflow:visible;overflow-wrap:anywhere;max-width:calc(100% - 20px);font-size:14px;line-height:1.25;margin-bottom:3px}
+.vt{display:grid;gap:8px}.vt .pick{min-height:65px;justify-content:center;padding:12px 40px 12px 17px;text-align:left}.vt .pick b{font-size:17px;line-height:1.25;overflow-wrap:anywhere}.vt .pick .ck{top:50%;margin-top:-11px;right:12px}
+.el.ano{min-height:0}.el.ano b{margin:0 0 6px;font-size:21px;line-height:1.2}
