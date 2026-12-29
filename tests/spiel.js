@@ -210,12 +210,16 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
       const [r] = await page.evaluate(() => S.rate);
       assert.deepStrictEqual([r.s, r.w, r.f, r.q.includes(' | ')], [4, 'Wir lagen <b>unterm</b> Tisch', 0, true]);
       ok('Frage bewerten');
-      // Überspringen: Bewertung ist freiwillig, das Fenster verrät die andere Seite nicht
+      // Überspringen: erst nachfragen, ohne die andere Seite zu verraten, danach beide Fragen zum Bewerten zeigen
       for (const s of [1, 0]) {
         await tippe(A + '[data-act=start]'); await tippe(A + '.ps >> nth=0'); await halte('.hold:not([inert])');
         const [id, crew, imp, ich] = await page.evaluate(() => [R.id, R.crew, R.imp, R.players[R.cur].imp]);
         await tippe(A + '[data-act=skip]');
         assert(!(await page.locator('.sheet').innerText()).includes(ich ? crew : imp));
+        await tippe('.sheet [data-act=close]'); assert.deepStrictEqual(await page.evaluate(() => [R.id, V, sheets.length]), [id, 'card', 0]);
+        await tippe(A + '[data-act=skip]'); await tippe('.sheet [data-act=yes]');
+        const zeigt = await page.locator('.sheet:not([inert])').innerText(); assert(zeigt.includes(crew) && zeigt.includes(imp));
+        assert.equal(await ansicht(), 'pass'); if (process.env.BILDER && s) await page.screenshot({ path: path.join(process.env.BILDER, 'uebersprungen.png') });
         if (s) await tippe(`.sheet [data-act=star][data-arg="${s}"]`);
         await tippe('.sheet [data-act=rated]');
         const [neu, l] = await page.evaluate(() => [R.id, S.rate]);
