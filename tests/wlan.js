@@ -131,7 +131,7 @@ const HTML = path.join(__dirname, '..', 'index.html'), A = '.screen:not([inert])
     }
     for (const p of alle) await bis(p, 'reveal'); await warte(900); await bild(a, 'aufloesung-' + spiel);
     const texte = await Promise.all(alle.map(p => p.evaluate(() => document.querySelector('.screen:not([inert]) .main').innerText.replace(/Doch (falsch|richtig)/, '').replace(/\s+/g, ' ')))); assert(texte[0] == texte[1] && texte[1] == texte[2]);
-    if (spiel == 'q') assert.equal(await a.locator(A + '.rw:not(.pt) span').count(), 0);
+    if (spiel == 'q') assert(!/Ada|Ben|Cem|Dia/.test((await a.locator(A + '.main').innerText()).replace(/Antwort \w+/g, '')));
     ok(spiel + ': Voting und Auflösung auf allen Handys gleich');
     // Wer geantwortet hat, steht beim richtigen Handy, auch ohne Antippen in der Lobby
     assert(await host.evaluate(() => S.players.every(p => N.wer[p.id])));
